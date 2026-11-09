@@ -1325,3 +1325,5 @@ date,prev_date,gap_days,store_id,country,paint,line,prev_qty,qty,received,type,s
 2026-11-08,2026-11-07,1,pastime_sports_games,CA,Layer: Wazdakka Red,Layer,4.0,5,1.0,reorder,panel
 2026-11-08,2026-10-15,24,the_outpost,GB,Tone Pro: Hawkshroud Yellow 1,Tone Pro,0.0,10,10.0,reorder,panel
 2026-11-08,2026-10-25,14,the_outpost,GB,Tone Pro: Megaboss Yellow 1,Tone Pro,2.0,10,8.0,reorder,panel
+2026-11-09,2026-11-08,1,loaded_dice,GB,Layer: Squig Orange,Layer,2.0,6,4.0,reorder,panel
+2026-11-09,2026-11-08,1,loaded_dice,GB,Layer: Straken Green,Layer,5.0,8,3.0,reorder,panel

@@ -5626,3 +5626,231 @@ date,store_id,country,line,listed,available,in_stock_shelf,preorder,oos,qty_repo
 2026-11-08,yard_s_games_ltd,GB,Layer,86,86,0,0,0,0,0,0
 2026-11-08,yard_s_games_ltd,GB,Tech Pro,2,2,0,0,0,0,0,0
 2026-11-08,yard_s_games_ltd,GB,Tone Pro,150,150,0,0,0,0,0,0
+2026-11-09,401_games,CA,Base,55,47,0,0,8,0,0,0
+2026-11-09,401_games,CA,Layer,93,83,0,0,10,0,0,0
+2026-11-09,401_games,CA,Tech Pro,2,0,0,0,2,0,0,0
+2026-11-09,401_games,CA,Tone Pro,150,0,0,0,150,0,0,0
+2026-11-09,a_list_games,GB,Base,56,56,0,0,0,0,0,0
+2026-11-09,a_list_games,GB,Layer,93,90,0,0,3,0,0,0
+2026-11-09,a_z_toy_hobby,US,Base,55,55,0,0,0,0,0,0
+2026-11-09,a_z_toy_hobby,US,Layer,93,93,0,0,0,0,0,0
+2026-11-09,abyss,CA,Base,56,55,0,0,1,0,0,0
+2026-11-09,abyss,CA,Layer,93,87,0,0,6,0,0,0
+2026-11-09,abyss,CA,Tech Pro,2,2,0,0,0,0,0,0
+2026-11-09,abyss,CA,Tone Pro,150,149,0,0,1,0,0,0
+2026-11-09,always_games,CA,Base,55,54,0,0,1,0,0,0
+2026-11-09,always_games,CA,Layer,91,91,0,0,0,0,0,0
+2026-11-09,armada_games,US,Base,55,36,0,0,19,0,0,0
+2026-11-09,armada_games,US,Layer,93,66,0,0,27,0,0,0
+2026-11-09,armada_games,US,Tech Pro,2,1,0,0,1,0,0,0
+2026-11-09,armada_games,US,Tone Pro,150,148,0,0,2,0,0,0
+2026-11-09,ashdown_gaming,GB,Base,51,51,0,0,0,0,0,0
+2026-11-09,ashdown_gaming,GB,Layer,86,80,0,0,6,0,0,0
+2026-11-09,ashdown_gaming,GB,Tech Pro,2,2,0,0,0,0,0,0
+2026-11-09,ashdown_gaming,GB,Tone Pro,150,150,0,0,0,0,0,0
+2026-11-09,athena_games_ltd,GB,Base,55,48,0,0,7,0,0,0
+2026-11-09,athena_games_ltd,GB,Layer,93,66,0,0,27,0,0,0
+2026-11-09,athena_games_ltd,GB,Tech Pro,2,2,0,0,0,0,0,0
+2026-11-09,athena_games_ltd,GB,Tone Pro,150,149,0,0,1,0,0,0
+2026-11-09,battle_city_games,GB,Base,56,39,39,0,17,39,165,0
+2026-11-09,battle_city_games,GB,Layer,93,60,60,0,33,60,242,0
+2026-11-09,bd_cosmos,CA,Base,56,56,0,0,0,0,0,0
+2026-11-09,bd_cosmos,CA,Layer,92,91,0,0,1,0,0,0
+2026-11-09,bd_cosmos,CA,Tech Pro,2,2,0,0,0,0,0,0
+2026-11-09,bd_cosmos,CA,Tone Pro,150,150,0,0,0,0,0,0
+2026-11-09,beanie_games,GB,Base,54,54,54,0,0,54,297,0
+2026-11-09,beanie_games,GB,Layer,93,85,85,0,8,85,437,0
+2026-11-09,black_knight_games,CA,Base,55,36,0,0,19,0,0,0
+2026-11-09,black_knight_games,CA,Layer,91,65,0,0,26,0,0,0
+2026-11-09,boutique_awesome,CA,Base,44,44,0,0,0,0,0,0
+2026-11-09,boutique_awesome,CA,Layer,74,74,0,0,0,0,0,0
+2026-11-09,boutique_fdb,CA,Base,50,50,0,0,0,0,0,0
+2026-11-09,boutique_fdb,CA,Layer,88,80,0,0,8,0,0,0
+2026-11-09,boutique_fdb,CA,Tech Pro,2,2,0,0,0,0,0,0
+2026-11-09,boutique_fdb,CA,Tone Pro,150,150,0,0,0,0,0,0
+2026-11-09,brimstone_games,CA,Base,55,52,0,0,3,0,0,0
+2026-11-09,brimstone_games,CA,Layer,93,92,0,0,1,0,0,0
+2026-11-09,brimstone_games,CA,Tech Pro,2,2,0,0,0,0,0,0
+2026-11-09,brimstone_games,CA,Tone Pro,150,150,0,0,0,0,0,0
+2026-11-09,bulwark_games_hobby_gaming_s,GB,Base,55,55,0,0,0,0,0,0
+2026-11-09,bulwark_games_hobby_gaming_s,GB,Layer,93,88,0,0,5,0,0,0
+2026-11-09,cold_foil_heroes,US,Base,54,53,0,0,1,0,0,0
+2026-11-09,cold_foil_heroes,US,Layer,91,91,0,0,0,0,0,0
+2026-11-09,collector_store_llc,US,Base,42,41,0,0,1,0,0,0
+2026-11-09,collector_store_llc,US,Layer,76,76,0,0,0,0,0,0
+2026-11-09,collector_store_llc,US,Tech Pro,2,2,0,0,0,0,0,0
+2026-11-09,collector_store_llc,US,Tone Pro,150,150,0,0,0,0,0,0
+2026-11-09,common_ground_games,US,Base,53,53,0,0,0,0,0,0
+2026-11-09,common_ground_games,US,Layer,92,92,0,0,0,0,0,0
+2026-11-09,cosmic_games,US,Base,51,51,0,0,0,0,0,0
+2026-11-09,cosmic_games,US,Layer,84,84,0,0,0,0,0,0
+2026-11-09,cosmic_games,US,Tech Pro,2,2,0,0,0,0,0,0
+2026-11-09,cosmic_games,US,Tone Pro,145,145,0,0,0,0,0,0
+2026-11-09,da_boss_bunka,GB,Base,55,55,0,0,0,0,0,0
+2026-11-09,da_boss_bunka,GB,Layer,92,92,0,0,0,0,0,0
+2026-11-09,darkwater_games,US,Base,55,55,0,0,0,0,0,0
+2026-11-09,darkwater_games,US,Layer,90,90,0,0,0,0,0,0
+2026-11-09,deals_n_dragons,US,Base,53,47,0,0,6,0,0,0
+2026-11-09,deals_n_dragons,US,Layer,93,93,0,0,0,0,0,0
+2026-11-09,deals_n_dragons,US,Tech Pro,2,2,0,0,0,0,0,0
+2026-11-09,deals_n_dragons,US,Tone Pro,148,148,0,0,0,0,0,0
+2026-11-09,dice_saloon,GB,Base,55,55,0,0,0,0,0,0
+2026-11-09,dice_saloon,GB,Layer,92,92,0,0,0,0,0,0
+2026-11-09,dice_saloon,GB,Tech Pro,2,2,0,0,0,0,0,0
+2026-11-09,dice_saloon,GB,Tone Pro,150,150,0,0,0,0,0,0
+2026-11-09,digital_heroes,US,Base,43,43,0,0,0,0,0,0
+2026-11-09,digital_heroes,US,Layer,72,72,0,0,0,0,0,0
+2026-11-09,digital_heroes,US,Tech Pro,2,2,0,0,0,0,0,0
+2026-11-09,digital_heroes,US,Tone Pro,150,150,0,0,0,0,0,0
+2026-11-09,draco_gaming,GB,Base,56,56,0,0,0,0,0,0
+2026-11-09,draco_gaming,GB,Layer,93,93,0,0,0,0,0,0
+2026-11-09,draco_gaming,GB,Tech Pro,2,2,0,0,0,0,0,0
+2026-11-09,draco_gaming,GB,Tone Pro,150,145,0,5,0,0,0,0
+2026-11-09,element_games,GB,Base,56,46,46,10,0,46,459,0
+2026-11-09,element_games,GB,Layer,93,71,71,22,0,71,663,0
+2026-11-09,element_games,GB,Tech Pro,2,2,2,0,0,2,20,0
+2026-11-09,element_games,GB,Tone Pro,150,143,143,7,0,143,1392,0
+2026-11-09,event_horizon_hobbies_ca,CA,Base,55,49,0,0,6,0,0,0
+2026-11-09,event_horizon_hobbies_ca,CA,Layer,93,86,0,0,7,0,0,0
+2026-11-09,fantasy_forged,CA,Base,53,50,0,0,3,0,0,0
+2026-11-09,fantasy_forged,CA,Layer,91,85,0,0,6,0,0,0
+2026-11-09,fantasy_forged,CA,Tech Pro,2,2,0,0,0,0,0,0
+2026-11-09,fantasy_forged,CA,Tone Pro,150,149,0,0,1,0,0,0
+2026-11-09,firestorm_games,GB,Base,55,55,55,0,0,55,666,0
+2026-11-09,firestorm_games,GB,Layer,92,85,85,0,7,92,853,0
+2026-11-09,firestorm_games,GB,Tech Pro,2,2,2,0,0,2,33,0
+2026-11-09,firestorm_games,GB,Tone Pro,150,150,150,0,0,150,1437,0
+2026-11-09,galactic_trading_post,CA,Base,44,40,0,0,4,0,0,0
+2026-11-09,galactic_trading_post,CA,Layer,93,72,0,0,21,0,0,0
+2026-11-09,galleon_games,GB,Base,54,49,0,0,5,0,0,0
+2026-11-09,galleon_games,GB,Layer,93,78,0,0,15,0,0,0
+2026-11-09,galleon_games,GB,Tech Pro,2,0,0,0,2,0,0,0
+2026-11-09,galleon_games,GB,Tone Pro,150,147,0,0,3,0,0,0
+2026-11-09,gamers_grove,US,Base,56,54,0,0,2,0,0,0
+2026-11-09,gamers_grove,US,Layer,93,90,0,0,3,0,0,0
+2026-11-09,games_a_plunder,US,Base,56,53,53,0,3,56,186,0
+2026-11-09,games_a_plunder,US,Layer,93,92,92,0,1,93,251,0
+2026-11-09,games_a_plunder,US,Tech Pro,2,2,2,0,0,2,12,0
+2026-11-09,games_a_plunder,US,Tone Pro,150,150,150,0,0,150,900,0
+2026-11-09,gear_gaming_bham,US,Base,52,52,0,0,0,0,0,0
+2026-11-09,gear_gaming_bham,US,Layer,89,89,0,0,0,0,0,0
+2026-11-09,gear_gaming_bham,US,Tech Pro,2,2,0,0,0,0,0,0
+2026-11-09,gnome_games,US,Base,35,0,0,0,35,0,0,0
+2026-11-09,gnome_games,US,Layer,89,0,0,0,89,0,0,0
+2026-11-09,gnome_games,US,Tech Pro,2,0,0,0,2,0,0,0
+2026-11-09,gnome_games,US,Tone Pro,150,0,0,0,150,0,0,0
+2026-11-09,goblin_gaming,GB,Base,54,54,0,0,0,0,0,0
+2026-11-09,goblin_gaming,GB,Layer,93,93,0,0,0,0,0,0
+2026-11-09,goblin_gaming,GB,Tech Pro,2,2,0,0,0,0,0,0
+2026-11-09,goblin_gaming,GB,Tone Pro,150,150,0,0,0,0,0,0
+2026-11-09,grognard_games,US,Base,55,55,0,0,0,0,0,0
+2026-11-09,grognard_games,US,Layer,93,93,0,0,0,0,0,0
+2026-11-09,hfx_games,CA,Base,55,45,0,0,10,0,0,0
+2026-11-09,hfx_games,CA,Layer,93,78,0,0,15,0,0,0
+2026-11-09,hfx_games,CA,Tech Pro,2,2,0,0,0,0,0,0
+2026-11-09,hfx_games,CA,Tone Pro,150,143,0,0,7,0,0,0
+2026-11-09,jadlam_toys_models,GB,Base,52,37,0,0,15,0,0,0
+2026-11-09,jadlam_toys_models,GB,Layer,93,49,0,0,44,0,0,0
+2026-11-09,jeux_az_games,CA,Base,56,55,55,0,1,56,165,0
+2026-11-09,jeux_az_games,CA,Layer,92,92,92,0,0,92,274,0
+2026-11-09,jeux_az_games,CA,Tech Pro,2,2,0,0,0,0,0,0
+2026-11-09,jeux_az_games,CA,Tone Pro,150,148,148,0,2,150,444,0
+2026-11-09,kingslayer_games,US,Base,31,31,0,0,0,0,0,0
+2026-11-09,kingslayer_games,US,Layer,57,57,0,0,0,0,0,0
+2026-11-09,koros_wargames,US,Base,55,54,0,0,1,0,0,0
+2026-11-09,koros_wargames,US,Layer,93,90,0,0,3,0,0,0
+2026-11-09,koros_wargames,US,Tech Pro,2,1,0,0,1,0,0,0
+2026-11-09,koros_wargames,US,Tone Pro,150,150,0,0,0,0,0,0
+2026-11-09,leapingpandahobbies,US,Base,54,54,0,0,0,0,0,0
+2026-11-09,leapingpandahobbies,US,Layer,93,93,0,0,0,0,0,0
+2026-11-09,leodis_games,GB,Base,54,52,0,0,2,0,0,0
+2026-11-09,leodis_games,GB,Layer,93,77,0,0,16,0,0,0
+2026-11-09,loaded_dice,GB,Base,56,52,52,0,4,52,742,0
+2026-11-09,loaded_dice,GB,Layer,93,84,82,0,9,82,744,0
+2026-11-09,loaded_dice,GB,Tech Pro,2,2,2,0,0,2,31,0
+2026-11-09,loaded_dice,GB,Tone Pro,150,147,143,0,3,143,768,0
+2026-11-09,manaforge_games,GB,Base,40,39,0,0,1,0,0,0
+2026-11-09,manaforge_games,GB,Layer,70,70,0,0,0,0,0,0
+2026-11-09,manaforge_games,GB,Tone Pro,150,150,0,0,0,0,0,0
+2026-11-09,maple_airbrush_supplies,CA,Base,56,54,0,0,2,0,0,0
+2026-11-09,maple_airbrush_supplies,CA,Layer,89,87,0,0,2,0,0,0
+2026-11-09,merlins_miniatures,GB,Base,56,41,0,0,15,0,0,0
+2026-11-09,merlins_miniatures,GB,Layer,92,67,0,0,25,0,0,0
+2026-11-09,merlins_miniatures,GB,Tech Pro,2,2,0,0,0,0,0,0
+2026-11-09,merlins_miniatures,GB,Tone Pro,150,147,0,0,3,0,0,0
+2026-11-09,mox_boarding_house,US,Base,55,55,0,0,0,0,0,0
+2026-11-09,mox_boarding_house,US,Layer,93,93,0,0,0,0,0,0
+2026-11-09,northumbrian_tin_soldier,GB,Base,55,55,0,0,0,0,0,0
+2026-11-09,northumbrian_tin_soldier,GB,Layer,93,93,0,0,0,0,0,0
+2026-11-09,not_just_gamin,US,Base,56,56,0,0,0,0,0,0
+2026-11-09,not_just_gamin,US,Layer,91,91,0,0,0,0,0,0
+2026-11-09,nutmeg_games,US,Base,54,39,39,0,15,54,239,0
+2026-11-09,nutmeg_games,US,Layer,93,76,76,0,17,93,436,0
+2026-11-09,nutmeg_games,US,Tone Pro,150,75,75,0,75,150,449,0
+2026-11-09,obsidian_games,CA,Base,54,48,0,0,6,0,0,0
+2026-11-09,obsidian_games,CA,Layer,91,82,0,0,9,0,0,0
+2026-11-09,pastime_sports_games,CA,Base,56,56,56,0,0,56,1138,0
+2026-11-09,pastime_sports_games,CA,Layer,93,93,93,0,0,93,1701,0
+2026-11-09,retrofix_games,US,Base,56,49,0,0,7,0,0,0
+2026-11-09,retrofix_games,US,Layer,93,82,0,0,11,0,0,0
+2026-11-09,riftgate,US,Base,54,52,0,0,2,0,0,0
+2026-11-09,riftgate,US,Layer,92,92,0,0,0,0,0,0
+2026-11-09,riftgate,US,Tech Pro,1,1,0,0,0,0,0,0
+2026-11-09,riftgate,US,Tone Pro,150,150,0,0,0,0,0,0
+2026-11-09,sundon_model_shop,GB,Base,52,52,0,0,0,0,0,0
+2026-11-09,sundon_model_shop,GB,Layer,93,92,0,0,1,0,0,0
+2026-11-09,tabletop_heaven,US,Base,54,54,0,0,0,0,0,0
+2026-11-09,tabletop_heaven,US,Layer,92,92,0,0,0,0,0,0
+2026-11-09,tabletop_heaven,US,Tech Pro,2,2,0,0,0,0,0,0
+2026-11-09,tabletop_heaven,US,Tone Pro,150,150,0,0,0,0,0,0
+2026-11-09,tabletop_renaissance_games_h,CA,Base,45,45,0,0,0,0,0,0
+2026-11-09,tabletop_renaissance_games_h,CA,Layer,76,76,0,0,0,0,0,0
+2026-11-09,tabletop_renaissance_games_h,CA,Tech Pro,2,2,0,0,0,0,0,0
+2026-11-09,tabletop_renaissance_games_h,CA,Tone Pro,150,149,0,0,1,0,0,0
+2026-11-09,taps_games,CA,Base,53,49,0,0,4,0,0,0
+2026-11-09,taps_games,CA,Layer,93,92,0,0,1,0,0,0
+2026-11-09,taps_games,CA,Tech Pro,2,1,0,0,1,0,0,0
+2026-11-09,taps_games,CA,Tone Pro,150,145,0,0,5,0,0,0
+2026-11-09,the_haunted_game_cafe,US,Base,55,48,0,0,7,0,0,0
+2026-11-09,the_haunted_game_cafe,US,Layer,93,82,0,0,11,0,0,0
+2026-11-09,the_haunted_game_cafe,US,Tech Pro,2,2,0,0,0,0,0,0
+2026-11-09,the_haunted_game_cafe,US,Tone Pro,150,150,0,0,0,0,0,0
+2026-11-09,the_outpost,GB,Base,55,40,40,15,0,55,149,10
+2026-11-09,the_outpost,GB,Layer,92,52,52,40,0,91,190,42
+2026-11-09,the_outpost,GB,Tech Pro,2,2,2,0,0,0,0,0
+2026-11-09,the_outpost,GB,Tone Pro,150,148,148,0,2,126,868,0
+2026-11-09,tistaminis,CA,Base,55,50,0,0,5,0,0,0
+2026-11-09,tistaminis,CA,Layer,93,90,0,0,3,0,0,0
+2026-11-09,titan_games,US,Base,52,52,0,0,0,0,0,0
+2026-11-09,titan_games,US,Layer,87,87,0,0,0,0,0,0
+2026-11-09,total_cards,GB,Base,55,16,0,0,39,0,0,0
+2026-11-09,total_cards,GB,Layer,93,35,0,0,58,0,0,0
+2026-11-09,total_escape_games,US,Base,45,44,0,0,1,0,0,0
+2026-11-09,total_escape_games,US,Layer,92,91,0,0,1,0,0,0
+2026-11-09,total_escape_games,US,Tech Pro,2,2,0,0,0,0,0,0
+2026-11-09,toy_snowman,CA,Base,33,32,0,0,1,0,0,0
+2026-11-09,toy_snowman,CA,Layer,70,68,0,0,2,0,0,0
+2026-11-09,toy_snowman,CA,Tech Pro,2,2,0,0,0,0,0,0
+2026-11-09,toy_snowman,CA,Tone Pro,150,150,0,0,0,0,0,0
+2026-11-09,travelling_man_uk,GB,Base,56,51,0,0,5,0,0,0
+2026-11-09,travelling_man_uk,GB,Layer,93,70,0,0,23,0,0,0
+2026-11-09,travelling_man_uk,GB,Tech Pro,2,2,0,0,0,0,0,0
+2026-11-09,travelling_man_uk,GB,Tone Pro,150,149,0,0,1,0,0,0
+2026-11-09,trinity_hobby,CA,Base,56,54,0,0,2,0,0,0
+2026-11-09,trinity_hobby,CA,Layer,93,93,0,0,0,0,0,0
+2026-11-09,trinity_hobby,CA,Tech Pro,2,2,0,0,0,0,0,0
+2026-11-09,tyton_games,US,Base,55,45,0,0,10,0,0,0
+2026-11-09,tyton_games,US,Layer,93,78,0,0,15,0,0,0
+2026-11-09,tyton_games,US,Tech Pro,2,2,0,0,0,0,0,0
+2026-11-09,tyton_games,US,Tone Pro,150,149,0,0,1,0,0,0
+2026-11-09,undiscovered_realm,US,Base,52,28,0,0,24,0,0,0
+2026-11-09,undiscovered_realm,US,Layer,86,47,0,0,39,0,0,0
+2026-11-09,wandering_adventures,CA,Base,49,49,0,0,0,0,0,0
+2026-11-09,wandering_adventures,CA,Layer,86,86,0,0,0,0,0,0
+2026-11-09,wandering_adventures,CA,Tech Pro,2,2,0,0,0,0,0,0
+2026-11-09,war_games_usa,US,Base,55,52,0,0,3,0,0,0
+2026-11-09,war_games_usa,US,Layer,92,90,0,0,2,0,0,0
+2026-11-09,yard_s_games_ltd,GB,Base,54,54,0,0,0,0,0,0
+2026-11-09,yard_s_games_ltd,GB,Layer,86,86,0,0,0,0,0,0
+2026-11-09,yard_s_games_ltd,GB,Tech Pro,2,2,0,0,0,0,0,0
+2026-11-09,yard_s_games_ltd,GB,Tone Pro,150,150,0,0,0,0,0,0
