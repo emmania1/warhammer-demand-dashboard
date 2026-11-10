@@ -1327,3 +1327,7 @@ date,prev_date,gap_days,store_id,country,paint,line,prev_qty,qty,received,type,s
 2026-11-08,2026-10-25,14,the_outpost,GB,Tone Pro: Megaboss Yellow 1,Tone Pro,2.0,10,8.0,reorder,panel
 2026-11-09,2026-11-08,1,loaded_dice,GB,Layer: Squig Orange,Layer,2.0,6,4.0,reorder,panel
 2026-11-09,2026-11-08,1,loaded_dice,GB,Layer: Straken Green,Layer,5.0,8,3.0,reorder,panel
+2026-11-10,2026-11-09,1,element_games,GB,Layer: Skavenblight Dinge,Layer,3.0,4,1.0,reorder,panel
+2026-11-10,2026-11-09,1,firestorm_games,GB,Base: Stegadon Scale Green,Base,4.0,24,20.0,reorder,panel
+2026-11-10,2026-11-09,1,firestorm_games,GB,Layer: Tuskgor Fur,Layer,1.0,10,9.0,reorder,panel
+2026-11-10,2026-11-09,1,loaded_dice,GB,Layer: Skullcrusher Brass,Layer,4.0,10,6.0,reorder,panel
