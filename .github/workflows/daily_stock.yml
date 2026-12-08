@@ -214,13 +214,19 @@ jobs:
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
         run: python -u scripts/fetch_google_reviews.py weekly
+      - name: Meta ads, Warhammer page (Apify, ~$0.05-0.4/week; META_ADS_ENABLED=true — facebook.com robots.txt disallows crawling)
+        if: (steps.day.outputs.monday == 'true' || github.event.inputs.amazon_top100 == 'true') && vars.META_ADS_ENABLED == 'true'
+        continue-on-error: true
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: python -u scripts/fetch_meta_ads.py
       - name: Commit
         if: steps.day.outputs.monday == 'true' || github.event.inputs.amazon_top100 == 'true'
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898733+github-actions[bot]@users.noreply.github.com"
           git add data/jan12/online_amazon_top100_snapshots.csv data/jan12/online_amazon_top100_weekly.csv config/keepa_asin_brands.csv
-          for f in data/jan12/gw_jobs_weekly.csv data/jan12/gw_jobs_changes.csv data/jan12/google_reviews_*; do [ -f "$f" ] && git add "$f"; done
+          for f in data/jan12/gw_jobs_weekly.csv data/jan12/gw_jobs_changes.csv data/jan12/google_reviews_* data/jan12/meta_ads_warhammer*.csv; do [ -f "$f" ] && git add "$f"; done
           git diff --cached --quiet && exit 0
           git commit -m "Weekly snapshot $(date -u +%Y-%m-%d) (Amazon top 100, jobs, Google reviews)"
           for i in 1 2 3; do
