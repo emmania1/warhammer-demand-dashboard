@@ -117,3 +117,19 @@ report the cost of each run and stop if a run would go over $1.
       **Result:** scripts/fetch_meta_ads.py; weekly step on (META_ADS_ENABLED, Emma accepted that facebook.com robots.txt
       disallows crawling). 69 ads since 1 Jun ($0.40); 52 started Oct-Dec vs 3-4/month in summer; 21 active on 8 Dec
       (12 Christmas gifting, 9 Warhammer Academy). Weekly runs pull only the last 3 weeks. Gap: Meta shows no spend/reach.
+
+## Task 7: Turn snapshots into trends (added 8 Dec by Claude chat)
+- [ ] Twitch history for Dawn of War 4 and Space Marine 2 from archived SteamDB pages (no new scraping): for each
+      Wayback capture of steamdb.info/app/2272360/charts/ and steamdb.info/app/2183900/charts/ (same captures used for
+      dow4_weekly.csv), read the "Twitch stats" block (viewers right now, 24-hour peak). Output:
+      data/jan12/dow4_twitch_weekly.csv (game, week_since_launch, max 24h Twitch peak in that week, captures). SM2 weeks 1-8.
+      TwitchTracker/SullyGnome are behind bot checks; don't try to get around them.
+- [ ] GW job postings history from the Wayback Machine: captures of jobs.games-workshop.com/search-and-apply (and the
+      en-GB page if separate) since Jan 2025. Per capture month: count of open roles, store roles, trade sales roles, and
+      store-manager roles in cities not on the store finder. Output: data/jan12/gw_jobs_history_monthly.csv. Say plainly
+      how many months have a capture.
+- [ ] TikTok #tonepro weekly (already pulled by Claude chat, Apify dataset QbZfZaON2P8We6d4W, 300 videos). The hashtag is
+      polluted (guitar pedals, cologne, apps), so count only videos whose caption or hashtags match
+      warhammer|citadel|40k|miniature|paint|games workshop|sigmar|kill team|wargam|grimdark|space marine.
+      Save data/jan12/tiktok_tonepro_weekly.csv (week_start, videos, plays). Claude chat's count: 116 Warhammer videos since
+      14 Sep 2026. Weekly re-pull on Mondays is optional; ask Emma before adding it (~$0.90/run).
