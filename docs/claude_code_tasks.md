@@ -13,30 +13,48 @@ How to work:
   commit and push. End your reply to Emma with one line: "Done: <tasks>. Blocked: <what you need>."
 
 ## Task 4: Dawn of War 4 (no accounts needed)
-- [ ] Confirm release date and Steam app ID (don't assume).
-- [ ] Weekly SteamDB/SteamCharts peak and average concurrent players, Steam top sellers rank,
+- [x] Confirm release date and Steam app ID (don't assume).
+- [x] Weekly SteamDB/SteamCharts peak and average concurrent players, Steam top sellers rank,
       review count, since release.
-- [ ] Space Marine 2's first 8 weeks (Sept 2024) on the same chart, aligned by week since launch.
+- [x] Space Marine 2's first 8 weeks (Sept 2024) on the same chart, aligned by week since launch.
       data/steam_monthly_history.csv already has SM2 monthly; get weekly if available.
 - Output: data/jan12/dow4_weekly.csv + chart.
+- **Result (8 Dec):** Steam app 2272360; Advanced Access 30 Nov, full release 3 Dec 2026. Peak 71,163
+  (6 Dec) vs SM2 225,690, ~32%. Steam top sellers: US #1 weeks 1-2, global #2 then #1 (SM2: 1,1,3,5,8,16,20,26).
+  Reviews 11,433 by 7 Dec, 79.5% positive in week 1. Files: dow4_weekly.csv, dow4_snapshots.csv, dow4_vs_sm2.png.
+  Gaps: no public weekly AVERAGE players; peaks are a floor (SteamDB read only via Wayback captures);
+  SM2 weeks 6-8 have no captures; DoW4 has only 2 weeks so far (rerun scripts/build_dow4_jan12.py weekly).
 
 ## Task 5a: Google Trends (no accounts needed)
-- [ ] "Warhammer", "Tone Pro", "Dawn of War", worldwide and US, weekly, Jun 2025 to now.
+- [x] "Warhammer", "Tone Pro", "Dawn of War", worldwide and US, weekly, Jun 2025 to now.
 - Output: data/jan12/online_trends.csv.
+- **Result:** 960 rows (each term on its own 0-100 scale, plus all three on a shared scale). "Dawn of War"
+  hit 100 in w/c 29 Nov 2026 (WW and US). "Warhammer" WW runs 70-80s; its 100 was ~31 May 2026
+  (Armageddon pre-orders). Gap: "Tone Pro" is ambiguous (spike Apr 2026, no launch bump; ~1 on shared scale).
 
 ## Task 3: Armageddon at Christmas
 Boxes: main Armageddon box (GBP 185 list, launched 20 Jun 2026) and Kill Team: Armageddon
 (limited edition, GBP 150, pre-order 5 Dec, on shelf 19 Dec).
-- [ ] Kill Team only, do this first (deadline 19 Dec): add it to the daily indie panel and the GW
+- [x] Kill Team only, do this first (deadline 19 Dec): add it to the daily indie panel and the GW
       webstore check (en-GB, en-US, en-AU). Log available vs sold out per store and the date each flipped.
-- [ ] Find ASINs for both full boxes (not split halves) on amazon.co.uk and amazon.com.
-- [ ] Keepa: scripts/fetch_keepa_stock.py already exists and needs KEEPA_API_KEY in .env
+      **Result:** scripts/fetch_killteam_armageddon.py; 27 of 69 Shopify panel stores list it. Baseline 8 Dec:
+      GW pre-order in all 3 regions (GBP 150 / USD 240 / AUD 405); indie 16 sold out, 11 available.
+      Daily step is in the Action but OFF until Emma sets repo variable KILLTEAM_ENABLED=true (~30 requests/day).
+- [x] Find ASINs for both full boxes (not split halves) on amazon.co.uk and amazon.com.
+      **Result:** main box B0H3HSYVBD (both markets; also B0H4VZQMZP, B0H46HPLKQ); Kill Team B0HTCJWZQT (.co.uk,
+      no offers yet), B0HTY5R874 (.com, one 3rd-party offer at USD 240).
+- [x] Keepa: scripts/fetch_keepa_stock.py already exists and needs KEEPA_API_KEY in .env
       (API plan ~EUR 49/month; the ~EUR 20 site plan only gives manual CSV export).
       Pull 20 Jun to now: Amazon price, lowest 3rd-party price, Buy Box seller, Best Seller Rank
       (Toys & Games), number of offers. Flag price vs list.
+      **Result:** armageddon_amazon_daily.csv / _weekly.csv + armageddon_amazon.png. Amazon itself never sold
+      either box; all 3rd-party. .com main box ~USD 249 (-15% vs 295) since launch, ~38 offers; .co.uk -11% to +5%
+      vs GBP 185, ~10 offers. Gaps: Keepa has no BSR 12 Jun-18 Nov; US rank is in Arts, Crafts & Sewing, not Toys.
 - [ ] eBay (ebay.co.uk, ebay.com): Sold items, condition New. Weekly count of sealed boxes sold
       and median sold price vs list since launch. If scraping is blocked, say so; Emma can export
       from Terapeak instead.
+      **Blocked:** ebay robots.txt disallows /sch/ (search/sold listings), so not scraped. Need a Terapeak export
+      (Sold, New, 20 Jun-now, .co.uk + .com, "Warhammer 40,000 Armageddon").
 - Output: data/jan12/armageddon_*.csv + one chart (price vs list, BSR, eBay median) 20 Jun to now.
 
 ## Task 5b: Online traffic and Amazon basket
@@ -51,4 +69,7 @@ Boxes: main Armageddon box (GBP 185 list, launched 20 Jun 2026) and Kill Team: A
 - Output: data/jan12/online_*.csv + one chart: visits YoY by country, Trends, basket BSR.
 
 ## Housekeeping
-- [ ] Split data/indie_paint_panel_daily.csv.gz by month so the repo stops growing ~12 MB/day.
+- [x] Split data/indie_paint_panel_daily.csv.gz by month so the repo stops growing ~12 MB/day.
+      **Result:** one file per day in month folders (data/indie_paint_panel_daily/YYYY-MM/YYYY-MM-DD.csv.gz,
+      ~0.43 MB/day); monthly files would still rewrite ~6 MB/day. Readers use scripts/panel_daily.py.
+      Verified by the 8 Dec Action run (75/75 stores ok).
