@@ -119,20 +119,34 @@ report the cost of each run and stop if a run would go over $1.
       (12 Christmas gifting, 9 Warhammer Academy). Weekly runs pull only the last 3 weeks. Gap: Meta shows no spend/reach.
 
 ## Task 7: Turn snapshots into trends (added 8 Dec by Claude chat)
-- [ ] Twitch history for Dawn of War 4 and Space Marine 2 from archived SteamDB pages (no new scraping): for each
+- [x] Twitch history for Dawn of War 4 and Space Marine 2 from archived SteamDB pages (no new scraping): for each
       Wayback capture of steamdb.info/app/2272360/charts/ and steamdb.info/app/2183900/charts/ (same captures used for
       dow4_weekly.csv), read the "Twitch stats" block (viewers right now, 24-hour peak). Output:
       data/jan12/dow4_twitch_weekly.csv (game, week_since_launch, max 24h Twitch peak in that week, captures). SM2 weeks 1-8.
       TwitchTracker/SullyGnome are behind bot checks; don't try to get around them.
-- [ ] GW job postings history from the Wayback Machine: captures of jobs.games-workshop.com/search-and-apply (and the
+      **Result:** dow4_twitch_weekly.csv (from the same SteamDB Wayback captures; copies kept in data/private/). Peak Twitch
+      viewers (max of captured 24h peaks): DoW4 week 1 42,122, week 2 26,300 (1 capture so far); SM2 week 1 195,879, week 2
+      41,124, week 3 16,102, week 4 7,529, week 5 2,664. DoW4 week 1 is ~22% of SM2's. Gaps: SM2 weeks 6-8 have no capture;
+      peaks are a floor; SM2's Twitch all-time peak (219,951) was set before its early access opened.
+- [x] GW job postings history from the Wayback Machine: captures of jobs.games-workshop.com/search-and-apply (and the
       en-GB page if separate) since Jan 2025. Per capture month: count of open roles, store roles, trade sales roles, and
       store-manager roles in cities not on the store finder. Output: data/jan12/gw_jobs_history_monthly.csv. Say plainly
       how many months have a capture.
-- [ ] TikTok #tonepro weekly (already pulled by Claude chat, Apify dataset QbZfZaON2P8We6d4W, 300 videos). The hashtag is
+      **Result:** gw_jobs_history_monthly.csv (+ _roles.csv). 17 of 23 months Jan 2025-Nov 2026 have a capture (none for
+      May-Jul 2025, Oct 2025, Feb 2026, Oct 2026). Unique roles 38-59 per capture through Sep 2026 (Aug 58, Sep 59, the
+      highest), then 27 on 23 Nov 2026 and 34 live on 8 Dec. Store roles 13-31 (31 in Aug and Sep 2026). Store-manager roles
+      in cities not on the store finder: Kyoto (Nov 2025-Jan 2026), Utsunomiya (Mar 2026), Okinawa (Apr-Jul 2026), Berlin
+      Spandau / Frankfurter Allee, Hamburg Bergedorf, Ghent (Aug-Sep 2026); "Texas", "Northeast" (Apr 2025) are regions, not
+      cities. Gap: one day per month; roles open and close between captures.
+- [x] TikTok #tonepro weekly (already pulled by Claude chat, Apify dataset QbZfZaON2P8We6d4W, 300 videos). The hashtag is
       polluted (guitar pedals, cologne, apps), so count only videos whose caption or hashtags match
       warhammer|citadel|40k|miniature|paint|games workshop|sigmar|kill team|wargam|grimdark|space marine.
       Save data/jan12/tiktok_tonepro_weekly.csv (week_start, videos, plays). Claude chat's count: 116 Warhammer videos since
       14 Sep 2026. Weekly re-pull on Mondays is optional; ask Emma before adding it (~$0.90/run).
+      **Result:** tiktok_tonepro_weekly.csv: 115 of 300 videos are Warhammer (chat counted 116; same pattern, one
+      borderline caption), all since 19 Sep 2026; 949k plays in total, 526k of them in w/c 21 Sep. Videos per week: 19 (w/c
+      21 Sep), 7-16 in Oct, 4-10 in Nov, 6 in w/c 30 Nov. Gaps: one pull of 300 videos; plays are counted at pull time.
+      Weekly re-pull NOT added (needs Emma's OK; ~$0.90/run would take the Apify plan past $5/month).
 - [x] Google review text (Task 7 add-on, no new scraping): re-download the four baseline Apify datasets
       (runs oLxjrMJJ1LW2oAdWz, qWWPrmZmeDA0YMWvB, 33dX1criFXzSje6du, aRPFHb7OsCuGDJsUG) with review text. Keep only
       place_id, store, country, date, stars, text (and Google's translated text if present). Drop reviewer names/IDs.
