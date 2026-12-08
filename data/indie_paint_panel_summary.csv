@@ -6376,7 +6376,7 @@ date,store_id,country,line,listed,available,in_stock_shelf,preorder,oos,qty_repo
 2026-12-08,cosmic_games,US,Layer,86,86,0,0,0,0,0,0
 2026-12-08,cosmic_games,US,Tech Pro,1,1,0,0,0,0,0,0
 2026-12-08,cosmic_games,US,Tone Pro,149,149,0,0,0,0,0,0
-2026-12-08,da_boss_bunka,GB,Base,55,53,0,0,2,0,0,0
+2026-12-08,da_boss_bunka,GB,Base,55,52,0,0,3,0,0,0
 2026-12-08,da_boss_bunka,GB,Layer,91,91,0,0,0,0,0,0
 2026-12-08,darkwater_games,US,Base,55,55,0,0,0,0,0,0
 2026-12-08,darkwater_games,US,Layer,88,88,0,0,0,0,0,0
@@ -6396,7 +6396,7 @@ date,store_id,country,line,listed,available,in_stock_shelf,preorder,oos,qty_repo
 2026-12-08,draco_gaming,GB,Layer,92,92,0,0,0,0,0,0
 2026-12-08,draco_gaming,GB,Tech Pro,2,2,0,0,0,0,0,0
 2026-12-08,draco_gaming,GB,Tone Pro,150,150,0,0,0,0,0,0
-2026-12-08,element_games,GB,Base,51,48,48,3,0,48,463,0
+2026-12-08,element_games,GB,Base,51,48,48,3,0,48,462,0
 2026-12-08,element_games,GB,Layer,91,59,59,32,0,59,566,0
 2026-12-08,element_games,GB,Tech Pro,2,2,2,0,0,2,20,0
 2026-12-08,element_games,GB,Tone Pro,150,149,149,1,0,149,1490,0
@@ -6407,7 +6407,7 @@ date,store_id,country,line,listed,available,in_stock_shelf,preorder,oos,qty_repo
 2026-12-08,fantasy_forged,CA,Tech Pro,2,2,0,0,0,0,0,0
 2026-12-08,fantasy_forged,CA,Tone Pro,150,150,0,0,0,0,0,0
 2026-12-08,firestorm_games,GB,Base,55,55,55,0,0,55,679,0
-2026-12-08,firestorm_games,GB,Layer,91,82,82,0,9,91,920,0
+2026-12-08,firestorm_games,GB,Layer,91,82,82,0,9,91,919,0
 2026-12-08,firestorm_games,GB,Tech Pro,2,2,2,0,0,2,36,0
 2026-12-08,firestorm_games,GB,Tone Pro,150,150,150,0,0,150,1853,0
 2026-12-08,galactic_trading_post,CA,Base,44,40,0,0,4,0,0,0

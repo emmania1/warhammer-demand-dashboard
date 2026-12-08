@@ -8534,7 +8534,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-11-09,2026-11-08,element_games,GB,Base,Base: Warplock Bronze,in_stock,10,true,,,,,
 2026-11-10,2026-11-09,element_games,GB,Base,Base: Warplock Bronze,in_stock,10,true,,,,,
 2026-11-11,2026-11-10,element_games,GB,Base,Base: Warplock Bronze,in_stock,10,true,,,,,
-2026-12-08,2026-11-11,element_games,GB,Base,Base: Warplock Bronze,in_stock,9,false,,,,,
+2026-12-08,2026-11-11,element_games,GB,Base,Base: Warplock Bronze,in_stock,8,false,,,,,
 2026-10-13,,element_games,GB,Base,Base: Wraithbone,in_stock,10,true,,,,,
 2026-10-14,2026-10-13,element_games,GB,Base,Base: Wraithbone,in_stock,10,true,,,,,
 2026-10-15,2026-10-14,element_games,GB,Base,Base: Wraithbone,in_stock,10,true,,,,,
@@ -16474,7 +16474,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-11-09,2026-11-08,firestorm_games,GB,Layer,Layer: Dorn Yellow,in_stock,1,false,,0,,,0
 2026-11-10,2026-11-09,firestorm_games,GB,Layer,Layer: Dorn Yellow,in_stock,1,false,,0,,,0
 2026-11-11,2026-11-10,firestorm_games,GB,Layer,Layer: Dorn Yellow,in_stock,1,false,,0,,,0
-2026-12-08,2026-11-11,firestorm_games,GB,Layer,Layer: Dorn Yellow,in_stock,2,false,,1,,,0
+2026-12-08,2026-11-11,firestorm_games,GB,Layer,Layer: Dorn Yellow,in_stock,1,false,,0,,,0
 2026-10-13,,firestorm_games,GB,Layer,Layer: Elysian Green,in_stock,18,false,,,,,
 2026-10-14,2026-10-13,firestorm_games,GB,Layer,Layer: Elysian Green,in_stock,18,false,,0,,,0
 2026-10-15,2026-10-14,firestorm_games,GB,Layer,Layer: Elysian Green,in_stock,18,false,,0,,,0
