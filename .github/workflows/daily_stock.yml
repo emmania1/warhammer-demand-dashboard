@@ -26,6 +26,10 @@ on:
         description: "Fail on purpose before collecting anything, to test the Slack alert"
         type: boolean
         default: false
+      amazon_top100:
+        description: "Take the weekly Amazon hobby/tabletop top-100 snapshot now (Keepa, ~100 tokens)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -173,10 +177,49 @@ jobs:
           find data -type f -size +50M -printf '::warning::%p is %s bytes (guard fails at 90 MB)\n'
           du -b data/*.gz | awk '{printf "  %-45s %.1f MB\n", $2, $1/1048576}'
 
+  amazon_top100:
+    # Weekly (Mondays): Amazon top 100 in UK Tabletop & Miniature Gaming and US Figure Kits, count of GW items.
+    # Keepa /bestsellers = 50 tokens per chart (~100/week) + 1 token per new ASIN; brands cached in config/.
+    # Runs after the daily snapshot has committed, so waiting for Keepa tokens never delays the daily data.
+    needs: [check, snapshot]
+    if: >-
+      needs.check.outputs.skip != 'true' &&
+      ((github.event_name == 'schedule' && github.event.schedule == '15 7 * * *') || github.event.inputs.amazon_top100 == 'true')
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - id: day
+        run: echo "monday=$([ "$(date -u +%u)" = 1 ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-python@v5
+        if: steps.day.outputs.monday == 'true' || github.event.inputs.amazon_top100 == 'true'
+        with:
+          python-version: "3.12"
+      - name: Amazon top-100 snapshot (Keepa)
+        if: steps.day.outputs.monday == 'true' || github.event.inputs.amazon_top100 == 'true'
+        env:
+          KEEPA_API_KEY: ${{ secrets.KEEPA_API_KEY }}
+        run: |
+          pip install requests pandas
+          python -u scripts/keepa_top100_weekly.py snapshot
+      - name: Commit
+        if: steps.day.outputs.monday == 'true' || github.event.inputs.amazon_top100 == 'true'
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898733+github-actions[bot]@users.noreply.github.com"
+          git add data/jan12/online_amazon_top100_snapshots.csv data/jan12/online_amazon_top100_weekly.csv config/keepa_asin_brands.csv
+          git diff --cached --quiet && exit 0
+          git commit -m "Amazon top-100 snapshot $(date -u +%Y-%m-%d)"
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin main && git push origin HEAD:main && exit 0
+            git rebase --abort 2>/dev/null || true; sleep 10
+          done
+          exit 1
+
   alert:
     # Same-day Slack DM when any job in this run fails: which step, and the error lines from its log.
     # Needs repo secret SLACK_WEBHOOK_URL (a Slack incoming webhook pointed at your own DM).
-    needs: [check, snapshot]
+    needs: [check, snapshot, amazon_top100]
     if: failure()
     runs-on: ubuntu-latest
     steps:
