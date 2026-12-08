@@ -1,0 +1,611 @@
+store_id,name,city,country,lat,lng
+D32G1,Warhammer - Graz,Graz,AT,47.06904,15.44229
+D32AI1,Warhammer - Innsbruck,Innsbruck,AT,47.266012,11.384097
+GWK7,Warhammer - Klagenfurt,Klagenfurt,AT,46.623225,14.309515
+L4,Warhammer - Linz,Linz,AT,48.297406,14.289816
+D32W7,Warhammer - Vienna 04,Wien,AT,48.196303,16.338607
+GWW4,Warhammer - Wien 02,Wien,AT,48.185302,16.418391
+94,Warhammer - Adelaide,Adelaide,AU,-34.92173,138.60356
+66,Warhammer - Albury,Albury,AU,-36.081058,146.920567
+48,Warhammer - Ascot Vale,Ascot Vale,AU,-37.776284,144.915239
+78,Warhammer - Baldivis,Baldivis,AU,-32.333037,115.813839
+83,Warhammer - Ballarat,Ballarat,AU,-37.562682,143.861696
+82,Warhammer - Baulkham Hills,Baulkham Hills,AU,-33.760387,150.992758
+65,Warhammer - Belconnen,Belconnen,AU,-35.241687,149.06375
+70,Warhammer - Bendigo,Bendigo,AU,-36.761065,144.279802
+64,Warhammer - Brisbane,Brisbane,AU,-27.465296,153.030637
+45,Warhammer - Broadbeach,Broadbeach,AU,-28.028187,153.430221
+90,Warhammer - Cairns,Cairns,AU,-16.92335,145.77645
+79,Warhammer - Capalaba,Capalaba,AU,-27.534806,153.206687
+92,Warhammer - Chadstone,Chadstone,AU,-37.887846,145.082586
+89,Warhammer - Chatswood,Chatswood,AU,-33.795959,151.185893
+75,Warhammer - Erina,Erina,AU,-33.434868,151.388851
+81,Warhammer - Frankston,Frankston,AU,-38.143333,145.122026
+29,Warhammer - Fremantle,Fremantle,AU,-32.052261,115.749235
+56,Warhammer - Geelong,Geelong,AU,-38.149354,144.360646
+57,Warhammer - Hobart,Hobart,AU,-42.880346,147.325398
+47,Warhammer - Joondalup,Joondalup,AU,-31.739418,115.769556
+88,Warhammer - Karrinyup,Karrinyup,AU,-31.877348,115.778169
+68,Warhammer - Launceston,Launceston,AU,-41.435953,147.140447
+54,Warhammer - Maroochydore,Maroochydore,AU,-26.651795,153.092053
+8,Warhammer - Melbourne,Melbourne,AU,-37.813069,144.970435
+4,Warhammer - Miranda,Miranda,AU,-34.033889,151.101124
+17,Warhammer - Mt Gravatt,Upper Mount Gravatt,AU,-27.560387,153.083397
+93,Warhammer - Narellan,Narellan,AU,-34.041788,150.736988
+3,Warhammer - Newcastle (NSW),Newcastle,AU,-32.92665,151.778637
+62,Warhammer - Parramatta,Parramatta,AU,-33.812866,151.005894
+69,Warhammer - Penrith,Penrith,AU,-33.753043,150.695808
+87,Warhammer - Perth (AU),Perth,AU,-31.951846,115.855009
+73,Warhammer - Phillip,Woden,AU,-35.346261,149.087689
+86,Warhammer - Sydney,Sydney,AU,-33.874243,151.208372
+59,Warhammer - Townsville,Hyde Park,AU,-19.271821,146.790713
+51,Warhammer - Warradale,Warradale,AU,-35.008874,138.538733
+18,Warhammer - Wollongong,Wollongong,AU,-34.425234,150.893719
+19,Warhammer Chermside,Chermside,AU,-27.384854,153.03237
+85,Warhammer Modbury,Modbury,AU,-34.832619,138.686043
+49,Warhammer Ringwood,Ringwood,AU,-37.816883,145.224706
+ZM,Warhammer - Antwerpen,Antwerpen,BE,51.219823,4.403314
+B2,Warhammer - Bruxelles,Bruxelles,BE,50.846292,4.349486
+ZG,Warhammer - Gent,Gent,BE,51.053147,3.723251
+L3,Warhammer - Liège,Liège,BE,50.64277,5.573945
+N4,Warhammer - Namur,Namur,BE,50.465762,4.865551
+C31,Games Workshop - Appleby Village,Burlington,CA,43.368421,-79.754627
+040,Games Workshop - Kelowna,Kelowna,CA,49.860775,-119.490249
+C09,Games Workshop - Victoria,Victoria,CA,48.426628,-123.36655
+C15,Warhammer - Chinook Centre,Calgary,CA,50.995634,-114.074542
+C28,Warhammer - Durham Centre,Ajax,CA,43.863483,-79.02519
+C35,Warhammer - Fairway Road,Kitchener,CA,43.421025,-80.447291
+C22,Warhammer - Halifax,Halifax,CA,44.646209,-63.618339
+C30,Warhammer - Highgate Village,Burnaby,CA,49.219091,-122.95717
+045,Warhammer - Mississauga,Mississauga,CA,43.611953,-79.578219
+C36,Warhammer - Montreal,Montreal,CA,45.502759,-73.571274
+2043,Warhammer - Red Deer,Red Deer,CA,52.233969,-113.816507
+038,Warhammer - Regina,Regina,CA,50.445663,-104.530105
+2044,Warhammer - Royal Cachet Plaza,Concord,CA,43.840247,-79.492532
+2039,Warhammer - Saint John,Saint John,CA,45.247984,-66.103543
+GWC42,Warhammer - Saskatoon,Saskatoon,CA,52.147554,-106.568523
+037,Warhammer - Surrey,Surrey,CA,49.045887,-122.797002
+C32,Warhammer - West Edmonton,Edmonton,CA,53.522825,-113.623118
+C04,Warhammer - White Oaks Mall,London,CA,42.930628,-81.224716
+C20,Warhammer - Winnipeg,Winnipeg,CA,49.826981,-97.10682
+C06,Warhammer - Yonge and Lawrence,Toronto,CA,43.729126,-79.402926
+C33,Warhammer Coliseum Shopping Center,Ottawa,CA,45.353884,-75.805862
+C12,Warhammer- Kingsway,Edmonton,CA,53.562287,-113.505616
+SV1,Warhammer - Genève,Genève,CH,46.19858,6.142567
+SZ1,Warhammer- Zürich,Zürich,CH,47.373537,8.535515
+X5,Games Workshop - Huangpu,Shanghai,CN,31.20933,121.47803
+ZX9,Warhammer - Book City,Shanghai,CN,45.073351,7.67789
+K1,Warhammer - Morrison Hill,Wan Chai,CN,22.277837,114.180046
+ZX6,Warhammer - Xinhua Road,Changning District,CN,31.205759,121.418523
+D32B14,Warhammer -  Berlin 04,Berlin,DE,52.521981,13.403103
+W3,Warhammer -  Wuppertal,Wuppertal,DE,51.261165,7.146387
+GWA3,Warhammer - Aachen,Aachen,DE,50.772863,6.089244
+GWA2,Warhammer - Augsburg,Augsburg,DE,48.366776,10.892864
+GWB3,Warhammer - Berlin 03,Berlin,DE,52.50461,13.337152
+GWB2,Warhammer - Berlin 2,Berlin,DE,52.51374,13.472325
+BC,Warhammer - Bielefeld,Bielefeld,DE,52.022834,8.531421
+D32B7,Warhammer - Bochum,Bochum,DE,51.480143,7.221643
+GWB8,Warhammer - Braunschweig,Braunschweig,DE,52.261976,10.523251
+GWB5,Warhammer - Bremen,Bremen,DE,53.079861,8.804024
+D3C1,Warhammer - Chemnitz,Chemnitz,DE,50.832291,12.920237
+D7,Warhammer - Darmstadt,Darmstadt,DE,49.869776,8.652071
+GWD2,Warhammer - Dortmund,Dortmund,DE,51.511918,7.462964
+GWD8,Warhammer - Dresden,Dresden,DE,51.051109,13.732821
+GWD5,Warhammer - Duisburg,Duisburg,DE,51.430943,6.769246
+D6,Warhammer - Düsseldorf,Düsseldorf,DE,51.228343,6.790272
+GWE1,Warhammer - Erfurt,Erfurt,DE,50.974991,11.0316
+D32E3,Warhammer - Erlangen,Erlangen,DE,49.596671,11.003945
+D32E4,Warhammer - Essen,Essen,DE,51.455575,7.009202
+DF5,Warhammer - Frankfurt,Frankfurt,DE,50.112463,8.680769
+D32G3,Warhammer - Gelsenkirchen,Gelsenkirchen,DE,51.507531,7.099915
+D32G2,Warhammer - Göttingen,Göttingen,DE,51.533442,9.936739
+GWH4,Warhammer - Halle,Halle Saale,DE,51.487182,11.966784
+D32H6,Warhammer - Hamburg 03,Hamburg,DE,53.486493,10.215585
+GWH8,Warhammer - Hamburg 04,Hamburg,DE,53.549215,9.993985
+H5,Warhammer - Hamm,Hamm,DE,51.682097,7.820772
+GWH3,Warhammer - Hannover,Hannover,DE,52.372187,9.736827
+GERH7,Warhammer - Heidelberg,Heidelberg,DE,49.409131,8.694213
+GWI1,Warhammer - Ingolstadt,Ingolstadt,DE,48.764245,11.428191
+DJ1,Warhammer - Jena,Jena,DE,50.928225,11.587636
+GWK1,Warhammer - Karlsruhe,Karlsruhe,DE,49.010748,8.395363
+GWK5,Warhammer - Kassel,Kassel,DE,51.312496,9.493816
+GWK6,Warhammer - Kiel,Kiel,DE,54.322999,10.136654
+D32K8,Warhammer - Koblenz,Koblenz,DE,50.358363,7.591939
+K9,Warhammer - Konstanz,Konstanz,DE,47.659074,9.171539
+GWK2,Warhammer - Köln,Köln,DE,50.935637,6.950704
+GWL1,Warhammer - Leipzig,Leipzig,DE,51.338827,12.374964
+GWL3,Warhammer - Leverkusen,Leverkusen,DE,51.032249,6.983202
+GWL2,Warhammer - Lübeck,Lübeck,DE,53.864384,10.686616
+DM7,Warhammer - Magdeburg,Magdeburg,DE,52.135692,11.639175
+M6,Warhammer - Mainz,Mainz,DE,50.000686,8.26479
+GWM1,Warhammer - Mannheim,Mannheim,DE,49.487801,8.463778
+GWM2,Warhammer - Mönchengladbach,Mönchengladbach,DE,51.195231,6.442799
+GWM3,Warhammer - München,München,DE,48.133525,11.577095
+D32M8,Warhammer - München 02,München,DE,48.146776,11.45857
+GWM5,Warhammer - Münster,Münster,DE,51.959144,7.635255
+GWN2,Warhammer - Neuss,Neuss,DE,51.197441,6.693825
+GWN1,Warhammer - Nürnberg,Nürnberg,DE,49.449063,11.072828
+GWO3,Warhammer - Oldenburg,Oldenburg,DE,53.139451,8.214283
+D32O4,Warhammer - Osnabrück,Osnabrück,DE,52.274125,8.048405
+GWP2,Warhammer - Paderborn,Paderborn,DE,51.71767,8.750934
+D32R1,Warhammer - Regensburg,Regensburg,DE,49.01896,12.095618
+D32S4,Warhammer - Saarbrücken,Saarbrücken,DE,49.237138,6.994301
+D32S5,Warhammer - Schweinfurt,Schweinfurt,DE,50.045087,10.232577
+DS6,Warhammer - Siegen,Siegen,DE,50.874434,8.021506
+GWS2,Warhammer - Solingen,Solingen,DE,51.169691,7.084689
+GWB9,Warhammer - Spandau,Berlin,DE,52.538603,13.206934
+GWS1,Warhammer - Stuttgart,Stuttgart,DE,48.773636,9.175093
+DT2,Warhammer - Trier,Trier,DE,49.754579,6.635377
+GWU1,Warhammer - Ulm,Ulm,DE,48.399738,9.996377
+GWW2,Warhammer - Wiesbaden,Wiesbaden,DE,50.080523,8.240053
+GWW6,Warhammer - Wurzburg,Würzburg,DE,49.791356,9.928499
+GWB6,Warhammer Bonn,Bonn,DE,50.736255,7.098466
+DF4,Warhammer Flensburg,Flensburg,DE,54.782349,9.435841
+GERR2,Warhammer Rostock,Rostock,DE,54.089709,12.136097
+DS7,Warhammer Schwerin,Schwerin,DE,53.626251,11.412698
+Z5,Warhammer - Aarhus,Aarhus C,DK,56.157763,10.205826
+Z4,Warhammer - København,København,DK,55.678635,12.57252
+CSR VGV,Ministratum Outpost,Imperial Palace,EH,-80.702467,-26.245209
+3202,Warhammer - Argüelles,Madrid,ES,40.431373,-3.71432
+3207,Warhammer - Bernabéu,Madrid,ES,40.456487,-3.689406
+3208,Warhammer - Bilbao,Bilbao,ES,43.258636,-2.941021
+3213,Warhammer - Deu i Mata,Barcelona,ES,41.389063,2.137113
+3221,Warhammer - Gaudí,Barcelona,ES,41.409065,2.174736
+3224,Warhammer - Girona,Girona,ES,41.97773,2.818627
+3210,Warhammer - Goya,Madrid,ES,40.422431,-3.677134
+3212,Warhammer - Málaga,Málaga,ES,36.719148,-4.429565
+3206,Warhammer - Palma,Palma de Mallorca,ES,39.578255,2.647976
+3220,Warhammer - Pamplona,Pamplona,ES,42.812228,-1.655597
+3216,Warhammer - Roger de Lluria,Barcelona,ES,41.39346,2.168162
+3211,Warhammer - Sevilla,Sevilla,ES,37.393087,-5.981647
+S3225,Warhammer - València,València,ES,39.469336,-0.380258
+3205,Warhammer - Zaragoza,Zaragoza,ES,41.646215,-0.880553
+EA1,Warhammer Alicante,Alicante,ES,38.342822,-0.490085
+EM7,Warhammer Murcia,Murcia,ES,37.986051,-1.129814
+N32ZX,Warhammer - Helsinki,Helsinki,FI,60.169892,24.93182
+A1,Warhammer - Aix En Provence,Aix en Provence,FR,43.528395,5.445377
+A2,Warhammer - Amiens,Amiens,FR,49.894536,2.298632
+FA5,Warhammer - Angers 01,Angers,FR,47.469165,-0.550302
+A4,Warhammer - Avignon,Avignon,FR,43.949315,4.811836
+FB6,Warhammer - Besançon,Besançon,FR,47.237092,6.027318
+B5,Warhammer - Bordeaux,Bordeaux,FR,44.841137,-0.57842
+B4,Warhammer - Brest,Brest,FR,48.391955,-4.485033
+C1,Warhammer - Caen,Caen,FR,49.183732,-0.365806
+C2,Warhammer - Clermont Ferrand,Clermont-Ferrand,FR,45.778439,3.081509
+D1,Warhammer - Dijon,Dijon,FR,47.324372,5.044619
+FG03,Warhammer - Grenoble,Grenoble,FR,45.189395,5.728171
+H1,Warhammer - Le Havre,Le Havre,FR,49.495546,0.112802
+L7,Warhammer - Le Mans,Le Mans,FR,48.003748,0.198948
+L2,Warhammer - Lille,Lille,FR,50.636021,3.059773
+L5,Warhammer - Limoges,Limoges,FR,45.829814,1.256064
+L1,Warhammer - Lyon 01 Joseph Serlin,Lyon,FR,45.767348,4.835522
+L6,Warhammer - Lyon 06 Brotteaux,Lyon,FR,45.765315,4.856925
+M5,Warhammer - Marseille,Marseille,FR,43.290869,5.379237
+M2,Warhammer - Metz,Metz,FR,49.118508,6.17771
+M4,Warhammer - Mulhouse,Mulhouse,FR,47.747006,7.335695
+N2,Warhammer - Nancy,Nancy,FR,48.691964,6.181431
+N1,Warhammer - Nantes,Nantes,FR,47.216795,-1.552059
+N3,Warhammer - Nice,Nice,FR,43.700436,7.273949
+N5,Warhammer - Nîmes,Nîmes,FR,43.836469,4.361196
+O1,Warhammer - Orléans,Orléans,FR,47.901609,1.901259
+F32PC,Warhammer - Paris 01,Paris,FR,48.861608,2.348523
+P1,Warhammer - Paris 06,Paris,FR,48.852168,2.342573
+PA,Warhammer - Paris 09,Paris,FR,48.878785,2.349094
+P4,Warhammer - Paris 12,Paris,FR,48.846665,2.376112
+P2,Warhammer - Paris 14e,Paris,FR,48.8242,2.324177
+P7,Warhammer - Paris 15e,Paris,FR,48.841256,2.29856
+P6,Warhammer - Pau,Pau,FR,43.295967,-0.373963
+P5,Warhammer - Perpignan,Perpignan,FR,42.698956,2.896223
+R3,Warhammer - Reims,Reims,FR,49.257723,4.040465
+R1,Warhammer - Rennes,Rennes,FR,48.111093,-1.677387
+R2,Warhammer - Rouen,Rouen,FR,49.438873,1.097778
+FRAS3,Warhammer - Saint Etienne,Saint Etienne,FR,45.438078,4.389529
+S4,Warhammer - Strasbourg,Strasbourg,FR,48.58179,7.747214
+FT3,Warhammer - Toulon,Toulon,FR,43.120826,5.931898
+T2,Warhammer - Toulouse,Toulouse,FR,43.601573,1.443235
+T1,Warhammer - Tours,Tours,FR,47.392673,0.686142
+V1,Warhammer - Versailles,Versailles,FR,48.800742,2.128312
+B3,Warhammer Boulogne-Billancourt,Boulogne Billancourt,FR,48.832658,2.239696
+M3,Warhammer Montpellier,Montpellier,FR,43.610169,3.87582
+L9,Games Workshop - Warhammer World,Nottingham,GB,52.941318,-1.173603
+DL,Wahammer - Derry/Londonderry,Derry/Londonderry,GB,54.996015,-7.321588
+A1,Warhammer - Aberdeen,Aberdeen,GB,57.149029,-2.098151
+A6,Warhammer - Altrincham,Altrincham,GB,53.384678,-2.351683
+A7,Warhammer - Ashford,Ashford,GB,51.148472,0.869788
+A4,Warhammer - Aylesbury,Aylesbury,GB,51.816232,-0.813339
+A3,Warhammer - Ayr,Ayr,GB,55.462617,-4.630251
+BR,Warhammer - Banbury,Banbury,GB,52.061988,-1.337583
+BJ,Warhammer - Barnstaple,Barnstaple,GB,51.079557,-4.056415
+BB,Warhammer - Basingstoke,Basingstoke,GB,51.26366,-1.086721
+B0,Warhammer - Bath,Bath,GB,51.379227,-2.360979
+BI,Warhammer - Bedford,Bedford,GB,52.137921,-0.468147
+BT,Warhammer - Belfast,Belfast,GB,54.59737,-5.932803
+BV,Warhammer - Birmingham,Birmingham,GB,52.479997,-1.897204
+B9,Warhammer - Blackpool,Blackpool,GB,53.818319,-3.053467
+B8,Warhammer - Bolton,Bolton,GB,53.58056,-2.428468
+BL,Warhammer - Boston,Boston,GB,52.980116,-0.019834
+B7,Warhammer - Bournemouth,Bournemouth,GB,50.719943,-1.884265
+BO,Warhammer - Bradford,Bradford,GB,53.793999,-1.752605
+B3,Warhammer - Brighton,Brighton,GB,50.821595,-0.14082
+B4,Warhammer - Bristol,Bristol,GB,51.455666,-2.591317
+B6,Warhammer - Bromley,Bromley,GB,51.402322,0.016727
+BH,Warhammer - Burton-upon-Trent,Burton-upon-Trent,GB,52.802611,-1.635023
+BK,Warhammer - Bury,Bury,GB,53.593185,-2.296563
+BS,Warhammer - Bury St Edmunds,Bury St Edmunds,GB,52.247267,0.709824
+C1,Warhammer - Cambridge,Cambridge,GB,52.200955,0.125639
+CA,Warhammer - Canterbury,Canterbury,GB,51.278322,1.082776
+CL,Warhammer - Cardiff,Cardiff,GB,51.48034,-3.180052
+C0,Warhammer - Carlisle,Carlisle,GB,54.894734,-2.932893
+CG,Warhammer - Carmarthen,Carmarthen,GB,51.85559,-4.3063
+CN,Warhammer - Chatham,Chatham,GB,51.383736,0.524435
+C8,Warhammer - Chelmsford,Chelmsford,GB,51.732162,0.477093
+C7,Warhammer - Cheltenham,Cheltenham,GB,51.901399,-2.073847
+C2,Warhammer - Chester,Chester,GB,53.189874,-2.893239
+CE,Warhammer - Chesterfield,Chesterfield,GB,53.236373,-1.427409
+C6,Warhammer - Colchester,Colchester,GB,51.887923,0.903118
+CM,Warhammer - Coventry,Coventry,GB,52.409713,-1.509654
+C9,Warhammer - Crawley,Crawley,GB,51.11592,-0.187866
+CF,Warhammer - Crewe,Crewe,GB,53.096555,-2.441233
+CB,Warhammer - Cribbs Causeway,Bristol,GB,51.52423,-2.594418
+C4,Warhammer - Croydon,Croydon,GB,51.37507,-0.096942
+CD,Warhammer - Cwmbran,Cwmbran,GB,51.653366,-3.022207
+D5,Warhammer - Darlington,Darlington,GB,54.524665,-1.557383
+D1,Warhammer - Derby,Derby,GB,52.923061,-1.479014
+D4,Warhammer - Doncaster,Doncaster,GB,53.522977,-1.132776
+D8,Warhammer - Dudley,Dudley,GB,52.479464,-2.109773
+D3,Warhammer - Dundee,Dundee,GB,56.462244,-2.970466
+D7,Warhammer - Durham,Durham,GB,54.777307,-1.581226
+E5,Warhammer - Eastbourne,Eastbourne,GB,50.767308,0.284782
+EB,Warhammer - Edinburgh,Edinburgh,GB,55.951313,-3.203215
+E6,Warhammer - Enfield,Enfield,GB,51.653772,-0.092978
+E7,Warhammer - Epsom,Epsom,GB,51.334368,-0.263961
+E9,Warhammer - Exeter,Exeter,GB,50.721583,-3.531717
+F1,Warhammer - Falkirk,Falkirk,GB,55.99845,-3.783003
+G6,Warhammer - Glasgow,Glasgow,GB,55.859083,-4.257115
+G3,Warhammer - Gloucester,Gloucester,GB,51.864985,-2.242029
+G2,Warhammer - Guildford,Guildford,GB,51.234958,-0.571883
+HG,Warhammer - Harrogate,Harrogate,GB,53.991865,-1.537063
+H7,Warhammer - Hemel Hempstead,Hemel Hempstead,GB,51.75217,-0.471982
+H8,Warhammer - Hereford,Hereford,GB,52.056602,-2.719774
+HW,Warhammer - High Wycombe,High Wycombe,GB,51.629271,-0.753759
+HA,Warhammer - Huddersfield,Huddersfield,GB,53.646499,-1.78398
+H4,Warhammer - Hull,Hull,GB,53.744206,-0.340889
+I3,Warhammer - Inverness,Inverness,GB,57.480025,-4.225249
+I1,Warhammer - Ipswich,Ipswich,GB,52.058966,1.149538
+I4,Warhammer - Isle of Wight,Newport,GB,50.698276,-1.295003
+K4,Warhammer - Kendal,Kendal,GB,54.328596,-2.744429
+K3,Warhammer - Kettering,Kettering,GB,52.400389,-0.728591
+K5,Warhammer - Kings Lynn,Kings Lynn,GB,52.755403,0.398156
+K1,Warhammer - Kingston,Kingston,GB,51.412026,-0.302328
+L5,Warhammer - Leamington Spa,Leamington Spa,GB,52.290137,-1.53789
+L1,Warhammer - Leeds (Central),Leeds,GB,53.795836,-1.542295
+L2,Warhammer - Leicester,Leicester,GB,52.635587,-1.134435
+L7,Warhammer - Lincoln,Lincoln,GB,53.228966,-0.539118
+L3,Warhammer - Liverpool,Liverpool,GB,53.406182,-2.981006
+LB,Warhammer - Loughborough,Loughborough,GB,52.773548,-1.205827
+M6,Warhammer - Maidenhead,Maidenhead,GB,51.522199,-0.723828
+M1,Warhammer - Maidstone,Maidstone,GB,51.273529,0.520701
+MN,Warhammer - Manchester,Manchester,GB,53.483362,-2.243255
+MA,Warhammer - Metro Centre,Gateshead,GB,54.954057,-1.690129
+M4,Warhammer - Middlesbrough,Middlesbrough,GB,54.577049,-1.235352
+M7,Warhammer - Milton Keynes,Milton Keynes,GB,52.042545,-0.759524
+N7,Warhammer - Newbury,Newbury,GB,51.398974,-1.325945
+N9,Warhammer - Newcastle,Newcastle,GB,54.973368,-1.611921
+N8,Warhammer - Northampton,Northampton,GB,52.237305,-0.892811
+NR,Warhammer - Norwich,Norwich,GB,52.625852,1.294652
+N3,Warhammer - Nottingham,Nottingham,GB,52.952355,-1.152054
+N6,Warhammer - Nuneaton,Nuneaton,GB,52.522939,-1.466371
+O1,Warhammer - Oxford,Oxford,GB,51.753433,-1.260954
+P8,Warhammer - Perth,Perth,GB,56.394859,-3.432077
+P4,Warhammer - Peterborough,Peterborough,GB,52.571148,-0.243261
+P3,Warhammer - Plymouth,Plymouth,GB,50.372512,-4.14436
+P5,Warhammer - Poole,Poole,GB,50.718267,-1.982485
+P1,Warhammer - Portsmouth,Portsmouth,GB,50.799769,-1.088325
+R1,Warhammer - Reading,Reading,GB,51.455135,-0.976381
+R2,Warhammer - Romford,Romford,GB,51.578087,0.181106
+R5,Warhammer - Rotherham,Rotherham,GB,53.430568,-1.355768
+SD,Warhammer - Salisbury,Salisbury,GB,51.069566,-1.794006
+S1,Warhammer - Sheffield (Central),Sheffield,GB,53.375471,-1.475396
+SQ,Warhammer - Shrewsbury,Shrewsbury,GB,52.707485,-2.755385
+SA,Warhammer - Solihull,Solihull,GB,52.414731,-1.776668
+SK,Warhammer - South Shields,South Shields,GB,54.998086,-1.431193
+S2,Warhammer - Southampton,Southampton,GB,50.901904,-1.401509
+SL,Warhammer - Southend,Southend,GB,51.540184,0.713546
+S9,Warhammer - St Albans,St Albans,GB,51.750952,-0.341577
+S8,Warhammer - Staines,Staines,GB,51.433517,-0.514571
+SJ,Warhammer - Stevenage,Stevenage,GB,51.900289,-0.20078
+SF,Warhammer - Stirling,Stirling,GB,56.115676,-3.93712
+SP,Warhammer - Stockport,Stockport,GB,53.411347,-2.159096
+H2,Warhammer - Stoke,Stoke on Trent,GB,53.024975,-2.175941
+SH,Warhammer - Stratford,Stratford-upon-Avon,GB,52.193254,-1.7099
+SC,Warhammer - Sunderland,Sunderland,GB,54.907046,-1.384284
+S0,Warhammer - Swansea,Swansea,GB,51.620833,-3.945027
+SM,Warhammer - Swindon,Swindon,GB,51.560672,-1.785934
+T8,Warhammer - Taunton,Taunton,GB,51.014443,-3.099378
+T9,Warhammer - Tottenham Court Road,London,GB,51.518289,-0.131657
+T2,Warhammer - Truro,Truro,GB,50.264132,-5.048383
+T4,Warhammer - Tunbridge Wells,Tunbridge Wells,GB,51.135612,0.263155
+U2,Warhammer - Uxbridge,Uxbridge,GB,51.54427,-0.474531
+WF,Warhammer - Wakefield,Wakefield,GB,53.682552,-1.498813
+W5,Warhammer - Walsall,Walsall,GB,52.584612,-1.979817
+WE,Warhammer - Warrington,Warrington,GB,53.388773,-2.595796
+W2,Warhammer - Watford,Watford,GB,51.654459,-0.392264
+WC,Warhammer - Wigan,Wigan,GB,53.547926,-2.629679
+W4,Warhammer - Winchester,Winchester,GB,51.064231,-1.315747
+WK,Warhammer - Woking,Woking,GB,51.319291,-0.556423
+W3,Warhammer - Wolverhampton,Wolverhampton,GB,52.585966,-2.126216
+WR,Warhammer - Worcester,Worcester,GB,52.192444,-2.222022
+WH,Warhammer - Worthing,Worthing,GB,50.812158,-0.37018
+Y1,Warhammer - York,York,GB,53.960357,-1.085245
+BQ,Warhammer- Basildon,Basildon,GB,51.572209,0.463113
+CK,Warhammer - Cork,Cork,IE,51.901059,-8.469907
+DU,Warhammer - Dublin,Dublin,IE,53.346997,-6.263096
+3203,Warhammer - Bologna,Bologna,IT,44.494562,11.340224
+3212,Warhammer - Genova,Genova,IT,44.411499,8.931259
+3217,Warhammer - Milano,Milano,IT,45.461223,9.181347
+3207,Warhammer - Modena,Modena,IT,44.643667,10.924252
+3209,Warhammer - Monza,Monza,IT,45.584046,9.271369
+3210,Warhammer - Padova,Padova,IT,45.404083,11.879322
+3204,Warhammer - Roma 1,Roma,IT,41.878169,12.515978
+3211,Warhammer - Roma 3,Roma,IT,41.925588,12.508882
+IR4,Warhammer - Roma Centro,Roma,IT,41.897187,12.469512
+3202,Warhammer - Torino,Torino,IT,45.073351,7.677903
+3215,Warhammer - Verona,Verona,IT,45.441758,10.995426
+IF4,Warhammer Florence,Firenze,IT,43.771,11.269462
+X15,Warhammer - Chiba,Chiba-shi,JP,35.611659,140.11669
+X19,Warhammer - Fukuoka-Daimyo,Fukuoka-shi,JP,33.589662,130.392633
+X26,Warhammer - Hachioji,Tokyo,JP,35.657377,139.338789
+J3208,Warhammer - Harajuku,Shibuya-ku,JP,35.670936,139.70787
+X25,Warhammer - Hiroshima,Hiroshima-shi,JP,34.373485,132.394554
+J32X4,Warhammer - Ikebukuro,Toshima-ku,JP,35.731336,139.709599
+J3298,Warhammer - Jimbocho,Chiyoda-Ku,JP,35.696709,139.757639
+4045,Warhammer - Kanazawa,Kanazawa-shi,JP,36.560126,136.654205
+x36,Warhammer - Kashiwa,Kashiwa,JP,35.864272,139.966679
+x35,Warhammer - Kawaguchi,Kawaguchi-shi,JP,35.805771,139.717231
+x22,Warhammer - Kawasaki,Kawasaki-shi,JP,35.52626,139.703088
+J32X9,Warhammer - Kobe-Sannomiya,Kobe-shi,JP,34.689785,135.18942
+X28,Warhammer - Kyoto - Kawaramachi,Kyoto-shi,JP,35.005081,135.769609
+X16,Warhammer - Machida,Machida-shi,JP,35.541743,139.449518
+X20,Warhammer - Nagoya-Osu,Nagoya-shi,JP,35.157938,136.90078
+J32X5,Warhammer - Namba,Osaka-shi,JP,34.662837,135.504855
+x32,Warhammer - Nippori,Arakawa,JP,35.729165,139.772808
+X18,Warhammer - Omiya,Saitama-shi,JP,35.906105,139.620325
+X37,Warhammer - Sapporo,Sapporo,JP,43.057862,141.347754
+x34,Warhammer - Sasebo,Sasebo,JP,33.171095,129.721487
+J32X23,Warhammer - Sendai,Sendai-shi,JP,38.259126,140.872315
+X24,Warhammer - Shizuoka,Shizuoka-shi,JP,34.973919,138.381029
+X30,Warhammer - Soka,Soka-shi,JP,35.829146,139.804385
+J3214,Warhammer - Tachikawa,Tachikawa-shi,JP,35.70063,139.416056
+J32X7,Warhammer - Takadanobaba,Shinjuku-ku,JP,35.710606,139.704004
+J3211,Warhammer - Yokohama,Yokohama-shi,JP,35.442159,139.648327
+X27,Warhammer - Yokosuka,Yokosuka-shi,JP,35.281784,139.668755
+X32,Warhammer Okinawa - Toyosaki,Tomigusuku,JP,26.157723,127.650918
+X17,Warhammer Store and Cafe Tokyo,Chiyoda-ku,JP,35.699649,139.770064
+X31,Warhammer Tamaplaza,Yokohama-shi,JP,35.583388,139.550914
+X29,Warhammer Utsunomiya,Utsunomiya-chi,JP,36.560294,139.884711
+RS4600,Warhammer - Gangnam,서울특별,KR,37.503176,127.025628
+ASK2,Warhammer - Publika,Kuala Lumpur,MY,3.171741,101.665343
+ZN,Warhammer - Alkmaar,Alkmaar,NL,52.629179,4.750809
+ZR,Warhammer - Amersfoort,Amersfoort,NL,52.153633,5.388703
+ZU,Warhammer - Amsterdam South,Amsterdam,NL,52.355386,4.901058
+ZT,Warhammer - Amsterdam West,Amsterdam,NL,52.372982,4.879978
+ZJ,Warhammer - Breda,Breda,NL,51.588895,4.774565
+ZE,Warhammer - Den Haag,Den Haag,NL,52.076682,4.308222
+ZF,Warhammer - Eindhoven,Eindhoven,NL,51.436371,5.474444
+Z1,Warhammer - Enschede,Enschede,NL,52.220125,6.892543
+ZQ,Warhammer - Groningen,Groningen,NL,53.218152,6.562635
+Z6,Warhammer - Maastricht,Maastricht,NL,50.850918,5.690276
+ZB,Warhammer - Rotterdam,Rotterdam,NL,51.919345,4.475964
+Z3,Warhammer - Utrecht,Utrecht,NL,52.092646,5.116196
+ZY,Warhammer - Zwolle,Zwolle,NL,52.511659,6.093512
+ZH,Warhammer - Oslo,Oslo,NO,59.914115,10.745927
+71,Warhammer - Dunedin,Dunedin,NZ,-45.869284,170.506882
+67,Warhammer - Mt Albert,Mt Albert,NZ,-36.885147,174.714198
+42,Warhammer Lower Hutt,Lower Hutt,NZ,-41.210095,174.90344
+84,Warhammer Wellington,Wellington,NZ,-41.29035,174.776086
+,Warhammer - Bydgoszcz - Wkrótce otwarcie nowego sklepu,Bydgoszcz,PL,53.121092,17.998676
+ZG2,Warhammer - Gdansk,Gdansk,PL,54.382966,18.605106
+ZK2,Warhammer - Katowice,Katowice,PL,50.259687,19.018613
+ZK1,Warhammer - Krakow,Krakow,PL,50.072114,19.945724
+ZP1,Warhammer - Poznań,Poznań,PL,52.406527,16.927928
+ZS1,Warhammer - Szczecin,Szczecin,PL,53.42574,14.551792
+ZW2,Warhammer - Warsaw,Warsaw,PL,52.231523,21.016496
+ZW3,Warhammer - Wroclaw,Wroclaw,PL,51.107419,17.037894
+GB,Warhammer - Göteborg,Göteborg,SE,57.706699,11.973014
+ZSE1,Warhammer - Malmö,Malmö,SE,55.599398,13.000866
+ZD,Warhammer - Stockholm,Stockholm,SE,59.332005,18.05975
+ASS1,Warhammer - Red House,Singapore,SG,1.305242,103.903503
+202,Columbia - Columbia Palace,Columbia,US,39.226923,-76.817809
+245,Games Workshop - Eastport Plaza,Portland,US,45.492862,-122.578075
+244,Games Workshop - Man O War,Lexington,US,38.004416,-84.446544
+254,Games Workshop - Riverbend,New Orleans,US,29.943717,-90.133954
+191,Games Workshop - Sunrise Village,Puyallup,US,47.113175,-122.291282
+248,Games Workshop - Westminster Center,Westminster,US,33.761229,-118.01065
+416,The Warhammer Citadel - Store and Cafe,Grapevine,US,32.935204,-97.078785
+269,Warhammer -  8th St Greenwich Village,New York,US,40.731192,-73.993502
+261,Warhammer - Acadia on the Green,Downers Grove,US,41.794934,-88.009856
+419,Warhammer - Allentown,Allentown,US,40.595986,-75.526456
+464,Warhammer - Amarillo,Amarillo,US,35.192183,-101.864504
+275,Warhammer - Ann Arbor,Ann Arbor,US,42.259019,-83.712502
+424,Warhammer - Apple Valley,Apple Valley,US,34.467636,-117.250943
+500,Warhammer - Arlington TX,Arlington,US,32.737518,-97.104576
+1487,"Warhammer - Athens, GA",Athens,US,33.934394,-83.30912
+466,"Warhammer - BIllings, MT",Billings,US,45.766226,-108.575747
+484,Warhammer - Bakersfield,Bakersfield,US,35.361155,-119.091367
+458,Warhammer - Baltimore 14,Mount Airy,US,39.365752,-77.161018
+409,Warhammer - Bellingham,Bellingham,US,48.720576,-122.5049
+452,Warhammer - Birmingham 02,Hoover,US,33.356692,-86.854859
+243,Warhammer - Blue Diamond Crossing,Las Vegas,US,36.03928,-115.198352
+GW428,Warhammer - Boca Raton,Boca Raton,US,26.409976,-80.122757
+286,Warhammer - Boise,Boise,US,43.612981,-116.281024
+274,Warhammer - Boulder,Boulder,US,39.99813,-105.232931
+267,Warhammer - Bridgeville,Bridgeville,US,40.369838,-80.10303
+289,Warhammer - Brookline,Brookline,US,42.3341,-71.118745
+GW471,Warhammer - Brownsville,Brownsville,US,25.951566,-97.482802
+215,Warhammer - Central Avenue,Glendale,US,34.13522,-118.258124
+438,Warhammer - Chandler,Chandler,US,33.246595,-111.8427
+277,Warhammer - Chapel View,Cranston,US,41.757346,-71.459751
+GW502,Warhammer - Chattanooga,Chattanooga,US,35.045091,-85.152166
+230,Warhammer - Chesterfield Crossing,Chesterfield,US,38.64593,-90.565966
+490,Warhammer - Chico Crossroads,Chico,US,39.723402,-121.808639
+224,Warhammer - City Walk,Sandy Springs,US,33.920704,-84.381774
+448,Warhammer - Clifton Park,Clifton Park,US,42.860631,-73.781468
+280,Warhammer - Colleyville,Colleyville,US,32.888766,-97.148359
+GW470,Warhammer - Colorado Springs,Colorado Springs,US,38.875637,-104.722286
+1489,"Warhammer - Columbus, GA",Columbus,US,32.508541,-84.963243
+234,Warhammer - Cool Springs Village,Franklin,US,35.954108,-86.819717
+276,Warhammer - Cornerbrook Plaza,South Portland,US,43.636815,-70.329962
+422,Warhammer - Corpus Christi,Corpus Christi,US,27.705543,-97.371934
+1494,Warhammer - Dallas - Casa Linda Plaza,Dallas,US,32.832823,-96.699692
+GW479,Warhammer - Daphne,Daphne,US,30.630912,-87.912554
+1200,Warhammer - Deer Grove,Palatine,US,42.13744,-88.030549
+239,Warhammer - Deerwood Village,Jacksonville,US,30.219353,-81.55433
+218,Warhammer - Denton Town Crossing,Denton,US,33.190255,-97.100062
+285,Warhammer - Des Moines,Des Moines,US,41.631348,-93.700453
+506,Warhammer - Duluth - Burning Tree Plaza,Duluth,US,46.80942,-92.171445
+255,Warhammer - Eastgate Shopping Center,Mayfield Heights,US,41.524985,-81.437049
+455,Warhammer - Easton,Easton,US,38.784224,-76.086509
+GW473,Warhammer - El Paso,El Paso,US,31.82676,-106.524185
+404,Warhammer - Elgin,Elgin,US,42.047929,-88.253031
+237,Warhammer - Entrada De Oro,Oro Valley,US,32.349972,-110.977155
+457,Warhammer - Eugene,Eugene,US,44.067286,-123.073099
+291,Warhammer - Fairwood Green,Bowie,US,38.963255,-76.787575
+298,Warhammer - Fargo,Fargo,US,46.855387,-96.860397
+456,Warhammer - Fayetteville (AR),Fayetteville,US,36.122761,-94.146888
+433,Warhammer - Fayetteville (NC),Fayetteville,US,35.064369,-78.963588
+284,Warhammer - Fitchburg,Fitchburg,US,43.018372,-89.422719
+242,Warhammer - Forest Park,Columbia,US,34.020945,-80.968614
+297,Warhammer - Fort Collins,Loveland,US,40.418945,-104.988921
+441,Warhammer - Fort Mill,Fort Mill,US,35.062339,-80.99461
+444,Warhammer - Fort Wayne,Fort Wayne,US,41.069263,-85.200592
+279,Warhammer - Fort Worth,Fort Worth,US,32.675465,-97.398853
+252,Warhammer - Fountain Place,Eden Prairie,US,44.851209,-93.434267
+283,Warhammer - Franklin,Franklin,US,42.089568,-71.424871
+405,Warhammer - Fredericksburg,Fredericksburg,US,38.30935,-77.426537
+219,Warhammer - Freeway V,Lynnwood,US,47.816594,-122.291606
+403,Warhammer - Gaithersburg,Gaithersburg,US,39.122254,-77.235224
+260,Warhammer - Garden Park Plaza,Palm Beach Garden,US,26.807826,-80.104114
+421,Warhammer - Garland,Garland,US,32.954538,-96.613763
+163,Warhammer - Geneva Commons,Geneva,US,41.895449,-88.34131
+282,Warhammer - Glenview,Glenview,US,42.072545,-87.798432
+295,Warhammer - Goodyear,Goodyear,US,33.486673,-112.363099
+445,Warhammer - Grand Rapids,Grand Rapids,US,42.914844,-85.507545
+450,Warhammer - Green Bay 01,De Pere,US,44.446835,-88.072027
+GW481,Warhammer - Green River Road,Evansville,US,37.995972,-87.491708
+173,Warhammer - Hampton Village,Rochester Hills,US,42.636718,-83.129837
+GW467,Warhammer - Harrisburg,Harrisburg,US,40.245138,-76.803024
+266,Warhammer - High Point,Victor,US,43.028058,-77.438453
+222,Warhammer - Hill Country Plaza,San Antonio,US,29.602017,-98.564199
+417,Warhammer - Hillsboro,Hillsboro,US,45.537841,-122.878876
+436,Warhammer - Holmdel,Aberdeen,US,40.398017,-74.223745
+228,Warhammer - Hyde Park Plaza,Cincinnati,US,39.146029,-84.42564
+427,Warhammer - Independence,Independence,US,39.04837,-94.353181
+401,Warhammer - Jenkintown,Jenkintown,US,40.096036,-75.126348
+475,Warhammer - Kennewick,Kennewick,US,46.224121,-119.22142
+265,Warhammer - Kent Station,Kent,US,47.384701,-122.235316
+435,Warhammer - Kingwood,Kingwood,US,30.050184,-95.247152
+461,Warhammer - Lafayette,Lafayette,US,30.158816,-92.04704
+241,Warhammer - Lake Crest Village,Sacramento,US,38.49503,-121.520873
+503,Warhammer - Lake Havasu,Lake Havasu City,US,34.569016,-114.36763
+431,Warhammer - Lakeside Plaza,Collinsville,US,38.692527,-89.978592
+259,Warhammer - Lakeview Plaza,Orland Park,US,41.604293,-87.855096
+216,Warhammer - Larwin Square,Tustin,US,33.745271,-117.817569
+423,Warhammer - Lawrence,Lawrence,US,38.925568,-95.259508
+294,Warhammer - Lawrenceville,Lawrenceville,US,33.998882,-84.069719
+412,Warhammer - Layton,Layton,US,41.10006,-111.941726
+164,Warhammer - Layton Plaza,Greenfield,US,42.958698,-88.007492
+410,Warhammer - Los Gatos,Los Gatos,US,37.228055,-121.981136
+262,Warhammer - Mallard Point,Charlotte,US,35.31205,-80.744992
+415,Warhammer - Manhattan Beach,Manhattan Beach,US,33.88043,-118.379308
+1485,Warhammer - Medford,Medford,US,42.332271,-122.86745
+439,Warhammer - Midland,Midland,US,32.011165,-102.156961
+408,Warhammer - Modesto,Modesto,US,37.677861,-120.937733
+212,Warhammer - Morningside Plaza,Fullerton,US,33.898562,-117.912061
+293,Warhammer - Mountain Marketplace,Pasadena,US,39.130831,-76.558643
+425,Warhammer - Murrieta,Murrieta,US,33.551452,-117.195985
+402,Warhammer - Naperville,Naperville,US,41.681444,-88.20554
+418,Warhammer - Naples,Naples,US,26.20984,-81.771553
+251,Warhammer - North Heights Plaza,Huber Heights,US,39.875502,-84.133795
+273,Warhammer - Northwoods Center,Wesley Chapel,US,28.174645,-82.354283
+209,Warhammer - Oakbrook Plaza,Thousand Oaks,US,34.210469,-118.846983
+426,Warhammer - Oceanside,Oceanside,US,33.207599,-117.287921
+1478,Warhammer - Olde Town at Berwick,Savannah,US,32.026153,-81.227334
+407,Warhammer - Palmdale,Palmdale,US,34.603394,-118.184546
+465,Warhammer - Paoli,Paoli,US,40.041067,-75.478565
+446,Warhammer - Peachtree,Peachtree City,US,33.422921,-84.557108
+263,Warhammer - Pender Village,Fairfax,US,38.873237,-77.372564
+429,Warhammer - Petaluma,Petaluma,US,38.236097,-122.622565
+1231,Warhammer - Pinecrest Pointe,Raleigh,US,35.896202,-78.725228
+288,Warhammer - Plainview,Plainview,US,40.784681,-73.474623
+1203,Warhammer - Portola Plaza,Mission Viejo,US,33.652285,-117.648332
+GW493,Warhammer - Potomac Festival,Woodbridge,US,38.636067,-77.294856
+406,Warhammer - Powell,Powell,US,40.157243,-83.090352
+204,Warhammer - Prairie Ridge,Pleasant Prairie,US,42.566128,-87.927308
+437,Warhammer - Prescott,Prescott,US,34.54727,-112.468744
+GW1499,Warhammer - Provo - The Festival,Orem,US,40.272775,-111.68141
+1238,Warhammer - Quail Spring Village,Oklahoma City,US,35.611021,-97.550693
+498,Warhammer - Rancho Cucamonga,Rancho Cucamonga,US,34.122198,-117.613896
+482,Warhammer - Rapid City,Rapid City,US,44.081578,-103.221893
+169,Warhammer - Red Top Plaza,Libertyville,US,42.261704,-87.9469
+1491,Warhammer - Redlands,Redlands,US,34.048781,-117.208173
+287,Warhammer - Richmond,Richmond,US,37.651751,-77.621137
+413,Warhammer - Rio Rancho,Rio Rancho,US,35.253835,-106.650262
+430,Warhammer - Riverside,Riverside,US,33.913794,-117.326264
+GW477,Warhammer - Rockford,Rockford,US,42.266308,-88.981124
+196,Warhammer - Royal Oaks,Houston,US,29.735116,-95.585759
+505,Warhammer - Saginaw TX,Saginaw,US,32.884032,-97.385475
+495,Warhammer - Saint Anthony,Saint Anthony,US,45.038712,-93.220655
+443,Warhammer - Saint Augustine,St. Augustine,US,29.879318,-81.326127
+449,Warhammer - Sarasota,Sarasota,US,27.266274,-82.468543
+257,Warhammer - Shoppes at Woodruff,Greenville,US,34.822519,-82.281023
+440,Warhammer - Shreveport,Shreveport,US,32.437764,-93.714495
+236,Warhammer - Silas Creek Crossing,Winston - Salem,US,36.070112,-80.294789
+432,Warhammer - Sioux Falls,Sioux Falls,US,43.514433,-96.758953
+497,Warhammer - South Bend,South Bend,US,41.627347,-86.229951
+434,Warhammer - Spring,Spring,US,30.022696,-95.52675
+459,Warhammer - Springfield,Springfield,US,37.160067,-93.27798
+1486,"Warhammer - Springfield, IL",Springfield,US,39.832769,-89.631012
+225,Warhammer - Square One Denver,Glendale,US,39.696217,-104.939623
+414,Warhammer - Stamford,Stamford,US,41.067914,-73.54695
+253,Warhammer - Stony Brook East,Louisville,US,38.212245,-85.588919
+171,Warhammer - Tacoma Place,Tacoma,US,47.194345,-122.460124
+GW462,Warhammer - Tallahassee,Tallahassee,US,30.507084,-84.248312
+281,Warhammer - The District,South Jordan,US,40.542265,-111.980952
+271,Warhammer - The Summit,Reno,US,39.40357,-119.750832
+235,Warhammer - Tower Center,Springfield,US,38.780442,-77.184081
+453,Warhammer - Tulsa,Bixby,US,36.012934,-95.884112
+268,Warhammer - Turkey Creek,Knoxville,US,35.903375,-84.146705
+GW480,"Warhammer - Tyler, TX",Tyler,US,32.285952,-95.305032
+208,Warhammer - Union Landing,Union City,US,37.60305,-122.06793
+GW292,Warhammer - University Commons,Round Rock,US,30.560246,-97.690613
+214,Warhammer - Ventura Village,Ventura,US,34.26417,-119.214038
+207,Warhammer - Village Center,Katy,US,29.736246,-95.776413
+GW476,Warhammer - Voorhees,Voorhees,US,39.850707,-74.980591
+483,Warhammer - Waco,Waco,US,31.497217,-97.15417
+507,"Warhammer - Warminster, PA",Warminster,US,40.207516,-75.104754
+411,Warhammer - Webster,Webster,US,29.527896,-95.127762
+442,Warhammer - West Bend,West Bend,US,43.396816,-88.188418
+264,Warhammer - West Hartford,West Hartford,US,41.76152,-72.742461
+272,Warhammer - Westbury Square,Huntsville,US,34.690044,-86.577296
+249,Warhammer - Westwood Plaza,Omaha,US,41.23316,-96.106176
+460,Warhammer - Wichita,Wichita,US,37.680697,-97.424974
+227,Warhammer - Willow Lake East,Indianapolis,US,39.913947,-86.204729
+299,Warhammer - Wilmington,Wilmington,US,39.814506,-75.547722
+420,"Warhammer - Winchester, VA",Winchester,US,39.221806,-78.134162
+270,Warhammer - Winter Park,Winter Park,US,28.602102,-81.363005
+1492,Warhammer - Yakima,Yakima,US,46.58637,-120.595334
+258,Warhammer Brodie Oaks Shopping Ctr,Austin,US,30.236926,-97.794034
+469,Warhammer Casper,Casper,US,42.847548,-106.262784
+GW468,Warhammer Corona,Corona,US,33.865208,-117.54682
+246,Warhammer Hilltop East Shopping Ctr,Virginia Beach,US,36.852939,-76.01692
+504,Warhammer Johnson CIty,Johnson City,US,36.350051,-82.397793
+GW463,Warhammer Mendenhall Commons,Memphis,US,35.116632,-89.894229
+501,Warhammer Missoula,Missoula,US,46.892705,-114.040543
+250,Warhammer Plaza Rancho Penasquitos,San Diego,US,32.959841,-117.112376
+226,Warhammer Scottsdale Towne Center,Scottsdale,US,33.628732,-111.886913
+454,Warhammer Spokane,Spokane,US,47.601702,-117.36988
+451,Warhammer Store and Cafe Los Angeles,Monrovia,US,34.147421,-118.000607
+278,Warhammer – Mt Pleasant,Mt. Pleasant,US,32.861674,-79.786254
+472,Warhammer- Erie,Erie,US,42.056572,-80.093477
+447,Warhammer-Lincoln-01,Lincoln,US,40.81941,-96.652177
+1488,"Warhammer: Mansfield, TX",Mansfield,US,32.570342,-97.094828

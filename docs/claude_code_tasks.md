@@ -86,3 +86,22 @@ Boxes: main Armageddon box (GBP 185 list, launched 20 Jun 2026) and Kill Team: A
       **Result:** one file per day in month folders (data/indie_paint_panel_daily/YYYY-MM/YYYY-MM-DD.csv.gz,
       ~0.43 MB/day); monthly files would still rewrite ~6 MB/day. Readers use scripts/panel_daily.py.
       Verified by the 8 Dec Action run (75/75 stores ok).
+
+## Task 6: Extra signals via Apify and Keepa (added 8 Dec by Claude chat)
+Needs APIFY_TOKEN: Emma adds it to .env and as a GitHub repo secret. Apify free plan = $5/month credit;
+report the cost of each run and stop if a run would go over $1.
+- [ ] Google reviews for all GW-owned stores, weekly. Store list: config/gw_stores_for_google_reviews.csv (610 stores,
+      built from the store finder). Actor: kaix/google-maps-reviews-scraper (~$0.04 per 1,000 reviews). Input per store:
+      https://www.google.com/maps/search/<store name>/@<lat>,<lng>,17z ; sort newest; first run reviewsNewerThan 2025-01-01,
+      then weekly only new reviews. A 60-store test (Apify dataset Otti49XUOoZ1LOLiJ) matched 57/60 stores correctly.
+      Output: data/jan12/google_reviews_monthly_by_store.csv (place_id, store, country, month, reviews) and same-store
+      Jun-Nov 2026 vs Jun-Nov 2025 by country. Flag stores with zero reviews in 2025 (new or moved) and exclude them
+      from same-store.
+- [ ] GW job postings, weekly snapshot of https://jobs.games-workshop.com/search-and-apply (plain HTTP, no Apify needed).
+      Save title, location, country, closing date; dedupe same job posted in two languages. Baseline from 8 Dec is in
+      Emma's Desktop folder "GAW job postings". Output: data/jan12/gw_jobs_weekly.csv + list of new and closed postings.
+- [ ] Amazon review counts from Keepa (no Apify): review-count history (COUNT_REVIEWS) for the Armageddon boxes, Kill Team,
+      and the 42-product basket on .com and .co.uk, Jun 2025 to now. New reviews per week is a sales-volume proxy.
+      Output: data/jan12/amazon_review_counts_weekly.csv.
+- [ ] Rerun the Meta Ad Library pull weekly for the Warhammer page (page ID 230219510706368) with
+      apify/facebook-ads-scraper, active + inactive, since 2026-06-01. Baseline in "GAW Apify data" (69 ads on 8 Dec).
