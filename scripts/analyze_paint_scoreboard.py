@@ -7,10 +7,10 @@ and Vallejo (Game Color, Xpress Color, Model Color) — at the stores that publi
 unit counts. No network requests; reads data/ only; runs daily after the fetchers.
 
 Inputs
-  data/indie_paint_panel_daily.csv   daily counts at the 10 daily-count stores
+  data/indie_paint_panel_daily.csv.gz   daily counts at the 10 daily-count stores
                                       (exact counts only; capped "10+" counts ignored)
   data/page_qty_weekly.csv           product-page counts at the 30 weekly stores
-  data/rival_paint_qty.csv           Army Painter / Vallejo counts (fetch_rival_paint_qty.py)
+  data/rival_paint_qty.csv.gz         Army Painter / Vallejo counts (fetch_rival_paint_qty.py)
 
 Method (same as the Tone Pro sell-down)
   position = count on hand + units on order (on order only at The Outpost)
@@ -33,7 +33,7 @@ import pandas as pd
 
 ROOT = Path(__file__).parent.parent
 D = ROOT / "data"
-PANEL, PAGES, RIVAL = D / "indie_paint_panel_daily.csv", D / "page_qty_weekly.csv", D / "rival_paint_qty.csv"
+PANEL, PAGES, RIVAL = D / "indie_paint_panel_daily.csv.gz", D / "page_qty_weekly.csv", D / "rival_paint_qty.csv.gz"
 OUT_STORE, OUT = D / "paint_scoreboard_store_week.csv", D / "paint_scoreboard.csv"
 MAX_GAP_DAYS = 10
 

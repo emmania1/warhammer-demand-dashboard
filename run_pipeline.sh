@@ -25,13 +25,13 @@ echo "── Syncing stock data from GitHub ────────────
 git -C "$SCRIPT_DIR" checkout -- data/gw_stock_daily.csv data/gw_stock_summary.csv data/element_games_stock_daily.csv \
     data/gw_paint_stock_daily.csv data/gw_paint_stock_summary.csv data/gw_paint_oos_episodes.csv \
     data/gw_storefinder_summary.csv data/gw_storefinder_country.csv data/gw_storefinder_roster.csv \
-    data/gw_storefinder_changes.csv data/indie_paint_panel_daily.csv data/indie_paint_panel_summary.csv \
+    data/gw_storefinder_changes.csv data/indie_paint_panel_daily.csv.gz data/indie_paint_panel_summary.csv \
     data/indie_paint_panel_runs.csv data/indie_paint_panel_unmatched.csv \
     data/indie_paint_panel_qty_series.csv data/indie_paint_panel_qty_summary.csv \
     data/page_qty_weekly.csv data/gw_paint_stock_regions_daily.csv data/gw_paint_stock_regions_summary.csv \
     data/gw_paint_oos_episodes_regions.csv data/gw_storefinder_indie_changes.csv data/gw_storefinder_indie_changes_summary.csv \
     data/gw_storefinder_indie_state.csv data/gw_storefinder_indie_state_prev.csv data/page_qty_plan.csv \
-    data/rival_paint_qty.csv data/rival_paint_plan.csv data/paint_scoreboard.csv data/paint_scoreboard_store_week.csv \
+    data/rival_paint_qty.csv.gz data/rival_paint_plan.csv data/paint_scoreboard.csv data/paint_scoreboard_store_week.csv \
     data/tone_pro_receipts.csv data/tone_pro_pack_test.csv data/tone_pro_units_estimate.csv data/tone_pro_reorders.csv data/tone_pro_sellthrough.csv \
     data/prev_run_snapshot.json index.html 2>/dev/null
 git -C "$SCRIPT_DIR" pull -q --rebase origin main || { echo "✗ git pull failed — not publishing"; exit 1; }

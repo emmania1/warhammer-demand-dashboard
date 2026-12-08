@@ -2581,7 +2581,7 @@ def build_launch_page() -> str:
     sec_sb = ""
     sb = _read_csv_or_empty(os.path.join(DATA_DIR, "paint_scoreboard.csv"))
     sbs = _read_csv_or_empty(os.path.join(DATA_DIR, "paint_scoreboard_store_week.csv"))
-    rv = _read_csv_or_empty(os.path.join(DATA_DIR, "rival_paint_qty.csv"))
+    rv = _read_csv_or_empty(os.path.join(DATA_DIR, "rival_paint_qty.csv.gz"))
     if not sb.empty or not rv.empty:
         brands = ["Tone Pro", "Citadel Base/Layer", "Army Painter", "Vallejo"]
         wk = sb["iso_week"].max() if not sb.empty else ""

@@ -32,7 +32,7 @@ Usage:
   python scripts/fetch_page_qty_weekly.py --verify domain1,domain2 --targets h1|h2;h3   (one-off check)
 """
 
-import os, re, sys, argparse, importlib.util, concurrent.futures as cf
+import os, re, sys, argparse, threading, importlib.util, concurrent.futures as cf
 from pathlib import Path
 from datetime import date, datetime, timezone
 
@@ -135,10 +135,20 @@ def read_qty(f, platform: str, item: dict) -> tuple[int | None, str]:
 VISIBLE_QTY = re.compile(r"(?i)\b(\d{1,4})\s*(?:in stock|left in stock|units? left|available)\b|only\s+(\d{1,3})\s+left")
 
 
+PLAN_LOCK = threading.Lock()   # stores run in parallel threads; unlocked writes corrupted the plan on 2026-11-01
+
+
+def read_plan() -> pd.DataFrame:
+    """The cached plan, skipping any malformed lines so one bad write can't stop every read again."""
+    p = pd.read_csv(PLAN, dtype=str, keep_default_na=False, on_bad_lines="skip")
+    return p[p["url"].str.startswith("http") & (p["multi"].isin(["True", "False"]))]
+
+
 def load_plan(store_id: str) -> dict:
     if not PLAN.exists():
         return {}
-    p = pd.read_csv(PLAN, dtype=str, keep_default_na=False)
+    with PLAN_LOCK:
+        p = read_plan()
     p = p[p["store_id"] == store_id]
     return {r["paint"]: {"url": r["url"], "variant_id": r["variant_id"], "handle": r["handle"],
                          "multi": r["multi"] == "True"} for _, r in p.iterrows()}
@@ -148,10 +158,11 @@ def save_plan(store_id: str, listing: dict) -> None:
     new = pd.DataFrame([{"store_id": store_id, "paint": k, "url": v["url"], "variant_id": v["variant_id"],
                          "handle": v["handle"], "multi": str(v.get("multi", False)), "listed_on": today}
                         for k, v in listing.items()])
-    if PLAN.exists():
-        old = pd.read_csv(PLAN, dtype=str, keep_default_na=False)
-        new = pd.concat([old[old["store_id"] != store_id], new.astype(str)], ignore_index=True)
-    new.to_csv(PLAN, index=False)
+    with PLAN_LOCK:
+        if PLAN.exists():
+            old = read_plan()
+            new = pd.concat([old[old["store_id"] != store_id], new.astype(str)], ignore_index=True)
+        new.to_csv(PLAN, index=False)
 
 
 def run_store(s, canon, read_type: str = "weekly") -> list[dict]:

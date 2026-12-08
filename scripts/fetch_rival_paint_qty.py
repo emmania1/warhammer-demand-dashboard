@@ -17,7 +17,7 @@ Same etiquette as the panel: robots.txt per URL, ~2-3s apart, one request at a t
 per store, identifying User-Agent; 401/403/429/challenge → recorded as blocked, skipped.
 
 WHAT THIS MEASURES: units each store's system shows on hand. Not sales.
-Output: data/rival_paint_qty.csv — one row per (date, store, paint)
+Output: data/rival_paint_qty.csv.gz — one row per (date, store, paint)
 
 Usage:
   python scripts/fetch_rival_paint_qty.py            # daily stores + today's weekly stores
@@ -33,7 +33,7 @@ import pandas as pd
 
 ROOT   = Path(__file__).parent.parent
 CONFIG = ROOT / "config" / "rival_paint_stores.csv"
-OUT    = ROOT / "data" / "rival_paint_qty.csv"
+OUT    = ROOT / "data" / "rival_paint_qty.csv.gz"   # gzipped (grew ~0.5 MB/day as plain CSV)
 PLAN   = ROOT / "data" / "rival_paint_plan.csv"
 today  = str(date.today())
 PER_BRAND = 10                                   # pots per brand at weekly stores

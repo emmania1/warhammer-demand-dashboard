@@ -5,7 +5,7 @@ Turns the store-level unit counts into Tone Pro delivery, pack-size and reorder
 estimates. No network requests — reads data/ only; runs daily after the fetchers.
 
 Inputs
-  data/indie_paint_panel_daily.csv   daily counts at the 10 daily-count stores
+  data/indie_paint_panel_daily.csv.gz   daily counts at the 10 daily-count stores
                                       (exact counts only; "10+" floors ignored)
   data/page_qty_weekly.csv           product-page counts at 30 stores (weekly,
                                       daily subset during the launch window)
@@ -41,7 +41,7 @@ import pandas as pd
 
 ROOT = Path(__file__).parent.parent
 D = ROOT / "data"
-PANEL, PAGES, SF_COUNTRY = D / "indie_paint_panel_daily.csv", D / "page_qty_weekly.csv", D / "gw_storefinder_country.csv"
+PANEL, PAGES, SF_COUNTRY = D / "indie_paint_panel_daily.csv.gz", D / "page_qty_weekly.csv", D / "gw_storefinder_country.csv"
 OUT_REC, OUT_PACK = D / "tone_pro_receipts.csv", D / "tone_pro_pack_test.csv"
 OUT_EST, OUT_REORD = D / "tone_pro_units_estimate.csv", D / "tone_pro_reorders.csv"
 OUT_SELL = D / "tone_pro_sellthrough.csv"

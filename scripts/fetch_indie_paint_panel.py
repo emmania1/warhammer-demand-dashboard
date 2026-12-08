@@ -27,7 +27,7 @@ deliveries, NOT a sample of all GW stockists — panel stores are online-active 
 skew UK/Canada.
 
 Output:
-  data/indie_paint_panel_daily.csv     one row per (date, store, paint)
+  data/indie_paint_panel_daily.csv.gz  one row per (date, store, paint)
   data/indie_paint_panel_summary.csv   one row per (date, store, line)
   data/indie_paint_panel_runs.csv      one row per (date, store): status, counts
   data/indie_paint_panel_unmatched.csv latest run's unmatched titles (for QA)
@@ -43,7 +43,7 @@ import pandas as pd
 ROOT        = Path(__file__).parent.parent
 CONFIG      = ROOT / "config" / "indie_paint_panel.csv"
 GW_PAINTS   = ROOT / "data" / "gw_paint_stock_daily.csv"
-OUT_DAILY   = ROOT / "data" / "indie_paint_panel_daily.csv"
+OUT_DAILY   = ROOT / "data" / "indie_paint_panel_daily.csv.gz"   # gzipped: the plain CSV passed GitHub's 100 MB limit (Nov 2026)
 OUT_SUMMARY = ROOT / "data" / "indie_paint_panel_summary.csv"
 OUT_RUNS    = ROOT / "data" / "indie_paint_panel_runs.csv"
 OUT_UNMATCH = ROOT / "data" / "indie_paint_panel_unmatched.csv"

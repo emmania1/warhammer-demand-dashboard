@@ -117,7 +117,7 @@ jobs:
                   data/indie_paint_panel_*.csv data/prev_run_snapshot.json index.html
           for f in data/page_qty_plan.csv data/tone_pro_receipts.csv data/tone_pro_pack_test.csv data/tone_pro_units_estimate.csv \
                    data/tone_pro_reorders.csv data/tone_pro_sellthrough.csv data/page_qty_weekly.csv data/gw_paint_stock_regions_daily.csv data/gw_paint_stock_regions_summary.csv \
-                   data/gw_paint_oos_episodes_regions.csv data/rival_paint_qty.csv data/rival_paint_plan.csv \
+                   data/gw_paint_oos_episodes_regions.csv data/rival_paint_qty.csv.gz data/indie_paint_panel_daily.csv.gz data/rival_paint_plan.csv \
                    data/paint_scoreboard.csv data/paint_scoreboard_store_week.csv; do [ -f "$f" ] && git add "$f"; done
           if git diff --cached --quiet; then
             echo "No changes."
@@ -132,3 +132,18 @@ jobs:
             sleep 10
           done
           exit 1
+
+      - name: File-size guard (GitHub rejects files over 100 MB; turn the run red at 90 MB)
+        if: always()
+        run: |
+          # data/indie_paint_panel_daily.csv passed 100 MB on 2026-11-12 and every push was rejected
+          # for ~4 weeks with the day's data thrown away. This step runs AFTER the commit (so a file between
+          # 90 and 100 MB still saves) and turns the run red with a clear message while there is headroom.
+          big=$(find data index.html -type f -size +90M -printf '%s %p\n' 2>/dev/null)
+          if [ -n "$big" ]; then
+            echo "::error::File(s) over 90 MB — gzip or split before GitHub's 100 MB limit:"
+            echo "$big" | awk '{printf "::error::  %s  %.1f MB\n", $2, $1/1048576}'
+            exit 1
+          fi
+          find data -type f -size +50M -printf '::warning::%p is %s bytes (guard fails at 90 MB)\n'
+          du -b data/*.gz | awk '{printf "  %-45s %.1f MB\n", $2, $1/1048576}'
