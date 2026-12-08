@@ -22,9 +22,14 @@ on:
         description: "Read rival paints (Army Painter, Vallejo) at every store now — baseline (manual run)"
         type: boolean
         default: false
+      test_alert:
+        description: "Fail on purpose before collecting anything, to test the Slack alert"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
+  actions: read          # the alert job reads this run's failed step and its log
 
 concurrency:
   group: daily-stock
@@ -56,6 +61,20 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+
+      - name: File-size check before collecting (stop if any data file is over 90 MB)
+        run: |
+          # GitHub rejects files over 100 MB; a file this close would be rejected after a ~20-minute run
+          # and the day's data thrown away (12 Nov – 7 Dec 2026). Stop now instead, and alert.
+          if [ "${{ github.event.inputs.test_alert }}" = "true" ]; then
+            echo "::error::Test failure requested (test_alert=true) — nothing collected"; exit 1
+          fi
+          big=$(find data -type f -size +90M -printf '%p %s\n')
+          if [ -n "$big" ]; then
+            echo "$big" | awk '{printf "::error::%s is %.1f MB (limit 90 MB) — gzip or split it before the next run\n", $1, $2/1048576}'
+            exit 1
+          fi
+          echo "All files in data/ under 90 MB."
 
       - uses: actions/setup-python@v5
         with:
@@ -147,3 +166,38 @@ jobs:
           fi
           find data -type f -size +50M -printf '::warning::%p is %s bytes (guard fails at 90 MB)\n'
           du -b data/*.gz | awk '{printf "  %-45s %.1f MB\n", $2, $1/1048576}'
+
+  alert:
+    # Same-day Slack DM when any job in this run fails: which step, and the error lines from its log.
+    # Needs repo secret SLACK_WEBHOOK_URL (a Slack incoming webhook pointed at your own DM).
+    needs: [check, snapshot]
+    if: failure()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send Slack alert
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          repo="${{ github.repository }}"
+          jobs=$(gh api "repos/$repo/actions/runs/${{ github.run_id }}/jobs")
+          job_id=$(echo "$jobs" | jq -r '[.jobs[] | select(.conclusion=="failure")][0].id // empty')
+          job=$(echo "$jobs" | jq -r '[.jobs[] | select(.conclusion=="failure")][0].name // "unknown job"')
+          step=$(echo "$jobs" | jq -r '[.jobs[] | select(.conclusion=="failure")][0].steps[]? | select(.conclusion=="failure") | .name' | head -1)
+          errors=""
+          if [ -n "$job_id" ]; then
+            errors=$(gh api "repos/$repo/actions/jobs/$job_id/logs" 2>/dev/null \
+              | sed -E 's/^[0-9T:.-]+Z //' \
+              | grep -E '##\[error\]|remote: error|^Traceback|Error:|error: ' \
+              | grep -v 'echo "::error' | sed -E 's/##\[error\]//' | head -15 | cut -c1-300)
+          fi
+          [ -z "$errors" ] && errors="(no error lines found in the log — open the run)"
+          text=$(printf '*Warhammer daily run FAILED* — %s (%s)\n*Job:* %s\n*Step:* %s\n*Error:*\n```%s```\n<%s|Open the run>' \
+                 "$(date -u +%Y-%m-%d)" "${{ github.event_name }}" "$job" "${step:-unknown step}" "$errors" "$RUN_URL")
+          echo "$text"
+          if [ -z "$SLACK_WEBHOOK_URL" ]; then
+            echo "::warning::SLACK_WEBHOOK_URL secret not set — alert printed above but not sent"
+            exit 0
+          fi
+          jq -n --arg t "$text" '{text: $t}' | curl -sS -f -X POST -H 'Content-type: application/json' --data @- "$SLACK_WEBHOOK_URL"
