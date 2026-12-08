@@ -133,7 +133,7 @@ report the cost of each run and stop if a run would go over $1.
       warhammer|citadel|40k|miniature|paint|games workshop|sigmar|kill team|wargam|grimdark|space marine.
       Save data/jan12/tiktok_tonepro_weekly.csv (week_start, videos, plays). Claude chat's count: 116 Warhammer videos since
       14 Sep 2026. Weekly re-pull on Mondays is optional; ask Emma before adding it (~$0.90/run).
-- [ ] Google review text (Task 7 add-on, no new scraping): re-download the four baseline Apify datasets
+- [x] Google review text (Task 7 add-on, no new scraping): re-download the four baseline Apify datasets
       (runs oLxjrMJJ1LW2oAdWz, qWWPrmZmeDA0YMWvB, 33dX1criFXzSje6du, aRPFHb7OsCuGDJsUG) with review text. Keep only
       place_id, store, country, date, stars, text (and Google's translated text if present). Drop reviewer names/IDs.
       Do this first: free-plan Apify storage expires.
@@ -143,3 +143,11 @@ report the cost of each run and stop if a run would go over $1.
       event / painting night / tournament; new player / beginner / kid; plus average stars per month.
       Compare Jun-Nov 2026 vs Jun-Nov 2025 on the same 508 stores. Save 5-10 short example quotes per theme (no names)
       to data/jan12/google_reviews_theme_examples.csv. Report counts as facts; no interpretation.
+      **Result:** 16,320 GW-store reviews since Jan 2025, 12,166 with text. Repo is PUBLIC, so the full text stays local
+      (data/private/, git-ignored); committed: google_reviews_themes_monthly.csv, _themes_yoy.csv, _theme_examples.csv
+      (quotes that might name staff removed). Same 508 stores, Jun-Nov 2025 → 2026 (reviews with text 3,070 → 3,289):
+      paint/Tone Pro 465 → 583 (15.1% → 17.7%); Tone Pro by name 0 → 13; Kill Team/Armageddon 17 → 26; out of stock 17 → 20;
+      price/expensive 88 → 101 (2.9% → 3.1%); staff/helpful 1,875 → 2,039; events/tournaments 70 → 47 (2.3% → 1.4%);
+      new player/beginner/kid 427 → 544 (13.9% → 16.5%); average stars 4.69 → 4.67.
+      Gaps: keyword matching (EN + DE/FR/ES/IT/NL/JA terms, translations where Google gave them), not sentiment; reviewer
+      names never kept.
