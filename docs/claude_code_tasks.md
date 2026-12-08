@@ -133,3 +133,13 @@ report the cost of each run and stop if a run would go over $1.
       warhammer|citadel|40k|miniature|paint|games workshop|sigmar|kill team|wargam|grimdark|space marine.
       Save data/jan12/tiktok_tonepro_weekly.csv (week_start, videos, plays). Claude chat's count: 116 Warhammer videos since
       14 Sep 2026. Weekly re-pull on Mondays is optional; ask Emma before adding it (~$0.90/run).
+- [ ] Google review text (Task 7 add-on, no new scraping): re-download the four baseline Apify datasets
+      (runs oLxjrMJJ1LW2oAdWz, qWWPrmZmeDA0YMWvB, 33dX1criFXzSje6du, aRPFHb7OsCuGDJsUG) with review text. Keep only
+      place_id, store, country, date, stars, text (and Google's translated text if present). Drop reviewer names/IDs.
+      Do this first: free-plan Apify storage expires.
+      Outputs: data/jan12/google_reviews_text.csv.gz; data/jan12/google_reviews_themes_monthly.csv = per month and
+      country, count of reviews mentioning each theme (case-insensitive, any language you can match):
+      tone pro / paint; kill team / armageddon; out of stock / sold out / no stock; price / expensive; staff / helpful;
+      event / painting night / tournament; new player / beginner / kid; plus average stars per month.
+      Compare Jun-Nov 2026 vs Jun-Nov 2025 on the same 508 stores. Save 5-10 short example quotes per theme (no names)
+      to data/jan12/google_reviews_theme_examples.csv. Report counts as facts; no interpretation.
