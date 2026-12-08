@@ -1333,3 +1333,323 @@ date,prev_date,gap_days,store_id,country,paint,line,prev_qty,qty,received,type,s
 2026-11-10,2026-11-09,1,loaded_dice,GB,Layer: Skullcrusher Brass,Layer,4.0,10,6.0,reorder,panel
 2026-11-11,2026-10-28,14,beanie_games,GB,Base: Abaddon Black,Base,5.0,9,4.0,reorder,panel
 2026-11-11,2026-11-10,1,loaded_dice,GB,Layer: Troll Slayer Orange,Layer,2.0,8,6.0,reorder,panel
+2026-12-08,2026-11-11,27,battle_city_games,GB,Base: XV-88,Base,4.0,88,84.0,reorder,panel
+2026-12-08,2026-10-28,41,beanie_games,GB,Base: Ionrach Skin,Base,4.0,9,5.0,reorder,panel
+2026-12-08,2026-11-11,27,beanie_games,GB,Base: Iron Warriors,Base,4.0,7,3.0,reorder,panel
+2026-12-08,2026-11-11,27,beanie_games,GB,Base: Kantor Blue,Base,2.0,8,6.0,reorder,panel
+2026-12-08,2026-11-11,27,beanie_games,GB,Base: Khorne Red,Base,2.0,8,6.0,reorder,panel
+2026-12-08,2026-11-11,27,beanie_games,GB,Base: Leadbelcher,Base,5.0,8,3.0,reorder,panel
+2026-12-08,2026-11-11,27,beanie_games,GB,Base: Macragge Blue,Base,3.0,8,5.0,reorder,panel
+2026-12-08,2026-11-11,27,beanie_games,GB,Base: Mournfang Brown,Base,5.0,8,3.0,reorder,panel
+2026-12-08,2026-10-28,41,beanie_games,GB,Base: Rakarth Flesh,Base,5.0,8,3.0,reorder,panel
+2026-12-08,2026-11-11,27,beanie_games,GB,Base: Retributor Armour,Base,6.0,7,1.0,reorder,panel
+2026-12-08,2026-11-11,27,beanie_games,GB,Base: Runelord Brass,Base,2.0,8,6.0,reorder,panel
+2026-12-08,2026-11-11,27,beanie_games,GB,Base: Screamer Pink,Base,2.0,6,4.0,reorder,panel
+2026-12-08,2026-11-11,27,beanie_games,GB,Base: Wraithbone,Base,1.0,3,2.0,reorder,panel
+2026-12-08,2026-11-11,27,beanie_games,GB,Layer: Administratum Grey,Layer,3.0,7,4.0,reorder,panel
+2026-12-08,2026-11-11,27,beanie_games,GB,Layer: Eshin Grey,Layer,5.0,9,4.0,reorder,panel
+2026-12-08,2026-11-11,27,beanie_games,GB,Layer: Evil Sunz Scarlet,Layer,1.0,5,4.0,reorder,panel
+2026-12-08,2026-11-11,27,beanie_games,GB,Layer: Fenrisian Grey,Layer,5.0,6,1.0,reorder,panel
+2026-12-08,2026-11-11,27,beanie_games,GB,Layer: Ironbreaker,Layer,4.0,6,2.0,reorder,panel
+2026-12-08,2026-10-28,41,beanie_games,GB,Layer: Screaming Skull,Layer,5.0,8,3.0,reorder,panel
+2026-12-08,2026-11-11,27,beanie_games,GB,Layer: Troll Slayer Orange,Layer,3.0,8,5.0,reorder,panel
+2026-12-08,2026-11-11,27,beanie_games,GB,Layer: Ulthuan Grey,Layer,5.0,9,4.0,reorder,panel
+2026-12-08,2026-11-11,27,beanie_games,GB,Layer: White Scar,Layer,6.0,9,3.0,reorder,panel
+2026-12-08,2026-10-27,42,collector_store_llc,US,Base: Retributor Armour,Base,3.0,8,5.0,reorder,page
+2026-12-08,2026-11-11,27,firestorm_games,GB,Base: Averland Sunset,Base,16.0,19,3.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Base: Bugman's Glow,Base,11.0,15,4.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Base: Caledor Sky,Base,11.0,12,1.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Base: Caliban Green,Base,13.0,17,4.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Base: Castellan Green,Base,7.0,15,8.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Base: Celestra Grey,Base,13.0,14,1.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Base: Corvus Black,Base,14.0,16,2.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Base: Death Guard Green,Base,5.0,15,10.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Base: Dryad Bark,Base,14.0,15,1.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Base: Hobgrot Hide,Base,8.0,13,5.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Base: Iron Warriors,Base,13.0,17,4.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Base: Jokaero Orange,Base,6.0,10,4.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Base: Nocturne Green,Base,5.0,9,4.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Base: Steel Legion Drab,Base,16.0,18,2.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Base: Thousand Sons Blue,Base,10.0,13,3.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Base: Warplock Bronze,Base,4.0,16,12.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Base: XV-88,Base,8.0,11,3.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Base: Zandri Dust,Base,10.0,20,10.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Layer: Auric Armour Gold,Layer,14.0,16,2.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Layer: Baneblade Brown,Layer,1.0,35,34.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Layer: Brass Scorpion,Layer,1.0,19,18.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Layer: Cadian Fleshtone,Layer,15.0,16,1.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Layer: Dawnstone,Layer,4.0,18,14.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Layer: Dorn Yellow,Layer,1.0,2,1.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Layer: Eshin Grey,Layer,11.0,19,8.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Layer: Fenrisian Grey,Layer,10.0,21,11.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Layer: Flayed One Flesh,Layer,6.0,8,2.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Layer: Hashut Copper,Layer,2.0,24,22.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Layer: Liberator Gold,Layer,9.0,17,8.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Layer: Loren Forest,Layer,8.0,10,2.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Layer: Nurgling Green,Layer,1.0,12,11.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Layer: Pallid Wych Flesh,Layer,6.0,12,6.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Layer: Pink Horror,Layer,3.0,30,27.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Layer: Runefang Steel,Layer,13.0,18,5.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Layer: Stormhost Silver,Layer,17.0,20,3.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Layer: Tallarn Sand,Layer,8.0,14,6.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Layer: Teclis Blue,Layer,1.0,8,7.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Layer: Troll Slayer Orange,Layer,10.0,21,11.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Layer: Ulthuan Grey,Layer,14.0,17,3.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Layer: Warpfiend Grey,Layer,3.0,9,6.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Layer: Warpstone Glow,Layer,18.0,20,2.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Layer: Wild Rider Red,Layer,14.0,15,1.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Layer: Yriel Yellow,Layer,12.0,15,3.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tech Pro: Blending Medium,Tech Pro,16.0,19,3.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tech Pro: Shading Medium,Tech Pro,14.0,17,3.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Blackstone Void 2,Tone Pro,8.0,13,5.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Blackstone Void 3,Tone Pro,7.0,14,7.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Blackstone Void 4,Tone Pro,6.0,12,6.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Bloodtoof Red 1,Tone Pro,3.0,9,6.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Bloodtoof Red 2,Tone Pro,11.0,15,4.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Bloodtoof Red 4,Tone Pro,3.0,14,11.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Bloodtoof Red 5,Tone Pro,10.0,15,5.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Blue Gorkshroom 3,Tone Pro,8.0,14,6.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Blue Gorkshroom 4,Tone Pro,8.0,17,9.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Carmine Blades 2,Tone Pro,11.0,17,6.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Carmine Blades 3,Tone Pro,9.0,15,6.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Carmine Blades 4,Tone Pro,9.0,16,7.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Carthalos Skin 1,Tone Pro,10.0,19,9.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Carthalos Skin 2,Tone Pro,9.0,17,8.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Carthalos Skin 3,Tone Pro,7.0,19,12.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Carthalos Skin 4,Tone Pro,9.0,17,8.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Carthalos Skin 5,Tone Pro,11.0,18,7.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Celestine Skin 1,Tone Pro,8.0,16,8.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Celestine Skin 4,Tone Pro,9.0,18,9.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Chotec Orange 3,Tone Pro,11.0,16,5.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Chotec Orange 4,Tone Pro,10.0,17,7.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Chotec Orange 5,Tone Pro,10.0,16,6.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Craventhrone Cloak 1,Tone Pro,7.0,11,4.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Craventhrone Cloak 2,Tone Pro,9.0,19,10.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Craventhrone Cloak 3,Tone Pro,8.0,17,9.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Craventhrone Cloak 4,Tone Pro,9.0,19,10.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Craventhrone Cloak 5,Tone Pro,9.0,19,10.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Dataslate Grey 1,Tone Pro,7.0,9,2.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Dataslate Grey 2,Tone Pro,10.0,18,8.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Dataslate Grey 3,Tone Pro,9.0,16,7.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Dataslate Grey 4,Tone Pro,9.0,17,8.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Dataslate Grey 5,Tone Pro,8.0,15,7.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Enrapturess Dusk 5,Tone Pro,9.0,18,9.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Eye of Terror 2,Tone Pro,8.0,16,8.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Eye of Terror 4,Tone Pro,6.0,15,9.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Gnarlwood 1,Tone Pro,6.0,13,7.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Gnarlwood 2,Tone Pro,5.0,14,9.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Gnarlwood 4,Tone Pro,8.0,17,9.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Gnarlwood 5,Tone Pro,7.0,13,6.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Hawkshroud Yellow 1,Tone Pro,7.0,17,10.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Hawkshroud Yellow 3,Tone Pro,6.0,17,11.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Hawkshroud Yellow 4,Tone Pro,4.0,9,5.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Hawkshroud Yellow 5,Tone Pro,9.0,17,8.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Hierotek Green 2,Tone Pro,9.0,17,8.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Hierotek Green 3,Tone Pro,6.0,7,1.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Hierotek Green 4,Tone Pro,10.0,18,8.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Hive Fleet Purple 2,Tone Pro,3.0,7,4.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Hive Fleet Purple 3,Tone Pro,6.0,15,9.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Hive Fleet Purple 4,Tone Pro,5.0,10,5.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Hive Fleet Purple 5,Tone Pro,8.0,13,5.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Kasrkin Green 1,Tone Pro,7.0,10,3.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Kasrkin Green 2,Tone Pro,6.0,9,3.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Kasrkin Green 3,Tone Pro,6.0,9,3.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Kasrkin Green 4,Tone Pro,9.0,17,8.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Kasrkin Green 5,Tone Pro,9.0,17,8.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Khemri Sands 2,Tone Pro,9.0,19,10.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Khemri Sands 3,Tone Pro,6.0,10,4.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Kruleboyz Green 1,Tone Pro,9.0,18,9.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Kruleboyz Green 2,Tone Pro,8.0,17,9.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Kruleboyz Green 3,Tone Pro,9.0,17,8.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Kruleboyz Green 4,Tone Pro,9.0,17,8.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Lustria Green 4,Tone Pro,8.0,13,5.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Magnus the Red 1,Tone Pro,8.0,18,10.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Magnus the Red 2,Tone Pro,9.0,15,6.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Magnus the Red 3,Tone Pro,5.0,19,14.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Magnus the Red 4,Tone Pro,8.0,16,8.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Magnus the Red 5,Tone Pro,9.0,17,8.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Megaboss Yellow 1,Tone Pro,5.0,15,10.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Megaboss Yellow 2,Tone Pro,8.0,18,10.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Megaboss Yellow 3,Tone Pro,10.0,19,9.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Plague Toad Venom 1,Tone Pro,8.0,16,8.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Plague Toad Venom 3,Tone Pro,6.0,9,3.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Scinari Blue 1,Tone Pro,8.0,17,9.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Scinari Blue 4,Tone Pro,10.0,17,7.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Scinari Blue 5,Tone Pro,6.0,9,3.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Seraphon Blue 1,Tone Pro,9.0,17,8.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Seraphon Blue 2,Tone Pro,9.0,17,8.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Seraphon Blue 3,Tone Pro,9.0,16,7.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Seraphon Blue 5,Tone Pro,6.0,13,7.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Stormwolf Blue 1,Tone Pro,5.0,14,9.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Stormwolf Blue 2,Tone Pro,8.0,13,5.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Stormwolf Blue 3,Tone Pro,7.0,10,3.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Stormwolf Blue 4,Tone Pro,8.0,15,7.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Stormwolf Blue 5,Tone Pro,10.0,19,9.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Ta'unar Ochre 1,Tone Pro,9.0,17,8.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Ta'unar Ochre 2,Tone Pro,9.0,18,9.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Ta'unar Ochre 3,Tone Pro,10.0,17,7.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Ta'unar Ochre 5,Tone Pro,10.0,18,8.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Ultramar Blue 1,Tone Pro,8.0,14,6.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Ultramar Blue 2,Tone Pro,6.0,8,2.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Ultramar Blue 3,Tone Pro,7.0,15,8.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Ultramar Blue 4,Tone Pro,9.0,16,7.0,reorder,panel
+2026-12-08,2026-11-11,27,firestorm_games,GB,Tone Pro: Ultramar Blue 5,Tone Pro,9.0,17,8.0,reorder,panel
+2026-12-08,2026-11-11,27,jeux_az_games,CA,Tone Pro: Blackstone Void 1,Tone Pro,0.0,2,2.0,reorder,panel
+2026-12-08,2026-11-11,27,jeux_az_games,CA,Tone Pro: Blackstone Void 5,Tone Pro,0.0,2,2.0,reorder,panel
+2026-12-08,2026-10-19,50,loaded_dice,GB,Base: Gal Vorbak Red,Base,3.0,17,14.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Base: Jokaero Orange,Base,8.0,10,2.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Base: Mephiston Red,Base,10.0,18,8.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Base: Retributor Armour,Base,12.0,35,23.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Base: Screaming Bell,Base,12.0,14,2.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Base: Thousand Sons Blue,Base,9.0,18,9.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Base: Waaagh! Flesh,Base,2.0,11,9.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Base: XV-88,Base,8.0,12,4.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Base: Zandri Dust,Base,10.0,12,2.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Layer: Administratum Grey,Layer,12.0,13,1.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Layer: Cadian Fleshtone,Layer,8.0,11,3.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Layer: Calgar Blue,Layer,3.0,9,6.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Layer: Dawnstone,Layer,3.0,14,11.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Layer: Emperor's Children,Layer,6.0,12,6.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Layer: Eshin Grey,Layer,7.0,11,4.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Layer: Fenrisian Grey,Layer,10.0,15,5.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Layer: Fulgurite Copper,Layer,2.0,6,4.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Layer: Ironbreaker,Layer,9.0,13,4.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Layer: Liberator Gold,Layer,10.0,12,2.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Layer: Lothern Blue,Layer,4.0,5,1.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Layer: Moot Green,Layer,17.0,18,1.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Layer: Pallid Wych Flesh,Layer,7.0,18,11.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Layer: Phalanx Yellow,Layer,5.0,9,4.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Layer: Screaming Skull,Layer,10.0,17,7.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Layer: Ushabti Bone,Layer,9.0,17,8.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Layer: Wild Rider Red,Layer,5.0,10,5.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Layer: Zamesi Desert,Layer,6.0,12,6.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Blackstone Void 1,Tone Pro,3.0,6,3.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Blackstone Void 2,Tone Pro,5.0,21,16.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Blackstone Void 3,Tone Pro,5.0,15,10.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Bloodtoof Red 1,Tone Pro,6.0,15,9.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Bloodtoof Red 2,Tone Pro,5.0,8,3.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Bloodtoof Red 3,Tone Pro,5.0,8,3.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Bloodtoof Red 4,Tone Pro,4.0,5,1.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Bloodtoof Red 5,Tone Pro,5.0,9,4.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Blue Gorkshroom 1,Tone Pro,4.0,8,4.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Blue Gorkshroom 2,Tone Pro,5.0,10,5.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Blue Gorkshroom 3,Tone Pro,3.0,7,4.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Blue Gorkshroom 4,Tone Pro,5.0,10,5.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Blue Gorkshroom 5,Tone Pro,4.0,8,4.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Carmine Blades 1,Tone Pro,5.0,6,1.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Carmine Blades 2,Tone Pro,5.0,6,1.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Carmine Blades 3,Tone Pro,5.0,6,1.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Carmine Blades 4,Tone Pro,5.0,6,1.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Carmine Blades 5,Tone Pro,5.0,6,1.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Carthalos Skin 1,Tone Pro,3.0,8,5.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Carthalos Skin 2,Tone Pro,3.0,8,5.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Carthalos Skin 3,Tone Pro,3.0,6,3.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Carthalos Skin 4,Tone Pro,4.0,9,5.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Carthalos Skin 5,Tone Pro,3.0,8,5.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Celestine Skin 1,Tone Pro,4.0,8,4.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Celestine Skin 2,Tone Pro,4.0,8,4.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Celestine Skin 3,Tone Pro,4.0,8,4.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Celestine Skin 4,Tone Pro,3.0,11,8.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Celestine Skin 5,Tone Pro,3.0,11,8.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Chotec Orange 1,Tone Pro,3.0,8,5.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Chotec Orange 2,Tone Pro,6.0,11,5.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Chotec Orange 3,Tone Pro,2.0,7,5.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Chotec Orange 4,Tone Pro,3.0,7,4.0,reorder,panel
+2026-12-08,2026-11-05,33,loaded_dice,GB,Tone Pro: Chotec Orange 5,Tone Pro,3.0,17,14.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Dataslate Grey 1,Tone Pro,4.0,7,3.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Dataslate Grey 2,Tone Pro,5.0,8,3.0,reorder,panel
+2026-12-08,2026-10-28,41,loaded_dice,GB,Tone Pro: Dataslate Grey 3,Tone Pro,2.0,8,6.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Dataslate Grey 4,Tone Pro,5.0,8,3.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Dataslate Grey 5,Tone Pro,5.0,8,3.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Enrapturess Dusk 1,Tone Pro,4.0,9,5.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Enrapturess Dusk 2,Tone Pro,4.0,9,5.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Enrapturess Dusk 3,Tone Pro,4.0,9,5.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Enrapturess Dusk 4,Tone Pro,5.0,10,5.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Enrapturess Dusk 5,Tone Pro,4.0,9,5.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Eye of Terror 1,Tone Pro,8.0,10,2.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Eye of Terror 2,Tone Pro,8.0,11,3.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Eye of Terror 3,Tone Pro,6.0,11,5.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Eye of Terror 4,Tone Pro,8.0,10,2.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Eye of Terror 5,Tone Pro,8.0,9,1.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Gnarlwood 1,Tone Pro,3.0,8,5.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Gnarlwood 2,Tone Pro,3.0,8,5.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Gnarlwood 3,Tone Pro,4.0,8,4.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Gnarlwood 4,Tone Pro,4.0,9,5.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Gnarlwood 5,Tone Pro,4.0,9,5.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Hawkshroud Yellow 1,Tone Pro,5.0,9,4.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Hawkshroud Yellow 2,Tone Pro,6.0,14,8.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Hawkshroud Yellow 3,Tone Pro,5.0,7,2.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Hawkshroud Yellow 4,Tone Pro,3.0,6,3.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Hawkshroud Yellow 5,Tone Pro,4.0,7,3.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Hierotek Green 1,Tone Pro,6.0,10,4.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Hierotek Green 2,Tone Pro,6.0,10,4.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Hierotek Green 3,Tone Pro,6.0,10,4.0,reorder,panel
+2026-12-08,2026-11-03,35,loaded_dice,GB,Tone Pro: Hierotek Green 4,Tone Pro,2.0,6,4.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Hierotek Green 5,Tone Pro,6.0,10,4.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Hive Fleet Purple 1,Tone Pro,2.0,17,15.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Hive Fleet Purple 2,Tone Pro,3.0,6,3.0,reorder,panel
+2026-12-08,2026-11-05,33,loaded_dice,GB,Tone Pro: Hive Fleet Purple 3,Tone Pro,3.0,21,18.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Hive Fleet Purple 4,Tone Pro,3.0,7,4.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Hive Fleet Purple 5,Tone Pro,2.0,17,15.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Kasrkin Green 2,Tone Pro,7.0,8,1.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Kasrkin Green 4,Tone Pro,7.0,8,1.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Khemri Sands 1,Tone Pro,6.0,11,5.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Khemri Sands 2,Tone Pro,5.0,10,5.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Khemri Sands 3,Tone Pro,6.0,10,4.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Khemri Sands 4,Tone Pro,6.0,10,4.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Khemri Sands 5,Tone Pro,6.0,11,5.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Kruleboyz Green 1,Tone Pro,5.0,9,4.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Kruleboyz Green 2,Tone Pro,4.0,8,4.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Kruleboyz Green 3,Tone Pro,4.0,7,3.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Kruleboyz Green 4,Tone Pro,4.0,8,4.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Kruleboyz Green 5,Tone Pro,5.0,9,4.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Lustria Green 1,Tone Pro,3.0,8,5.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Lustria Green 2,Tone Pro,3.0,9,6.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Lustria Green 3,Tone Pro,2.0,7,5.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Lustria Green 4,Tone Pro,5.0,11,6.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Lustria Green 5,Tone Pro,2.0,7,5.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Magnus the Red 1,Tone Pro,4.0,9,5.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Magnus the Red 2,Tone Pro,4.0,9,5.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Magnus the Red 3,Tone Pro,4.0,9,5.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Magnus the Red 4,Tone Pro,4.0,9,5.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Magnus the Red 5,Tone Pro,4.0,8,4.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Megaboss Yellow 2,Tone Pro,8.0,14,6.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Megaboss Yellow 4,Tone Pro,4.0,9,5.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Necrolith Bone 1,Tone Pro,4.0,9,5.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Necrolith Bone 2,Tone Pro,4.0,9,5.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Necrolith Bone 3,Tone Pro,3.0,16,13.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Necrolith Bone 4,Tone Pro,2.0,5,3.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Plague Toad Venom 1,Tone Pro,5.0,8,3.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Plague Toad Venom 3,Tone Pro,5.0,9,4.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Plague Toad Venom 4,Tone Pro,6.0,10,4.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Plague Toad Venom 5,Tone Pro,4.0,7,3.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Scinari Blue 1,Tone Pro,4.0,8,4.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Scinari Blue 2,Tone Pro,4.0,8,4.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Scinari Blue 3,Tone Pro,4.0,8,4.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Scinari Blue 5,Tone Pro,5.0,6,1.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Seraphon Blue 1,Tone Pro,6.0,11,5.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Seraphon Blue 2,Tone Pro,6.0,11,5.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Seraphon Blue 3,Tone Pro,6.0,11,5.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Seraphon Blue 4,Tone Pro,6.0,10,4.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Shalaxi Violet 3,Tone Pro,5.0,10,5.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Stormwolf Blue 3,Tone Pro,4.0,9,5.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Stormwolf Blue 5,Tone Pro,4.0,9,5.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Ta'unar Ochre 1,Tone Pro,6.0,8,2.0,reorder,panel
+2026-12-08,2026-11-03,35,loaded_dice,GB,Tone Pro: Ta'unar Ochre 3,Tone Pro,2.0,5,3.0,reorder,panel
+2026-12-08,2026-11-11,27,loaded_dice,GB,Tone Pro: Ultramar Blue 5,Tone Pro,8.0,9,1.0,reorder,panel
+2026-12-08,2026-11-11,27,nutmeg_games,US,Base: Abaddon Black,Base,-1.0,0,1.0,reorder,panel
+2026-12-08,2026-11-11,27,nutmeg_games,US,Base: Celestra Grey,Base,2.0,3,1.0,reorder,panel
+2026-12-08,2026-11-11,27,nutmeg_games,US,Base: Steel Legion Drab,Base,-1.0,0,1.0,reorder,panel
+2026-12-08,2026-11-11,27,nutmeg_games,US,Layer: Skarsnik Green,Layer,4.0,5,1.0,reorder,panel
+2026-12-08,2026-11-11,27,the_outpost,GB,Base: Abaddon Black,Base,0.0,2,5.0,reorder,panel
+2026-12-08,2026-11-11,27,the_outpost,GB,Base: Rhinox Hide,Base,0.0,0,5.0,reorder,panel
+2026-12-08,2026-11-11,27,the_outpost,GB,Layer: Administratum Grey,Layer,0.0,5,6.0,reorder,panel
+2026-12-08,2026-11-11,27,the_outpost,GB,Layer: Phalanx Yellow,Layer,0.0,6,6.0,reorder,panel
+2026-12-08,2026-11-11,27,the_outpost,GB,Layer: Runefang Steel,Layer,0.0,6,6.0,reorder,panel
+2026-12-08,2026-11-11,27,the_outpost,GB,Layer: Sons of Horus Green,Layer,0.0,6,6.0,reorder,panel
+2026-12-08,2026-11-11,27,the_outpost,GB,Layer: Tallarn Sand,Layer,0.0,6,6.0,reorder,panel
+2026-12-08,2026-11-11,27,the_outpost,GB,Layer: Ushabti Bone,Layer,0.0,6,6.0,reorder,panel
+2026-12-08,2026-11-11,27,the_outpost,GB,Layer: Wild Rider Red,Layer,0.0,6,6.0,reorder,panel
+2026-12-08,2026-10-14,55,the_outpost,GB,Tone Pro: Bloodtoof Red 5,Tone Pro,0.0,9,9.0,reorder,panel
+2026-12-08,2026-10-15,54,the_outpost,GB,Tone Pro: Hawkshroud Yellow 3,Tone Pro,0.0,10,10.0,reorder,panel
+2026-12-08,2026-10-23,46,the_outpost,GB,Tone Pro: Hawkshroud Yellow 4,Tone Pro,1.0,10,9.0,reorder,panel

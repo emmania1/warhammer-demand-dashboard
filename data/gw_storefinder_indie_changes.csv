@@ -814,3 +814,499 @@ date,change,country,name,city,from_range,to_range
 2026-11-09,dropped_stockist,NL,Mini Marvels,Veendam,P360_T150,
 2026-11-11,new_stockist,KR,게임다이브,대전광역시,,
 2026-11-11,new_stockist,CH,Le Lotus Bleu,Nyon,,
+2026-12-08,tier_up,KR,모델러스,서울,BSF,P150
+2026-12-08,lost_pro,GR,Crystal Lotus Play Cafe,ATHENS,P210_T150,BSF
+2026-12-08,tier_down,GR,Crystal Lotus Play Cafe,ATHENS,P210_T150,BSF
+2026-12-08,label_added,KR,그랜드오더,성남시,,P210
+2026-12-08,relisted,KR,비비 스타디움,인천광역시,BSF,BSF
+2026-12-08,relisted,AU,Books and Bounties,Cardwell,BSF,BSF
+2026-12-08,relisted,US,CRIMSON LION GAMES,RICHLAND HILLS,P360_T150,P360_T150
+2026-12-08,relisted,IT,STRANAGENTE,ALBANO LAZIALE (RM),BSF,BSF
+2026-12-08,relisted,GB,MIMIC ESCAPE LTD,LEIGHTON BUZZARD,P150,BSF
+2026-12-08,relisted,KR,네이버하비 코리아,서울특별시,BSF,BSF
+2026-12-08,relisted,KR,오크타운,서울특별시,P360,P360
+2026-12-08,relisted,US,SLEEVED UP COLLECTIBLES,DREXEL,BSF,BSF
+2026-12-08,relisted,US,VIDEO GAME GALAXY,Newark,P210,P210
+2026-12-08,new_stockist,DE,3D-Diel,STRAUSBERG,,BSF
+2026-12-08,new_stockist,FR,85 Micro Informatique,LA ROCHE-SUR-YON,,BSF
+2026-12-08,new_stockist,JP,シカラ,高知市,,BSF
+2026-12-08,new_stockist,JP,アップサイド,紀北町,,BSF
+2026-12-08,new_stockist,JP,ふるいちイオンモール伊丹店,伊丹市,,P150
+2026-12-08,new_stockist,KR,가운데땅 미니어처 대전점,대전광역시,,
+2026-12-08,new_stockist,JP,八幡屋本店,上田市,,P150
+2026-12-08,new_stockist,JP,平安堂川中島店,長野市,,BSF
+2026-12-08,new_stockist,KR,오피스토이몰 천안아산점,천안시,,
+2026-12-08,new_stockist,KR,건담매니아,인천광역시,,
+2026-12-08,new_stockist,JP,さわや書店イオンタウン釜石店,釜石市1-1,,BSF
+2026-12-08,new_stockist,GB,ABIGAIL'S TOYS AND HOUSEHOLDS,BARWELL,,BSF
+2026-12-08,new_stockist,GB,Activ Cycles Ashford,ASHFORD,,BSF
+2026-12-08,new_stockist,GB,ALBION EXOTICS,HARDWICK,,P210_T150
+2026-12-08,new_stockist,FR,Alfred,CHATILLON,,BSF
+2026-12-08,new_stockist,NO,And�y Bok & Papirhandel,ANDENES,,BSF
+2026-12-08,new_stockist,ES,Anime Haven,CALAFELL,,BSF
+2026-12-08,new_stockist,FR,A Plein R�ves,NANTES,,BSF
+2026-12-08,new_stockist,ES,APP Informatica Eivissa,IBIZA,,BSF
+2026-12-08,new_stockist,SE,Aquitaz,VARNAMO,,BSF
+2026-12-08,new_stockist,GB,Archie's attic,LONG SUTTON,,BSF
+2026-12-08,new_stockist,FR,ARG!,MONTPELLIER,,BSF
+2026-12-08,new_stockist,ES,Arterioja,POZOBLANCO,,BSF
+2026-12-08,new_stockist,IT,Assistenza Computer Selettronica,LAZISE,,BSF
+2026-12-08,new_stockist,GB,Atlantis Gaming Realm,KINGS LYNN,,BSF
+2026-12-08,new_stockist,FR,A TOUS JEUX,LA FERTE-BERNARD,,BSF
+2026-12-08,new_stockist,FR,AU BON ENDROIT,MARLES LES MINES,,BSF
+2026-12-08,new_stockist,FR,AU BROUILLON DE CULTURE,CAEN,,BSF
+2026-12-08,new_stockist,FR,Aux Jeux de l'Hibours,ARGELES GAZOST,,BSF
+2026-12-08,new_stockist,GB,BAD WOLF GAMING,HULL,,P360
+2026-12-08,new_stockist,GB,Beaconsfield Post Office,BEACONSFIELD,,BSF
+2026-12-08,new_stockist,ES,Beatomik Studio,GELDO,,BSF
+2026-12-08,new_stockist,ES,BGR Solutions,LOS CRISTIANOS,,BSF
+2026-12-08,new_stockist,CZ,Black Lotus,OSTRAVA,,P210_T150
+2026-12-08,new_stockist,CZ,BLACK OIL,BRNO,,BSF
+2026-12-08,new_stockist,CA,BOARD WITH REALITY GAMES AND HOB,ANTIGONISH,,BSF
+2026-12-08,new_stockist,GB,Bugbear Books,MANCHESTER,,BSF
+2026-12-08,new_stockist,CH,Calanda Magic,CHUR,,BSF
+2026-12-08,new_stockist,ES,Camisetas Albahaca,ZARAGOZA,,BSF
+2026-12-08,new_stockist,FR,Cartes et donjons,LA TOUR-DU-PIN,,BSF
+2026-12-08,new_stockist,IT,CARTOLERIA L'ANGOLO PER L'UFFICIO,BRA,,BSF
+2026-12-08,new_stockist,IT,CARTOLIBRERIA BERTATO MARIO,VILLA DEL CONTE,,BSF
+2026-12-08,new_stockist,IT,CASA DEL FUMETTO,ROMA (RM),,BSF
+2026-12-08,new_stockist,ES,Casa Torres,SANT ANTONI DE PORTMANY,,BSF
+2026-12-08,new_stockist,DK,CCPIP.DK,FREDERICIA,,BSF
+2026-12-08,new_stockist,GB,Ceolmunds Dungeon,SOLIHULL,,BSF
+2026-12-08,new_stockist,FR,Chez Nico - Tabac & Services,BOULAY-MOSELLE,,BSF
+2026-12-08,new_stockist,US,CNC HOBBY CO,CHURCHVILLE,,BSF
+2026-12-08,new_stockist,US,COLLECTOR'S DEN,Culpeper,,P150
+2026-12-08,new_stockist,AU,Collins booksellers,Sale,,BSF
+2026-12-08,new_stockist,GB,Comic Crypt,DOVER,,BSF
+2026-12-08,new_stockist,PT,Conflux Games,LINDA-A-VELHA,,P150
+2026-12-08,new_stockist,GB,Cotswold Phones,TEWKESBURY,,BSF
+2026-12-08,new_stockist,GB,Crafted Galore,HAVANT,,BSF
+2026-12-08,new_stockist,GB,Critical hit,CANNOCK,,BSF
+2026-12-08,new_stockist,US,CRITICAL HIT GAMING,DICKSON CITY,,BSF
+2026-12-08,new_stockist,LT,Crow's Nest TCG,KAUNAS,,BSF
+2026-12-08,new_stockist,PL,Cukiernia A.Cieslikowski,WARSZAWA,,BSF
+2026-12-08,new_stockist,GB,Dabs Tattoos and Body Piercing,SOUTHPORT,,BSF
+2026-12-08,new_stockist,CL,Deck Swap,Santiago,,BSF
+2026-12-08,new_stockist,DE,Dennis Stamm Spielwaren GmbH,WIESLOCH,,P210
+2026-12-08,new_stockist,IT,Di Paola Viaggi Perilmondo,CAMPOBASSO,,BSF
+2026-12-08,new_stockist,ES,Don Dino Malgrat Juguetesland,MALGRAT DE MAR,,BSF
+2026-12-08,new_stockist,FR,Drakkar Ludik,LONGJUMEAU,,BSF
+2026-12-08,new_stockist,IT,DreamWorld,AGROPOLI (SA),,BSF
+2026-12-08,new_stockist,IT,Dungeon Otaku Chivasso,CHIVASSO,,BSF
+2026-12-08,new_stockist,IT,Edicola Cartoleria Marlene,PADOVA,,BSF
+2026-12-08,new_stockist,IT,Edicola Paradiso,COLLEGNO,,BSF
+2026-12-08,new_stockist,IT,Edicola Vespasiani,ROMA,,BSF
+2026-12-08,new_stockist,IT,EDICOLA Viale San Sisto Cappella Maurizio,PERUGIA,,BSF
+2026-12-08,new_stockist,FR,E. Leclerc Blagnac,BLAGNAC,,BSF
+2026-12-08,new_stockist,FR,E-Leclerc Concept Jouets Caudry,CAUDRY,,BSF
+2026-12-08,new_stockist,GG,Elite Office Supplies,Vale,,BSF
+2026-12-08,new_stockist,ES,El Refugio del Jugador,LA POVEDA,,BSF
+2026-12-08,new_stockist,IT,Emporio Savoia,CANTU' (CO),,BSF
+2026-12-08,new_stockist,IT,E.P.I. TCG COLLECTION,ALESSANDRIA,,BSF
+2026-12-08,new_stockist,FR,Espace Culturel Leclerc La souterraine,LA SOUTERRAINE,,BSF
+2026-12-08,new_stockist,US,EVERCHANGE LLC,TUCSON,,BSF
+2026-12-08,new_stockist,GB,FAZPACK PRESTON,PRESTON,,P360
+2026-12-08,new_stockist,ES,Festivalia,PALAFRUGELL,,BSF
+2026-12-08,new_stockist,SE,Finspang Butik,FINSPANG,,BSF
+2026-12-08,new_stockist,IT,Foxhound Factory,SUCCIVO,,BSF
+2026-12-08,new_stockist,GB,Frosty Models Skegness,SKEGNESS,,BSF
+2026-12-08,new_stockist,IT,Fumetteria la Torre Nnra,MESSINA,,BSF
+2026-12-08,new_stockist,FR,Gajah,GRANVILLE,,BSF
+2026-12-08,new_stockist,FR,Game n Geek,MONTGERON,,BSF
+2026-12-08,new_stockist,CH,GAME OVER TICINO,PONTE TRESA,,BSF
+2026-12-08,new_stockist,FR,Geek Factory,PARIS,,BSF
+2026-12-08,new_stockist,AR,Goblin Shop,Cdad. Autónoma de Buenos Aires,,BSF
+2026-12-08,new_stockist,SE,Godisk�llaren,SANDARED,,BSF
+2026-12-08,new_stockist,AU,Good Games Hurstville,Hurstville,,BSF
+2026-12-08,new_stockist,GB,Groundeffected Studios,LITTLEHAMPTON,,BSF
+2026-12-08,new_stockist,FR,Guyajeux Marmande,MARMANDE,,BSF
+2026-12-08,new_stockist,MO,Hang Xing NF Trading Card Game,Macau,,BSF
+2026-12-08,new_stockist,NL,Hobby4you2,ALMERE,,BSF
+2026-12-08,new_stockist,GB,Hobbycraft Bath,BATH,,BSF
+2026-12-08,new_stockist,US,HOBBYTOWN - BELLINGHAM,BELLINGHAM,,BSF
+2026-12-08,new_stockist,IT,Il Mago Di Dos,PARMA,,BSF
+2026-12-08,new_stockist,ES,Infohobby,ALBOLOTE,,BSF
+2026-12-08,new_stockist,AU,Jackson's Game Emporium,Broken Hill,,BSF
+2026-12-08,new_stockist,FR,Jeux Tu Ils,SAINT-FLORENT-LE-VIEIL,,BSF
+2026-12-08,new_stockist,ES,Karak 7 Picos,MORALZARZAL,,BSF
+2026-12-08,new_stockist,GB,KAT Master Locksmiths,BENFLEET,,BSF
+2026-12-08,new_stockist,US,KENNETT COMMAND ZONE LLC,Kennett,,BSF
+2026-12-08,new_stockist,IE,Kenny's Bookshop,GALWAY,,BSF
+2026-12-08,new_stockist,FR,King Jouet Saint Renan,SAINT RENAN,,P150_T150
+2026-12-08,new_stockist,KY,King Rips,George Town,,P150
+2026-12-08,new_stockist,HR,Knjižara Menart,Zagreb,,P150
+2026-12-08,new_stockist,FR,KRE-ART,VILLEMANDEUR,,BSF
+2026-12-08,new_stockist,DK,Kreativ Design Vojens,VOJENS,,BSF
+2026-12-08,new_stockist,ES,Kuroma Store,ALMENDRALEJO,,BSF
+2026-12-08,new_stockist,FR,La Boutique FantastiK,NORT-SUR-ERDRE,,BSF
+2026-12-08,new_stockist,FR,LA CAVERNE DES NAINS,OSNY,,BSF
+2026-12-08,new_stockist,FR,La Caverne du Farfadet,BAR LE DUC,,BSF
+2026-12-08,new_stockist,GB,Lads N Dads TCG,Shipley,,
+2026-12-08,new_stockist,BO,La Grieta,La Paz,,BSF
+2026-12-08,new_stockist,FR,La Mainte'Nans - Perfornans,EMBRUN,,BSF
+2026-12-08,new_stockist,FR,La Maison Ludique,GUER,,BSF
+2026-12-08,new_stockist,FR,LA MEUTE INK'WORKSHOP,USTARITZ,,BSF
+2026-12-08,new_stockist,IT,LA TABALDICOLA,MANSUE,,BSF
+2026-12-08,new_stockist,ES,LA ULTIMA FORTALEZA SLNE,ALICANTE,,BSF
+2026-12-08,new_stockist,FR,Le Repaire du Hobby,VABRES L ABBAYE,,BSF
+2026-12-08,new_stockist,FR,LES TUILES,SOUSTONS,,BSF
+2026-12-08,new_stockist,FR,Librairie Papeterie Fantasio,VILLEURBANNE,,BSF
+2026-12-08,new_stockist,ES,Libreria Arriero,Torrejon de Ardoz,,BSF
+2026-12-08,new_stockist,AU,Light Of Cards,Zetland,,BSF
+2026-12-08,new_stockist,FR,L'Interlude,AMBOISE,,BSF
+2026-12-08,new_stockist,US,LOOT GOBLIN TCG,LEBANON,,BSF
+2026-12-08,new_stockist,NO,Loothaven AS,ISDALSTO,,BSF
+2026-12-08,new_stockist,DE,Lotto Luczak,STRAUBING,,BSF
+2026-12-08,new_stockist,ES,Lubelka,ALICANTE,,P210
+2026-12-08,new_stockist,FR,Ludi Heaven,CYSOING,,BSF
+2026-12-08,new_stockist,FR,MAG PRESSE,URRUGNE,,BSF
+2026-12-08,new_stockist,FR,MAISON DE LA PRESSE DE NANGIS,NANGIS,,BSF
+2026-12-08,new_stockist,NL,Markthuis Friesland,EMMELOORD,,BSF
+2026-12-08,new_stockist,GB,McFadden J J,NORTHERN IRELAND,,BSF
+2026-12-08,new_stockist,FR,Metagames,VERDUN,,BSF
+2026-12-08,new_stockist,FR,Mill'Informatique,LE BLANC,,BSF
+2026-12-08,new_stockist,HN,Mimic Store,San Pedro Sula,,BSF
+2026-12-08,new_stockist,DK,Minorsupport,SKIBBY,,BSF
+2026-12-08,new_stockist,CY,MITSINGAS WONDERLAND TOYS,LIMASSOL,,BSF
+2026-12-08,new_stockist,DE,Modellbau Aumiller,BODENMAIS,,BSF
+2026-12-08,new_stockist,DK,Modelskibet.dk,OLSTYKKE,,BSF
+2026-12-08,new_stockist,ES,Monstercards,BARCELONA,,BSF
+2026-12-08,new_stockist,US,MR FIX GONZALEZ LLC,WILLIAMSBURG,,BSF
+2026-12-08,new_stockist,BE,Multimedia Shop,BRAINE-L'ALLEUD,,BSF
+2026-12-08,new_stockist,ES,Nakara,GONDOMAR,,BSF
+2026-12-08,new_stockist,ES,N B C Libros,MADRID,,BSF
+2026-12-08,new_stockist,DK,Next Data Norresundby,NORRESUNDBY,,BSF
+2026-12-08,new_stockist,ES,Nuestra Guarida,ARUCAS,,BSF
+2026-12-08,new_stockist,ES,NX3,VALENCIA,,BSF
+2026-12-08,new_stockist,GB,OLLAK LIMITED,MILTON KEYNES,,BSF
+2026-12-08,new_stockist,CL,Only Games,Arica,,BSF
+2026-12-08,new_stockist,FR,On vit le jeu,NEUVY LE ROI,,BSF
+2026-12-08,new_stockist,GB,Orc's Head,POTTERS BAR,,BSF
+2026-12-08,new_stockist,GB,Outdoors Ramsey,RAMSEY,,BSF
+2026-12-08,new_stockist,NO,OUTLAND Oslo,OSLO,,BSF
+2026-12-08,new_stockist,US,PAPER HEROS COMICS,SAUGUS,,BSF
+2026-12-08,new_stockist,US,PARK HARDWARE LLC,SEVERNA PARK,,BSF
+2026-12-08,new_stockist,US,PAUL'S TOY ROOM,PARLIN,,P360_T150
+2026-12-08,new_stockist,FI,Pelimies,ROVANIEMI,,BSF
+2026-12-08,new_stockist,FI,Pelimies Vaasa,VAASA,,BSF
+2026-12-08,new_stockist,FI,Peliparatiisi,Salo,,P150_T150
+2026-12-08,new_stockist,FR,PIKAPLAY CAUDEBEC LES ELBEUF,CAUDEBEC LES ELBEUF,,BSF
+2026-12-08,new_stockist,CL,Planeta LoZ,Bío Bío,,BSF
+2026-12-08,new_stockist,NO,Playlot.no,NYBORG,,BSF
+2026-12-08,new_stockist,GB,Poke Kelt,LEIGH,,BSF
+2026-12-08,new_stockist,NO,PokeShop,TRONDHEIM,,P150
+2026-12-08,new_stockist,PT,Portal ? Board Game Cafe & Bar,PORTO,,BSF
+2026-12-08,new_stockist,NL,Press-StartGames,APPINGEDAM,,BSF
+2026-12-08,new_stockist,IT,Prime riparazione,MOGLIANO VENETO,,BSF
+2026-12-08,new_stockist,NL,PURPEREN DRAAK,GRONINGEN,,P210_T150
+2026-12-08,new_stockist,FR,Queen's Garden,SAINT GERMAIN EN LAYE,,BSF
+2026-12-08,new_stockist,SE,Random Nerd,NORRKOPING,,BSF
+2026-12-08,new_stockist,SE,RARE DROPS KOKET FRAN LIBANON,SOLLENTUNA,,BSF
+2026-12-08,new_stockist,GB,RED SUN COLLECTABLES,HUDDERSFIELD,,P360
+2026-12-08,new_stockist,GB,REVERENCE MUSIC,GREENOCK,,P150
+2026-12-08,new_stockist,US,"ROLLING HILLS COLLECTIBLES, LLC",MCARTHUR,,BSF
+2026-12-08,new_stockist,SE,Secret Card TCG,STOCKHOLM,,BSF
+2026-12-08,new_stockist,LK,Shadow Market,Colombo,,BSF
+2026-12-08,new_stockist,GB,Side Quest Collectables,BICKNACRE,,BSF
+2026-12-08,new_stockist,PL,Sklep Militarny,GARWOLIN,,BSF
+2026-12-08,new_stockist,US,SLOPE COMICS & COLLECTIBLES,BROOKLYN,,BSF
+2026-12-08,new_stockist,GB,Snaps Games,"DORCHESTER, DORSET",,BSF
+2026-12-08,new_stockist,ES,SoloTechPro Madrid,VALDEMORO,,BSF
+2026-12-08,new_stockist,ES,Soluciones Extreme Canarias,LA LAGUNA,,BSF
+2026-12-08,new_stockist,DE,Spielekurier,GEORGSMARIENHUETTE,,BSF
+2026-12-08,new_stockist,PL,Stajnia Gier,WROCLAW,,P360
+2026-12-08,new_stockist,IT,Star Shop Novara,NOVARA,,BSF
+2026-12-08,new_stockist,IT,Star Shop Orbassano,ORBASSANO,,BSF
+2026-12-08,new_stockist,PL,StrefoMANIA,RACLAWICE SLASKIE,,P150
+2026-12-08,new_stockist,GB,SUZUKI COLLECTIBLES,PORTHCAWL,,BSF
+2026-12-08,new_stockist,BE,Sysar BV,STABROEK,,BSF
+2026-12-08,new_stockist,IT,Tabaccheria N.5,VADO LIGURE (SV),,BSF
+2026-12-08,new_stockist,JP,Tabe Park,大阪市,,BSF
+2026-12-08,new_stockist,ES,Tactical Airsoft,SANTA CRUZ DE TENERIFE,,P150
+2026-12-08,new_stockist,NL,TANTE HANNIE,NIJMEGEN,,P150_T150
+2026-12-08,new_stockist,NO,Tattoo Tom Studio,SORUMSAND,,BSF
+2026-12-08,new_stockist,ES,TCG Parada,LAS PALMAS DE GRAN CANARIA,,BSF
+2026-12-08,new_stockist,IT,Team One,VARESE (MI),,BSF
+2026-12-08,new_stockist,ES,TechyGames,SANTA CRUZ DE TENERIFE,,BSF
+2026-12-08,new_stockist,ES,TE JUEGO MUCHO,RIVAS VACIAMADRID,,BSF
+2026-12-08,new_stockist,ES,Terracota Manualidades,VILLAFRANCAS DEL PENEDES,,BSF
+2026-12-08,new_stockist,LT,The.Bookest.World,VILNIUS,,BSF
+2026-12-08,new_stockist,IT,The Box,ROVIGO,,BSF
+2026-12-08,new_stockist,GB,The Chocolate Box,BUNGAY,,BSF
+2026-12-08,new_stockist,AU,The Cozy Chapter Bookstore,Batlow,,BSF
+2026-12-08,new_stockist,US,THE GATHERING TABLE,POPLARVILLE,,BSF
+2026-12-08,new_stockist,US,THE HERO'S JOURNEY TAVERN,KETTERING,,BSF
+2026-12-08,new_stockist,CR,The High Table Escazú,San José,,P360
+2026-12-08,new_stockist,GB,The Model Painter,TAMWORTH,,BSF
+2026-12-08,new_stockist,IT,The Wonderland Shop,ROMA,,BSF
+2026-12-08,new_stockist,DK,Tobis Univers,AALBORG,,BSF
+2026-12-08,new_stockist,GB,TOO TOO TRAINS,SUNDERLAND,,BSF
+2026-12-08,new_stockist,IT,Top Riparazione Centro Commerciale Tiziano,OLMI,,BSF
+2026-12-08,new_stockist,JP,TORAYAMA 2号,和歌山市,,BSF
+2026-12-08,new_stockist,NL,T Schatwinkeltje,JULIANADORP,,BSF
+2026-12-08,new_stockist,IT,TSUNAMI COMICS,RIVALTA DI TORINO,,BSF
+2026-12-08,new_stockist,CH,Two Moons,DUEBENDORF,,BSF
+2026-12-08,new_stockist,ES,Ulduar,ALGECIRAS,,BSF
+2026-12-08,new_stockist,SE,ULRICEHAMN LIVS,ULRICEHAMN,,BSF
+2026-12-08,new_stockist,FR,Umbasa Tattoo,COUERON,,BSF
+2026-12-08,new_stockist,FR,UN FLO DE JEUX,AUCHY LES MINES,,BSF
+2026-12-08,new_stockist,IT,Vault 21 - Il bunker del TCG,VALEGGIO SUL MINCIO,,BSF
+2026-12-08,new_stockist,ES,Vicen� Piera,BARCELONA,,BSF
+2026-12-08,new_stockist,NL,Vintagame,ALKMAAR,,BSF
+2026-12-08,new_stockist,AU,VRM Hobbies & Collectibles,Kew,,BSF
+2026-12-08,new_stockist,DE,Wagner's Spiel- + Technikwelt,SCHWENTINENTAL,,P360_T150
+2026-12-08,new_stockist,GB,Wantage Convenience Store,WANTAGE,,BSF
+2026-12-08,new_stockist,FR,Warforge,CHATEAUNEUF LES MARTIGUES,,P150_T150
+2026-12-08,new_stockist,US,WARGAME PORTAL,Guntersville,,P360_T150
+2026-12-08,new_stockist,GB,W Boyes Middleton,MIDDLETON,,P360
+2026-12-08,new_stockist,DE,Werken Spielen Schenken GmbH & Co. KG,BERLIN,,BSF
+2026-12-08,new_stockist,DE,XGames Chemnitz,CHEMNITZ,,BSF
+2026-12-08,new_stockist,MM,YANKIN HOBBY TAVERN?,Yangon,,BSF
+2026-12-08,new_stockist,JP,YUYUYU,静岡市,,BSF
+2026-12-08,new_stockist,DE,Zero Latency M�nchen,NEUFAHRN BEI FREISING,,BSF
+2026-12-08,new_stockist,GB,Zulu Tactical Airsoft,STOKE-ON-TRENT,,BSF
+2026-12-08,dropped_stockist,DE,2MComputer,ISMANING,BSF,
+2026-12-08,dropped_stockist,FR,AFFAIRS,ECHIROLLES,BSF,
+2026-12-08,dropped_stockist,GB,AFK Gaming,NEWTON ABBOT,P360_T150,
+2026-12-08,dropped_stockist,LV,Aizsargstikli,RIGA,BSF,
+2026-12-08,dropped_stockist,GB,ALL THE COOL STUFF,FORDINGBRIDGE,P210,
+2026-12-08,dropped_stockist,GB,Almar Tring,Tring,BSF,
+2026-12-08,dropped_stockist,GB,Anime Legends,MANSFIELD WOODHOUSE,BSF,
+2026-12-08,dropped_stockist,FR,Antre des jeux,Chambery,BSF,
+2026-12-08,dropped_stockist,ES,Aralde Berri,Lekeitio,BSF,
+2026-12-08,dropped_stockist,NO,Arctic Loot,HARSTAD,P150,
+2026-12-08,dropped_stockist,CY,Armenius,LAKATAMIA,BSF,
+2026-12-08,dropped_stockist,FR,Ar�s E.Leclerc Espace Culturel,ARES,BSF,
+2026-12-08,dropped_stockist,IT,Art House di Sabatini Silvia,FOLIGNO,BSF,
+2026-12-08,dropped_stockist,ES,As de Cromos,PARACUELLOS DE JARAMA,BSF,
+2026-12-08,dropped_stockist,ES,Atlas Entertainment,San Blas-Canillejas,BSF,
+2026-12-08,dropped_stockist,US,ATOMIC GAMING - MISSOURI,MISSOURI CITY,BSF,
+2026-12-08,dropped_stockist,FR,AU P'TIT DETAIL,Halluin,BSF,
+2026-12-08,dropped_stockist,US,AXOLOT A LOVE,EDENSBURG,BSF,
+2026-12-08,dropped_stockist,NL,Bedrukjeblokje.nl,BARENDRECHT,BSF,
+2026-12-08,dropped_stockist,FR,Booster Informatique,SAINT ALBAN,BSF,
+2026-12-08,dropped_stockist,ES,Boutique Zothique,Madrid,P150,
+2026-12-08,dropped_stockist,NL,Bruna Soest,SOEST,BSF,
+2026-12-08,dropped_stockist,FR,CAMARA,CHAMPAGNOLE,BSF,
+2026-12-08,dropped_stockist,GB,Card Goblin,Loughborough,,
+2026-12-08,dropped_stockist,DE,Card Knights,Grasleben,BSF,
+2026-12-08,dropped_stockist,DK,Cardstore Aarhus,AARHUS,BSF,
+2026-12-08,dropped_stockist,DK,CardstoreFRB,FREDERIKSBERG C,BSF,
+2026-12-08,dropped_stockist,DE,Cardtrader24 Rinteln,RINTELN,BSF,
+2026-12-08,dropped_stockist,ES,Carlin Papeler�a Mostoles,MOSTOLES,BSF,
+2026-12-08,dropped_stockist,BE,CASH CONVERTERS GOSSELIES,GOSSELIES,BSF,
+2026-12-08,dropped_stockist,NL,CB Hobbykadohoek,GOES,BSF,
+2026-12-08,dropped_stockist,FR,CENTRE E.LECLERC SAINT PRIEST,Saint priest,BSF,
+2026-12-08,dropped_stockist,IT,Centro Video Taroni,SCANDIANO (RE),BSF,
+2026-12-08,dropped_stockist,GB,CHAOS CARDS,Folkestone,P360_T150,
+2026-12-08,dropped_stockist,FR,CINEGOODIES,NOISY LE GRAND,BSF,
+2026-12-08,dropped_stockist,GB,CLAN SHOTS GAMING,GOOLE,BSF,
+2026-12-08,dropped_stockist,FR,Comics Toys,Lavelanet,BSF,
+2026-12-08,dropped_stockist,GR,Contres,MEGARA,BSF,
+2026-12-08,dropped_stockist,FR,CREATTITUDE,LE MANS,BSF,
+2026-12-08,dropped_stockist,DE,Crocodile Toys,Alfeld,BSF,
+2026-12-08,dropped_stockist,GB,"Cryogenik Comics, Merch and Collectibles",Port Talbot,P150,
+2026-12-08,dropped_stockist,GB,CRYSTAL CAVERN GIFTS,ATHERSTONE,P150_T150,
+2026-12-08,dropped_stockist,GB,Dave's Treasure Trove,LUTTERWORTH,BSF,
+2026-12-08,dropped_stockist,ES,DecksDen,BARCELONA,BSF,
+2026-12-08,dropped_stockist,BE,Dems Tattoo,Rochefort,BSF,
+2026-12-08,dropped_stockist,FR,D'entr�e de Jeu,COUTRAS,BSF,
+2026-12-08,dropped_stockist,SE,Direkten Danielas Spel & Tobaksbutik,LANDSKRONA,BSF,
+2026-12-08,dropped_stockist,SE,Direkten Medis,STOCKHOLM,BSF,
+2026-12-08,dropped_stockist,GB,DNA Games,BUDE,P150,
+2026-12-08,dropped_stockist,AU,Dog House Collectables,Underwood,BSF,
+2026-12-08,dropped_stockist,IT,Double-S,Ercolano,BSF,
+2026-12-08,dropped_stockist,GB,Dragon Hoard Collectibles,Andover,BSF,
+2026-12-08,dropped_stockist,ES,DualCollect,MANRESA,BSF,
+2026-12-08,dropped_stockist,IT,Ecotecnica Di Serva Milvia,Rieti,BSF,
+2026-12-08,dropped_stockist,FR,Ekors creation Wargame,Villeneuve-Tolosane,BSF,
+2026-12-08,dropped_stockist,ES,El Cart�n Peleon,TERRASSA,BSF,
+2026-12-08,dropped_stockist,FR,E.Leclerc Jouets Le Neubourg,LE NEUBOURG,BSF,
+2026-12-08,dropped_stockist,FR,E.Leclerc LE PIAN MEDOC,LE PIAN MEDOC,BSF,
+2026-12-08,dropped_stockist,FR,E.Leclerc RIBERAC,Riberac,P150_T150,
+2026-12-08,dropped_stockist,FR,E.Leclerc SAINT GREGOIRE,Saint-Gr�goire,BSF,
+2026-12-08,dropped_stockist,NO,Elefun AS,Grimstad,P150,
+2026-12-08,dropped_stockist,ES,El Rincon Del Papel,BARAKALDO,BSF,
+2026-12-08,dropped_stockist,FR,EMERIX Informatique,CAVAILLON,,
+2026-12-08,dropped_stockist,GB,Evolution Trading Cards,WIGAN,BSF,
+2026-12-08,dropped_stockist,CA,EXOR GAMES - CHARLOTTETOWN,CHARLOTTETOWN,P210_T150,
+2026-12-08,dropped_stockist,PL,FENIKS,WROCLAW,P360,
+2026-12-08,dropped_stockist,BE,Feniksu,BRUXELLES,P150_T150,
+2026-12-08,dropped_stockist,HK,Figure Maker Studio,Hong Kong,P210,
+2026-12-08,dropped_stockist,DE,Fischkrieg,Siegen,P210,
+2026-12-08,dropped_stockist,GB,FORGED STUDIOS,UPPINGHAM,BSF,
+2026-12-08,dropped_stockist,FR,FORUM ARTS & LIVRES,MOUANS-SARTOUX,BSF,
+2026-12-08,dropped_stockist,ES,FREAK TIME,VALENCIA,BSF,
+2026-12-08,dropped_stockist,GB,Fun & Games,Trowbridge,BSF,
+2026-12-08,dropped_stockist,NL,Fusion Force,ENSCHEDE,BSF,
+2026-12-08,dropped_stockist,ES,Galaga Tattoo Studio,TARRAGONA,BSF,
+2026-12-08,dropped_stockist,CZ,GAMEBRAND,KADAN,BSF,
+2026-12-08,dropped_stockist,GB,Game Guru,Solihull,,
+2026-12-08,dropped_stockist,ES,GamesFreak,Barcelona,BSF,
+2026-12-08,dropped_stockist,NL,Game Solution,Ijmuiden,P210,
+2026-12-08,dropped_stockist,IT,Games Time Trentola Ducenta,TRENTOLA DUCENTA,BSF,
+2026-12-08,dropped_stockist,FR,GEEK FACTORY ITALIE 2,PARIS,P150_T150,
+2026-12-08,dropped_stockist,FR,GEEK FACTORY RENNES,RENNES,BSF,
+2026-12-08,dropped_stockist,DE,GEEK HAVEN,BONN,P210,
+2026-12-08,dropped_stockist,DE,Giant Fantasyland,STEINAU AN DER STRASSE-UERZELL,BSF,
+2026-12-08,dropped_stockist,ES,Giroglific,Girona,BSF,
+2026-12-08,dropped_stockist,GB,Glitched Toys and Collectibles,WEYMOUTH,P210,
+2026-12-08,dropped_stockist,DE,Goose Games,WIESBADEN,BSF,
+2026-12-08,dropped_stockist,GB,Griffins Gaming,BIRMINGHAM,P150,
+2026-12-08,dropped_stockist,NO,Grizzly Games,KRISTIANSAND,BSF,
+2026-12-08,dropped_stockist,IT,Guidi dal 1958,Roma,BSF,
+2026-12-08,dropped_stockist,FR,Guilde du Dragon,Avignon,BSF,
+2026-12-08,dropped_stockist,ES,Guimar 2.0,YECLA,BSF,
+2026-12-08,dropped_stockist,GB,GUMSHOE COMICS & COLLECTIBLES,CREWE,BSF,
+2026-12-08,dropped_stockist,FR,GUYAJEUX CHINON,CHINON,BSF,
+2026-12-08,dropped_stockist,GR,Hartosinthesi,IOANNINA,BSF,
+2026-12-08,dropped_stockist,CZ,Herni Svet,Liberec,BSF,
+2026-12-08,dropped_stockist,CZ,Hero Comics,BRNO,BSF,
+2026-12-08,dropped_stockist,GB,HEX LABS,MALDON,P150,
+2026-12-08,dropped_stockist,FR,HighTech Service Tournefeuille,TOURNEFEUILLE,BSF,
+2026-12-08,dropped_stockist,CZ,HOBBY CENTRUM - MODEL�R,SEDLCANY,BSF,
+2026-12-08,dropped_stockist,GB,Hokey Poke Games,RUGBY,BSF,
+2026-12-08,dropped_stockist,ES,Hook Tattoo Club,Port Dalcudia,BSF,
+2026-12-08,dropped_stockist,IT,Il Covo di Giggius,Coriano,BSF,
+2026-12-08,dropped_stockist,IT,Il Mago Di Dos,PARMA,BSF,
+2026-12-08,dropped_stockist,ES,Informatik Roquetas,ROQUETAS DE MAR,BSF,
+2026-12-08,dropped_stockist,IT,IOIAD,COPPARO,BSF,
+2026-12-08,dropped_stockist,GB,JET Cards,LUDGERSHALL,BSF,
+2026-12-08,dropped_stockist,FR,JOUECLUB LA FLECHE,LA FLECHE,BSF,
+2026-12-08,dropped_stockist,AU,Kaboom Entertainment,Mt Gambier,BSF,
+2026-12-08,dropped_stockist,GB,Kids Stuff,Bognor Regis,P150,
+2026-12-08,dropped_stockist,GB,Kids Stuff,Hastings,P150,
+2026-12-08,dropped_stockist,GB,Kids Stuff,Burgess Hill,P150,
+2026-12-08,dropped_stockist,GB,KIDS STUFF (CHICHESTER),West Sussex,P210,
+2026-12-08,dropped_stockist,ES,Kiosco Terry,VILLAREJO DE SALVANES,BSF,
+2026-12-08,dropped_stockist,DK,Klodsbiksen.dk,RY,BSF,
+2026-12-08,dropped_stockist,DE,Kodis Toy Barn,TETTNANG,BSF,
+2026-12-08,dropped_stockist,NL,Koning Bordspel,AMERSFOORT,BSF,
+2026-12-08,dropped_stockist,GB,KOOLTHINGS,GILLINGHAM,P150,
+2026-12-08,dropped_stockist,RO,Krit,PLOIESTI,BSF,
+2026-12-08,dropped_stockist,RO,Krit Brasov,BRASOV,BSF,
+2026-12-08,dropped_stockist,FR,La Boutique Du Mobile,Aigues Mortes,BSF,
+2026-12-08,dropped_stockist,ES,La Ciudadela Games,OURENSE,P150,
+2026-12-08,dropped_stockist,FR,La F�es des livres,N�grepelisse,BSF,
+2026-12-08,dropped_stockist,IT,La Fumetteria del Castello,CASTELFRANCO VENETO,BSF,
+2026-12-08,dropped_stockist,FR,La guilde du loup,ROUVRAY,BSF,
+2026-12-08,dropped_stockist,IT,La LudoArena,CIVITANOVA MARCHE,BSF,
+2026-12-08,dropped_stockist,FR,La Malle aux Histoires,Pantin,BSF,
+2026-12-08,dropped_stockist,BE,La superette de Lily,Bastogne,P150_T150,
+2026-12-08,dropped_stockist,IT,La tana delle figure,BORGOMANERO,BSF,
+2026-12-08,dropped_stockist,ES,LA TINA DE COSAS,MOLINA DE SEGURA,BSF,
+2026-12-08,dropped_stockist,FR,Le Cadeau Girondin,LE BOUSCAT,BSF,
+2026-12-08,dropped_stockist,FR,LECLERC CLERDIS ESPACE CULTUREL LA PARDIEU,CLERMONT FERRAND,P210_T150,
+2026-12-08,dropped_stockist,FR,LECLERC JOUET OLIVET,Olivet,,
+2026-12-08,dropped_stockist,ES,Legadoxtudio,Utrera,P150_T150,
+2026-12-08,dropped_stockist,GB,Leicestershire Airsoft,Queniborough,P210_T150,
+2026-12-08,dropped_stockist,IT,Leo's Computer,GENOVA (GE),BSF,
+2026-12-08,dropped_stockist,BE,Les Tresors du Nuton,Libin,P210,
+2026-12-08,dropped_stockist,FR,Librairie d'Elfes,Aixe sur Vienne,BSF,
+2026-12-08,dropped_stockist,FR,Librairie Du Beffroi,Estaires,BSF,
+2026-12-08,dropped_stockist,FR,Librairie La R�verie,AIRE SUR L ADOUR,BSF,
+2026-12-08,dropped_stockist,FR,LIBRAIRIE LUDIQUE PORTAILS,NANTES,BSF,
+2026-12-08,dropped_stockist,ES,Librera Siglo de Oro,ARANDA DE DUERO,BSF,
+2026-12-08,dropped_stockist,ES,Libreria Arriero,Torrejon de Ardoz,BSF,
+2026-12-08,dropped_stockist,ES,Libreria La Lumbre,MADRID,BSF,
+2026-12-08,dropped_stockist,ES,LIBRERIA MICRON,Valladolid,P210,
+2026-12-08,dropped_stockist,IT,Libreria Mirtillo,Montichiari,BSF,
+2026-12-08,dropped_stockist,GB,LJ's Jewellery & Gifts,WHITSTABLE,BSF,
+2026-12-08,dropped_stockist,GB,Loot Drop,HAVERHILL,BSF,
+2026-12-08,dropped_stockist,FR,Ludetopia,PONCIN,P150_T150,
+2026-12-08,dropped_stockist,BE,Ludimax,CINEY,BSF,
+2026-12-08,dropped_stockist,ES,Ludoteca Maldita,MADRID,BSF,
+2026-12-08,dropped_stockist,GB,LYNXHEAD,DUNBAR,BSF,
+2026-12-08,dropped_stockist,DE,M15 Store.de,BOCHUM,BSF,
+2026-12-08,dropped_stockist,PL,Magic Cafe Wroclaw,WROCLAW,BSF,
+2026-12-08,dropped_stockist,FR,Maison de la Presse,Viry Chatillon,BSF,
+2026-12-08,dropped_stockist,GB,MANA GAMING,EASTBOURNE,P150_T150,
+2026-12-08,dropped_stockist,ES,Marvel Informatica,ALCORCON,BSF,
+2026-12-08,dropped_stockist,IE,McGillicuddy's Toyshop,LISTOWEL,,
+2026-12-08,dropped_stockist,LU,Meeple Monastery,ECHTERNACH,BSF,
+2026-12-08,dropped_stockist,ES,METROPOLIS,FERROL,BSF,
+2026-12-08,dropped_stockist,ES,METROPOLIS COMICS A CORU�A,A CORUNA,BSF,
+2026-12-08,dropped_stockist,GB,Minifigmanstudios,BRIDGWATER,P150_T150,
+2026-12-08,dropped_stockist,IT,MODEL KIT PLANET,Cagliari,BSF,
+2026-12-08,dropped_stockist,GB,Momarte,Caronno Pertusella,P150,
+2026-12-08,dropped_stockist,GB,Mona Models,Llanfairpwllgwyngyll,BSF,
+2026-12-08,dropped_stockist,NL,Mono Art Supplies,Amersfoort,,
+2026-12-08,dropped_stockist,BG,Mox Games,Sofia,P210,
+2026-12-08,dropped_stockist,NL,Mox Spellen,HEERHUGOWAARD,P360_T150,
+2026-12-08,dropped_stockist,ES,MULTIVERSO FRIKI,MURCIA,P360_T150,
+2026-12-08,dropped_stockist,US,MYSTIC FORGE TOYS,PLACERVILLE,BSF,
+2026-12-08,dropped_stockist,CZ,Nerd Alert,PRAGUE,,
+2026-12-08,dropped_stockist,AU,News Extra St Clair,St Clair,BSF,
+2026-12-08,dropped_stockist,DE,Nippon4U,Bonn,BSF,
+2026-12-08,dropped_stockist,GB,Norbury DIY,LONDON,BSF,
+2026-12-08,dropped_stockist,GB,Northern Card Gaming,Bangor,P360_T150,
+2026-12-08,dropped_stockist,GB,North Road Games Ltd,THURSO,BSF,
+2026-12-08,dropped_stockist,IT,Ohana,NOVI DI MODENA,BSF,
+2026-12-08,dropped_stockist,SE,Ohlssons Basar & Bosattningsaffar,Ystad,P150,
+2026-12-08,dropped_stockist,GR,PANDEMONIUM,ARTEMIS,BSF,
+2026-12-08,dropped_stockist,ES,Papeleria Los Naranjos,Coria del Rio,BSF,
+2026-12-08,dropped_stockist,FR,PAPETERIE LE BON ECOLIER,GRASSE,BSF,
+2026-12-08,dropped_stockist,PL,PC Service,PABIANICE,BSF,
+2026-12-08,dropped_stockist,FI,Pelienmaa,SALO,P210_T150,
+2026-12-08,dropped_stockist,FI,PELIKEIDAS,KURIKKA,BSF,
+2026-12-08,dropped_stockist,FI,Pelikrypta,PORI,BSF,
+2026-12-08,dropped_stockist,FI,Peliparatiisi,Salo,P150_T150,
+2026-12-08,dropped_stockist,MY,Pichubros,Pulau Pinang,BSF,
+2026-12-08,dropped_stockist,IT,Pika Pika,VELLETRI,BSF,
+2026-12-08,dropped_stockist,DK,PIPI LEGETOJ,KOBENHAVN,BSF,
+2026-12-08,dropped_stockist,PL,PLAN-SZA,POZNAN,P210_T150,
+2026-12-08,dropped_stockist,FR,Plume et Bulles,Bagneres de Bigorre,P150,
+2026-12-08,dropped_stockist,NO,POKELAGERET,Sarpsborg,,
+2026-12-08,dropped_stockist,GB,PREMIER IRVINE LATE SHOP,IRVINE,BSF,
+2026-12-08,dropped_stockist,CZ,Printex Shop,Beroun,P150,
+2026-12-08,dropped_stockist,SK,QuestShop.sk,TRNAVA,BSF,
+2026-12-08,dropped_stockist,GB,Ragrut's Den,KEIGHLEY,BSF,
+2026-12-08,dropped_stockist,FR,Replica-Kingdom / FranceKatana,ARMENTIERES,BSF,
+2026-12-08,dropped_stockist,GB,Retrospection Limited,WOOL,BSF,
+2026-12-08,dropped_stockist,GB,R S Dyga,FRASERBURGH,BSF,
+2026-12-08,dropped_stockist,IT,Screaming Tattoo,TERNI,BSF,
+2026-12-08,dropped_stockist,ES,Sector PC,GETAFE,BSF,
+2026-12-08,dropped_stockist,ES,SharkCards,OLOT,BSF,
+2026-12-08,dropped_stockist,DE,Slotracing + Tabletop,KAMP-LINTFORT,BSF,
+2026-12-08,dropped_stockist,PL,SLUPEKS,TORUN,BSF,
+2026-12-08,dropped_stockist,ES,Snack and Go La Cuesta,SAN CRISTOBAL DE LA LAGUNA,BSF,
+2026-12-08,dropped_stockist,AD,Snow Forge,Escaldes-Engordany,,
+2026-12-08,dropped_stockist,IT,SottoTraccia Libri,IMOLA,BSF,
+2026-12-08,dropped_stockist,IT,SOUTH ISLAND,ROMA,BSF,
+2026-12-08,dropped_stockist,DE,Spielebude Bocholt,Bocholt,,
+2026-12-08,dropped_stockist,DE,Staack Games,Schuelldorf,,
+2026-12-08,dropped_stockist,ES,Star Geek,VILANOVA I LA GELTRU,BSF,
+2026-12-08,dropped_stockist,AU,Super Retro,QLD,BSF,
+2026-12-08,dropped_stockist,AU,Super Retro Pty Ltd - Cheltenham,Cheltenham,BSF,
+2026-12-08,dropped_stockist,AU,Super Retro Pty Ltd - Mt Gravatt,Upper Mount Gravatt,BSF,
+2026-12-08,dropped_stockist,LV,Suveniri,Riga,BSF,
+2026-12-08,dropped_stockist,DE,System Com 99 e.K.,ASPACH,P360,
+2026-12-08,dropped_stockist,FR,Tabac de la Mairie,Clamart,BSF,
+2026-12-08,dropped_stockist,DE,Tabakwaren Horvath,Penzberg,,
+2026-12-08,dropped_stockist,GB,TABLETOP DOMINION,ACCRINGTON,BSF,
+2026-12-08,dropped_stockist,IT,Tabula Play,SAN GIOVANNI LUPATOTO (VR),BSF,
+2026-12-08,dropped_stockist,FR,TACTIQUE 2 JEUX,BAILLY ROMAINVILLIERS,,
+2026-12-08,dropped_stockist,NL,TANTE HANNIE,NIJMEGEN,P150_T150,
+2026-12-08,dropped_stockist,RO,Terran Sports,ARAD,BSF,
+2026-12-08,dropped_stockist,GB,THE GAMERS LODGE,LIVERPOOL,P150_T150,
+2026-12-08,dropped_stockist,GB,The Home Crafters,Bristol,P210,
+2026-12-08,dropped_stockist,GB,The Monkey Triumph Art Gallery,THIRSK,BSF,
+2026-12-08,dropped_stockist,GB,Tilly Pots,RAVENSHEAD,BSF,
+2026-12-08,dropped_stockist,IE,Tinneys Toys,LETTERKENNY,BSF,
+2026-12-08,dropped_stockist,CZ,Tlama Games,Praha - Strasnice,P210_T150,
+2026-12-08,dropped_stockist,GB,Toms Tabletop Bunker,Swindon,P150_T150,
+2026-12-08,dropped_stockist,FR,Top Config Informatique,COSNE COURS SUR LOIRE,BSF,
+2026-12-08,dropped_stockist,AU,Top Table Games,Williams Landing,BSF,
+2026-12-08,dropped_stockist,DE,TRADING CARD CAVE,MERZIG,P150_T150,
+2026-12-08,dropped_stockist,AU,Trippers Pickers,Melbourne,BSF,
+2026-12-08,dropped_stockist,FR,ULTRAJEUX - OBERKAMPF,PARIS,BSF,
+2026-12-08,dropped_stockist,RO,USY IT Magazin,IASI,,
+2026-12-08,dropped_stockist,PT,VENTURA GAMES,BARREIRO,BSF,
+2026-12-08,dropped_stockist,GB,Vesey Gallery,Sutton Coldfield,P150,
+2026-12-08,dropped_stockist,SE,VieitezArt Tattoo Studio,Mariestad,BSF,
+2026-12-08,dropped_stockist,GB,VINTAGE TOYS & TRAINS,SHEFFIELD,BSF,
+2026-12-08,dropped_stockist,US,WARGAME PORTAL,Guntersville,P360_T150,
+2026-12-08,dropped_stockist,GB,Wild Gifts,Launceston,BSF,
+2026-12-08,dropped_stockist,CH,Zaibatsu,BUSSWIL BEI BUEREN,BSF,
+2026-12-08,dropped_stockist,AT,Zero Latency Virtual Reality Gaming Vienna,V�sendorf,BSF,
+2026-12-08,dropped_stockist,DE,Zwergenfuerst,GEESTHACHT,P360_T150,

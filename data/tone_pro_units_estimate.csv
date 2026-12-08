@@ -1,27 +1,27 @@
 country,pro_label_stores,pack_basis,pots_per_paint_low,pots_per_paint_mid,pots_per_paint_high,units_low,units_mid,units_high
-US,1353,3 US stores,6.0,6.0,6.0,1217700,1217700,1217700
-GB,399,3 GB stores,6.0,6.0,6.0,359100,359100,359100
-CA,208,4 CA stores,1.75,3.0,4.5,54600,93600,140400
+US,1354,3 US stores,6.0,6.0,6.0,1218600,1218600,1218600
+GB,391,3 GB stores,6.0,6.0,6.0,351900,351900,351900
+CA,207,4 CA stores,1.75,3.0,4.5,54337,93150,139725
 AU,127,all 10 tested stores,4.5,6.0,6.0,85725,114300,114300
-DE,125,all 10 tested stores,4.5,6.0,6.0,84375,112500,112500
-FR,115,all 10 tested stores,4.5,6.0,6.0,77625,103500,103500
-ES,102,all 10 tested stores,4.5,6.0,6.0,68850,91800,91800
-PL,73,all 10 tested stores,4.5,6.0,6.0,49275,65700,65700
+DE,124,all 10 tested stores,4.5,6.0,6.0,83700,111600,111600
+FR,113,all 10 tested stores,4.5,6.0,6.0,76275,101700,101700
+ES,100,all 10 tested stores,4.5,6.0,6.0,67500,90000,90000
 JP,72,all 10 tested stores,4.5,6.0,6.0,48600,64800,64800
+PL,72,all 10 tested stores,4.5,6.0,6.0,48600,64800,64800
 IT,48,all 10 tested stores,4.5,6.0,6.0,32400,43200,43200
 SE,38,all 10 tested stores,4.5,6.0,6.0,25650,34200,34200
-BE,36,all 10 tested stores,4.5,6.0,6.0,24300,32400,32400
+BE,34,all 10 tested stores,4.5,6.0,6.0,22950,30600,30600
 NZ,32,all 10 tested stores,4.5,6.0,6.0,21600,28800,28800
 KR,30,all 10 tested stores,4.5,6.0,6.0,20250,27000,27000
 NL,27,all 10 tested stores,4.5,6.0,6.0,18225,24300,24300
 CH,26,all 10 tested stores,4.5,6.0,6.0,17550,23400,23400
 DK,22,all 10 tested stores,4.5,6.0,6.0,14850,19800,19800
 MX,20,all 10 tested stores,4.5,6.0,6.0,13500,18000,18000
-FI,20,all 10 tested stores,4.5,6.0,6.0,13500,18000,18000
 NO,19,all 10 tested stores,4.5,6.0,6.0,12825,17100,17100
+FI,19,all 10 tested stores,4.5,6.0,6.0,12825,17100,17100
 MY,17,all 10 tested stores,4.5,6.0,6.0,11475,15300,15300
-GR,16,all 10 tested stores,4.5,6.0,6.0,10800,14400,14400
 CZ,16,all 10 tested stores,4.5,6.0,6.0,10800,14400,14400
+GR,15,all 10 tested stores,4.5,6.0,6.0,10125,13500,13500
 ZA,13,all 10 tested stores,4.5,6.0,6.0,8775,11700,11700
 IE,12,all 10 tested stores,4.5,6.0,6.0,8100,10800,10800
 AT,12,all 10 tested stores,4.5,6.0,6.0,8100,10800,10800
@@ -57,4 +57,4 @@ RE,1,all 10 tested stores,4.5,6.0,6.0,675,900,900
 PH,1,all 10 tested stores,4.5,6.0,6.0,675,900,900
 TW,1,all 10 tested stores,4.5,6.0,6.0,675,900,900
 SI,1,all 10 tested stores,4.5,6.0,6.0,675,900,900
-ALL,3087,sum of countries,,,,2392125,2684700,2731500
+ALL,3069,sum of countries,,,,2378812,2668950,2715525

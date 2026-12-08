@@ -1,12 +1,12 @@
 {
-  "run_date": "2026-11-11",
+  "run_date": "2026-12-08",
   "youtube": {
     "Warhammer_Official": 1090000,
     "WesHammer": 907000,
-    "Luetin09": 981000,
-    "Squidmar_Miniatures": 822000,
+    "Luetin09": 982000,
+    "Squidmar_Miniatures": 823000,
     "Majorkill": 701000,
-    "Auspex_Tactics": 428000,
+    "Auspex_Tactics": 429000,
     "Valrak": 293000
   },
   "reddit": {
@@ -15,7 +15,7 @@
     "ageofsigmar": 263219,
     "minipainting": 1270686
   },
-  "steam_month": "2026-10",
+  "steam_month": "2026-11",
   "steam": {
     "tw_wh3": 27221.1,
     "space_marine_2": 12880.2,
