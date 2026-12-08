@@ -15390,7 +15390,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-11-09,2026-11-08,firestorm_games,GB,Base,Base: Runelord Brass,in_stock,17,false,,0,,,0
 2026-11-10,2026-11-09,firestorm_games,GB,Base,Base: Runelord Brass,in_stock,17,false,,0,,,0
 2026-11-11,2026-11-10,firestorm_games,GB,Base,Base: Runelord Brass,in_stock,17,false,,0,,,0
-2026-12-08,2026-11-11,firestorm_games,GB,Base,Base: Runelord Brass,in_stock,14,false,,-3,,,3
+2026-12-08,2026-11-11,firestorm_games,GB,Base,Base: Runelord Brass,in_stock,13,false,,-4,,,4
 2026-10-13,,firestorm_games,GB,Base,Base: Screamer Pink,in_stock,13,false,,,,,
 2026-10-14,2026-10-13,firestorm_games,GB,Base,Base: Screamer Pink,in_stock,13,false,,0,,,0
 2026-10-15,2026-10-14,firestorm_games,GB,Base,Base: Screamer Pink,in_stock,18,false,,5,,,0

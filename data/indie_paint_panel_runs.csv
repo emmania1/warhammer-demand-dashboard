@@ -2268,6 +2268,7 @@ date,store_id,status,requests,items_seen,matched,n_base,n_layer,n_tone_pro,n_tec
 2026-11-11,manaforge_games,ok,5,1123,260,40,70,150,0
 2026-11-11,kingslayer_games,ok,4,185,88,31,57,0,0
 2026-11-11,titan_games,ok,7,454,139,52,87,0,0
+2026-12-08,goblin_gaming,blocked: HTTP 403,2,0,0,0,0,0,0
 2026-12-08,element_games,ok,4,304,294,51,91,150,2
 2026-12-08,firestorm_games,ok,2,640,298,55,91,150,2
 2026-12-08,the_outpost,ok,14,302,299,55,92,150,2
@@ -2293,7 +2294,6 @@ date,store_id,status,requests,items_seen,matched,n_base,n_layer,n_tone_pro,n_tec
 2026-12-08,cosmic_games,ok,4,502,285,49,86,149,1
 2026-12-08,travelling_man_uk,ok,3,216,158,5,1,150,2
 2026-12-08,loaded_dice,ok,16,423,300,56,92,150,2
-2026-12-08,goblin_gaming,blocked: HTTP 403,2,0,0,0,0,0,0
 2026-12-08,total_cards,ok,4,440,147,55,92,0,0
 2026-12-08,jadlam_toys_models,ok,4,373,145,53,92,0,0
 2026-12-08,draco_gaming,ok,4,698,300,56,92,150,2
@@ -2333,7 +2333,7 @@ date,store_id,status,requests,items_seen,matched,n_base,n_layer,n_tone_pro,n_tec
 2026-12-08,athena_games_ltd,ok,16,3268,299,55,92,150,2
 2026-12-08,deals_n_dragons,ok,10,1580,296,53,92,149,2
 2026-12-08,yard_s_games_ltd,ok,4,589,289,53,84,150,2
-2026-12-08,gear_gaming_bham,ok,7,1286,142,52,89,0,1
+2026-12-08,gear_gaming_bham,ok,7,1283,141,52,88,0,1
 2026-12-08,undiscovered_realm,ok,7,784,137,52,85,0,0
 2026-12-08,tyton_games,ok,7,1468,299,55,92,150,2
 2026-12-08,total_escape_games,ok,14,2183,138,45,91,0,2

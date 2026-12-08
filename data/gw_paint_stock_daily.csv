@@ -14802,24 +14802,31 @@ date,sku,name,line,slug,price_usd,status_code,in_stock,is_available,is_preorder,
 2026-12-08,P-247211-56189960214,Contrast: Dark Angels Green,Contrast,c-dark-angels-green-18ml-us-can,8.1,A,true,true,false,false,false,false,9999,memphis,algolia
 2026-12-08,P-247215-56189960207,Contrast: Flesh Tearers Red,Contrast,c-flesh-tearers-red-18ml-us-can,8.1,A,true,true,false,false,false,false,9999,memphis,algolia
 2026-12-08,P-247216-56189960249,Contrast: Frostheart,Contrast,c-frostheart-18ml-us-can,8.1,A,true,true,false,false,false,false,9999,memphis,algolia
+2026-12-08,P-247217-56189960236,Contrast: Garaghak's Sewer,Contrast,c-garaghaks-sewer-18ml-us-can,8.1,A,true,true,false,false,false,false,9999,memphis,algolia
 2026-12-08,P-247220-56189960205,Contrast: Gryph-Hound Orange,Contrast,c-gryph-hound-orange-18ml-us-can,8.1,A,true,true,false,false,false,false,9999,memphis,algolia
 2026-12-08,P-247241-56189960224,Contrast: Guilliman Flesh,Contrast,c-guilliman-flesh-18ml-us-can,8.1,A,true,true,false,false,false,false,9999,memphis,algolia
+2026-12-08,P-247243-56189960261,Contrast: Hexwraith Flame,Contrast,c-hexwraith-flame-18ml-us-can,8.1,A,true,true,false,false,false,false,9999,memphis,algolia
 2026-12-08,P-247245-56189960244,Contrast: Ironjawz Yellow,Contrast,c-ironjawz-yellow-18ml-us-can,8.1,A,true,true,false,false,false,false,9999,memphis,algolia
 2026-12-08,P-247246-56189960204,Contrast: Iyanden Yellow,Contrast,c-iyanden-yellow-18ml-us-can,8.1,A,true,true,false,false,false,false,9999,memphis,algolia
+2026-12-08,P-247250-56189960254,Contrast: Leviathan Purple,Contrast,c-leviathan-purple-18ml-us-can,8.1,A,true,true,false,false,false,false,9999,memphis,algolia
 2026-12-08,P-247251-56189960255,Contrast: Luxion Purple,Contrast,c-luxion-purple-18ml-us-can,8.1,A,true,true,false,false,false,false,9999,memphis,algolia
 2026-12-08,P-247255-56189960217,Contrast: Militarum Green,Contrast,c-militarum-green-18ml-us-can,8.1,A,true,true,false,false,false,false,9999,memphis,algolia
 2026-12-08,P-247256-56189953065,Shade: Mortarion Grime,Shade,s-mortarion-grime-18ml-us-can,8.1,A,true,true,false,false,false,false,9999,memphis,algolia
 2026-12-08,P-247613-56189956134,Technical: Tesseract Glow,Technical,te-tesseract-glow-18ml-us-can,8.1,A,true,true,false,false,false,false,9999,memphis,algolia
-2026-12-08,P-247614-56189953066,Shade: Tyran Blue,Shade,s-tyran-blue-18ml-us-can,8.1,A,true,true,false,false,false,false,9999,memphis,algolia
 2026-12-08,P-247615-56189960212,Contrast: Ultramarines Blue,Contrast,c-ultramarines-blue-18ml-us-can,8.1,A,true,true,false,false,false,false,9999,memphis,algolia
+2026-12-08,P-248202-56189956131,Technical: Ardcoat Gloss Varnish,Technical,te-ardcoat-gloss-varnish-24ml-us-can,8.1,A,true,true,false,false,false,false,9999,memphis,algolia
 2026-12-08,P-248215-56189956132,Technical: Contrast Medium,Technical,te-contrast-medium-24ml-us-can,8.1,A,true,true,false,false,false,false,9999,memphis,algolia
+2026-12-08,P-248285-56189956130,Technical Crackle: Martian Ironearth,Technical Crackle,te-martian-ironearth-24ml-us-can,8.1,A,true,true,false,false,false,false,9999,memphis,algolia
 2026-12-08,P-248589-56189960216,Contrast: Ork Flesh,Contrast,c-ork-flesh-18ml-us-can,8.1,A,true,true,false,false,false,false,9999,memphis,algolia
 2026-12-08,P-248590-56189960234,Contrast: Plaguebearer Flesh,Contrast,c-plaguebearer-flesh-18ml-us-can,8.1,A,true,true,false,false,false,false,9999,memphis,algolia
 2026-12-08,P-248591-56189953063,Shade: Poxwalker,Shade,s-poxwalker-18ml-us-can,8.1,A,true,true,false,false,false,false,9999,memphis,algolia
 2026-12-08,P-248592-56189960250,Contrast: Pylar Glacier,Contrast,c-pylar-glacier-18ml-us-can,8.1,A,true,true,false,false,false,false,9999,memphis,algolia
+2026-12-08,P-248593-56189960238,Contrast: Ratling Grime,Contrast,c-ratling-grime-18ml-us-can,8.1,A,true,true,false,false,false,false,9999,memphis,algolia
+2026-12-08,P-248595-56189960256,Contrast: Sigvald Burgundy,Contrast,c-sigvald-burgundy-18ml-us-can,8.1,A,true,true,false,false,false,false,9999,memphis,algolia
 2026-12-08,P-248596-56189960219,Contrast: Skeleton Horde,Contrast,c-skeleton-horde-18ml-us-can,8.1,A,true,true,false,false,false,false,9999,memphis,algolia
 2026-12-08,P-248597-56189960220,Contrast: Snakebite Leather,Contrast,c-snakebite-leather-18ml-us-can,8.1,A,true,true,false,false,false,false,9999,memphis,algolia
 2026-12-08,P-248598-56189953068,Shade: Soulblight Grey,Shade,s-soulblight-grey-18ml-us-can,8.1,A,true,true,false,false,false,false,9999,memphis,algolia
+2026-12-08,P-248641-56189960243,Contrast: Striking Scorpion Green,Contrast,c-striking-scorpion-green-18ml-us-can,8.1,A,true,true,false,false,false,false,9999,memphis,algolia
 2026-12-08,P-248643-56189953064,Shade: Targor Rageshade,Shade,s-targor-rageshade-18ml-us-can,8.1,A,true,true,false,false,false,false,9999,memphis,algolia
 2026-12-08,prod4190229-99189958161,Air: Elysian Green,Air,Air-Elysian-Green-2019,8.1,A,true,true,false,false,false,false,9999,memphis,algolia
 2026-12-08,prod4190276-99189958208,Air: Thallax Gold,Air,Air-Thallax-Gold-2019,8.1,A,true,true,false,false,false,false,9999,memphis,algolia
@@ -14833,9 +14840,7 @@ date,sku,name,line,slug,price_usd,status_code,in_stock,is_available,is_preorder,
 2026-12-08,P-247155-56189951309,Layer: Warpfiend Grey,Layer,l-warpfiend-grey-12ml-us-can,4.75,,false,true,false,false,false,false,9999,undefined,algolia
 2026-12-08,P-247157-56189960251,Contrast: Asurmen Blue,Contrast,c-asurmen-blue-18ml-us-can,8.1,,false,true,false,false,false,false,9999,undefined,algolia
 2026-12-08,P-247209-56189960252,Contrast: Celestium Blue,Contrast,c-celestium-blue-18ml-us-can,8.1,,false,true,false,false,false,false,9999,undefined,algolia
-2026-12-08,P-248202-56189956131,Technical: Ardcoat Gloss Varnish,Technical,te-ardcoat-gloss-varnish-24ml-us-can,8.1,,false,true,false,false,false,false,9999,undefined,algolia
 2026-12-08,P-248291-56189956128,Technical Crackle: Mordant Earth,Technical Crackle,te-mordant-earth-24ml-us-can,8.1,,false,true,false,false,false,false,9999,undefined,algolia
-2026-12-08,P-248595-56189960256,Contrast: Sigvald Burgundy,Contrast,c-sigvald-burgundy-18ml-us-can,8.1,,false,true,false,false,false,false,9999,undefined,algolia
 2026-12-08,P-246695-56189960240,Contrast: Aeldari Emerald,Contrast,c-aeldari-emerald-18ml-us-can,8.1,,false,true,false,false,false,false,9999,undefined,algolia
 2026-12-08,P-246846-56189956129,Technical Crackle: Agrellan Earth,Technical Crackle,te-agrellan-earth-24ml-us-can,8.1,A,false,true,false,false,false,false,9999,memphis,algolia
 2026-12-08,P-246900-56189956123,Technical: Nurgle's Rot,Technical,te-nurgles-rot-12ml-us-can,4.75,A,false,true,false,false,false,false,9999,memphis,algolia
@@ -14845,21 +14850,16 @@ date,sku,name,line,slug,price_usd,status_code,in_stock,is_available,is_preorder,
 2026-12-08,P-247154-56189950320,Base: Hobgrot Hide,Base,b-hobgrot-hide-12ml-us-can,4.75,,false,true,false,false,false,false,9999,undefined,algolia
 2026-12-08,P-247160-56189960245,Contrast: Bad Moon Yellow,Contrast,c-bad-moon-yellow-18ml-us-can,8.1,,false,true,false,false,false,false,9999,undefined,algolia
 2026-12-08,P-247208-56189960248,Contrast: Briar Queen Chill,Contrast,c-briar-queen-chill-18ml-us-can,8.1,,false,true,false,false,false,false,9999,undefined,algolia
-2026-12-08,P-247217-56189960236,Contrast: Garaghak's Sewer,Contrast,c-garaghaks-sewer-18ml-us-can,8.1,A,false,true,false,false,false,false,9999,memphis,algolia
 2026-12-08,P-247219-56189960227,Contrast: Gryph-Charger Grey,Contrast,c-gryph-charger-grey-18ml-us-can,8.1,,false,true,false,false,false,false,9999,undefined,algolia
 2026-12-08,P-247242-56189960241,Contrast: Gutrippa Flesh,Contrast,c-gutrippa-flesh-18ml-us-can,8.1,,false,true,false,false,false,false,9999,undefined,algolia
-2026-12-08,P-247243-56189960261,Contrast: Hexwraith Flame,Contrast,c-hexwraith-flame-18ml-us-can,8.1,A,false,true,false,false,false,false,9999,memphis,algolia
 2026-12-08,P-247247-56189960242,Contrast: Karandras Green,Contrast,c-karandras-green-18ml-us-can,8.1,,false,true,false,false,false,false,9999,undefined,algolia
 2026-12-08,P-247248-56189960247,Contrast: Kroxigor Scales,Contrast,c-kroxigor-scales-18ml-us-can,8.1,,false,true,false,false,false,false,9999,undefined,algolia
-2026-12-08,P-247250-56189960254,Contrast: Leviathan Purple,Contrast,c-leviathan-purple-18ml-us-can,8.1,A,false,true,false,false,false,false,9999,memphis,algolia
 2026-12-08,P-247252-56189960260,Contrast: Magmadroth Flame,Contrast,c-magmadroth-flame-18ml-us-can,8.1,,false,true,false,false,false,false,9999,undefined,algolia
 2026-12-08,P-247254-56189960239,Contrast: Mantis Warriors Green,Contrast,c-mantis-warriors-green-18ml-us-can,8.1,,false,true,false,false,false,false,9999,undefined,algolia
 2026-12-08,P-247257-56189960215,Contrast: Nazdreg Yellow,Contrast,c-nazdreg-yellow-18ml-us-can,8.1,,false,true,false,false,false,false,9999,undefined,algolia
-2026-12-08,P-248285-56189956130,Technical Crackle: Martian Ironearth,Technical Crackle,te-martian-ironearth-24ml-us-can,8.1,A,false,true,false,false,false,false,9999,memphis,algolia
+2026-12-08,P-247614-56189953066,Shade: Tyran Blue,Shade,s-tyran-blue-18ml-us-can,8.1,A,false,true,false,false,false,false,9999,memphis,algolia
 2026-12-08,P-248331-56189956133,Technical: Stormshield Satin Varnish,Technical,te-stormshield-satin-varnish-24ml-us-can,8.1,,false,true,false,false,false,false,9999,undefined,algolia
 2026-12-08,P-248343-56189956093,Technical Crackle: Agrellan Badland,Technical Crackle,te-agrellan-badland-24ml-us-can,8.1,,false,true,false,false,false,false,9999,undefined,algolia
-2026-12-08,P-248593-56189960238,Contrast: Ratling Grime,Contrast,c-ratling-grime-18ml-us-can,8.1,A,false,true,false,false,false,false,9999,memphis,algolia
-2026-12-08,P-248641-56189960243,Contrast: Striking Scorpion Green,Contrast,c-striking-scorpion-green-18ml-us-can,8.1,A,false,true,false,false,false,false,9999,memphis,algolia
 2026-12-08,prod4190157-99189950306,Base: Corvus Black,Base,Base-Corvus-Black-2019,4.75,A,false,true,false,false,false,false,9999,memphis,algolia
 2026-12-08,prod4190159-99189950308,Base: Iron Hands Steel,Base,Base-Iron-Hands-Steel-2019,4.75,A,false,true,false,false,false,false,9999,memphis,algolia
 2026-12-08,prod4190165-99189950315,Base: Corax White,Base,Base-Corax-White-2019,4.75,A,false,true,false,false,false,false,9999,memphis,algolia

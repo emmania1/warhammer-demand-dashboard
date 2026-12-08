@@ -6366,8 +6366,8 @@ date,store_id,country,line,listed,available,in_stock_shelf,preorder,oos,qty_repo
 2026-12-08,bulwark_games_hobby_gaming_s,GB,Tone Pro,150,150,0,0,0,0,0,0
 2026-12-08,cold_foil_heroes,US,Base,54,53,0,0,1,0,0,0
 2026-12-08,cold_foil_heroes,US,Layer,90,90,0,0,0,0,0,0
-2026-12-08,collector_store_llc,US,Base,42,36,0,0,6,0,0,0
-2026-12-08,collector_store_llc,US,Layer,75,72,0,0,3,0,0,0
+2026-12-08,collector_store_llc,US,Base,42,37,0,0,5,0,0,0
+2026-12-08,collector_store_llc,US,Layer,75,73,0,0,2,0,0,0
 2026-12-08,collector_store_llc,US,Tech Pro,2,2,0,0,0,0,0,0
 2026-12-08,collector_store_llc,US,Tone Pro,150,149,0,0,1,0,0,0
 2026-12-08,common_ground_games,US,Base,53,53,0,0,0,0,0,0
@@ -6376,7 +6376,7 @@ date,store_id,country,line,listed,available,in_stock_shelf,preorder,oos,qty_repo
 2026-12-08,cosmic_games,US,Layer,86,86,0,0,0,0,0,0
 2026-12-08,cosmic_games,US,Tech Pro,1,1,0,0,0,0,0,0
 2026-12-08,cosmic_games,US,Tone Pro,149,149,0,0,0,0,0,0
-2026-12-08,da_boss_bunka,GB,Base,55,55,0,0,0,0,0,0
+2026-12-08,da_boss_bunka,GB,Base,55,53,0,0,2,0,0,0
 2026-12-08,da_boss_bunka,GB,Layer,91,91,0,0,0,0,0,0
 2026-12-08,darkwater_games,US,Base,55,55,0,0,0,0,0,0
 2026-12-08,darkwater_games,US,Layer,88,88,0,0,0,0,0,0
@@ -6406,7 +6406,7 @@ date,store_id,country,line,listed,available,in_stock_shelf,preorder,oos,qty_repo
 2026-12-08,fantasy_forged,CA,Layer,90,83,0,0,7,0,0,0
 2026-12-08,fantasy_forged,CA,Tech Pro,2,2,0,0,0,0,0,0
 2026-12-08,fantasy_forged,CA,Tone Pro,150,150,0,0,0,0,0,0
-2026-12-08,firestorm_games,GB,Base,55,55,55,0,0,55,680,0
+2026-12-08,firestorm_games,GB,Base,55,55,55,0,0,55,679,0
 2026-12-08,firestorm_games,GB,Layer,91,82,82,0,9,91,920,0
 2026-12-08,firestorm_games,GB,Tech Pro,2,2,2,0,0,2,36,0
 2026-12-08,firestorm_games,GB,Tone Pro,150,150,150,0,0,150,1853,0
@@ -6423,7 +6423,7 @@ date,store_id,country,line,listed,available,in_stock_shelf,preorder,oos,qty_repo
 2026-12-08,games_a_plunder,US,Tech Pro,2,2,2,0,0,2,10,0
 2026-12-08,games_a_plunder,US,Tone Pro,150,150,150,0,0,150,889,0
 2026-12-08,gear_gaming_bham,US,Base,52,52,0,0,0,0,0,0
-2026-12-08,gear_gaming_bham,US,Layer,89,89,0,0,0,0,0,0
+2026-12-08,gear_gaming_bham,US,Layer,88,88,0,0,0,0,0,0
 2026-12-08,gear_gaming_bham,US,Tech Pro,1,1,0,0,0,0,0,0
 2026-12-08,gnome_games,US,Base,35,0,0,0,35,0,0,0
 2026-12-08,gnome_games,US,Layer,88,0,0,0,88,0,0,0

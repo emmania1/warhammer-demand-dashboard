@@ -41830,24 +41830,31 @@ date,warehouse,sku,name,line,price,status_code,in_stock,is_preorder,is_selling_f
 2026-12-08,memphis,P-247211-56189960214,Contrast: Dark Angels Green,Contrast,8.1,A,true,false,false,false,9999
 2026-12-08,memphis,P-247215-56189960207,Contrast: Flesh Tearers Red,Contrast,8.1,A,true,false,false,false,9999
 2026-12-08,memphis,P-247216-56189960249,Contrast: Frostheart,Contrast,8.1,A,true,false,false,false,9999
+2026-12-08,memphis,P-247217-56189960236,Contrast: Garaghak's Sewer,Contrast,8.1,A,true,false,false,false,9999
 2026-12-08,memphis,P-247220-56189960205,Contrast: Gryph-Hound Orange,Contrast,8.1,A,true,false,false,false,9999
 2026-12-08,memphis,P-247241-56189960224,Contrast: Guilliman Flesh,Contrast,8.1,A,true,false,false,false,9999
+2026-12-08,memphis,P-247243-56189960261,Contrast: Hexwraith Flame,Contrast,8.1,A,true,false,false,false,9999
 2026-12-08,memphis,P-247245-56189960244,Contrast: Ironjawz Yellow,Contrast,8.1,A,true,false,false,false,9999
 2026-12-08,memphis,P-247246-56189960204,Contrast: Iyanden Yellow,Contrast,8.1,A,true,false,false,false,9999
+2026-12-08,memphis,P-247250-56189960254,Contrast: Leviathan Purple,Contrast,8.1,A,true,false,false,false,9999
 2026-12-08,memphis,P-247251-56189960255,Contrast: Luxion Purple,Contrast,8.1,A,true,false,false,false,9999
 2026-12-08,memphis,P-247255-56189960217,Contrast: Militarum Green,Contrast,8.1,A,true,false,false,false,9999
 2026-12-08,memphis,P-247256-56189953065,Shade: Mortarion Grime,Shade,8.1,A,true,false,false,false,9999
 2026-12-08,memphis,P-247613-56189956134,Technical: Tesseract Glow,Technical,8.1,A,true,false,false,false,9999
-2026-12-08,memphis,P-247614-56189953066,Shade: Tyran Blue,Shade,8.1,A,true,false,false,false,9999
 2026-12-08,memphis,P-247615-56189960212,Contrast: Ultramarines Blue,Contrast,8.1,A,true,false,false,false,9999
+2026-12-08,memphis,P-248202-56189956131,Technical: Ardcoat Gloss Varnish,Technical,8.1,A,true,false,false,false,9999
 2026-12-08,memphis,P-248215-56189956132,Technical: Contrast Medium,Technical,8.1,A,true,false,false,false,9999
+2026-12-08,memphis,P-248285-56189956130,Technical Crackle: Martian Ironearth,Technical Crackle,8.1,A,true,false,false,false,9999
 2026-12-08,memphis,P-248589-56189960216,Contrast: Ork Flesh,Contrast,8.1,A,true,false,false,false,9999
 2026-12-08,memphis,P-248590-56189960234,Contrast: Plaguebearer Flesh,Contrast,8.1,A,true,false,false,false,9999
 2026-12-08,memphis,P-248591-56189953063,Shade: Poxwalker,Shade,8.1,A,true,false,false,false,9999
 2026-12-08,memphis,P-248592-56189960250,Contrast: Pylar Glacier,Contrast,8.1,A,true,false,false,false,9999
+2026-12-08,memphis,P-248593-56189960238,Contrast: Ratling Grime,Contrast,8.1,A,true,false,false,false,9999
+2026-12-08,memphis,P-248595-56189960256,Contrast: Sigvald Burgundy,Contrast,8.1,A,true,false,false,false,9999
 2026-12-08,memphis,P-248596-56189960219,Contrast: Skeleton Horde,Contrast,8.1,A,true,false,false,false,9999
 2026-12-08,memphis,P-248597-56189960220,Contrast: Snakebite Leather,Contrast,8.1,A,true,false,false,false,9999
 2026-12-08,memphis,P-248598-56189953068,Shade: Soulblight Grey,Shade,8.1,A,true,false,false,false,9999
+2026-12-08,memphis,P-248641-56189960243,Contrast: Striking Scorpion Green,Contrast,8.1,A,true,false,false,false,9999
 2026-12-08,memphis,P-248643-56189953064,Shade: Targor Rageshade,Shade,8.1,A,true,false,false,false,9999
 2026-12-08,memphis,prod4190229-99189958161,Air: Elysian Green,Air,8.1,A,true,false,false,false,9999
 2026-12-08,memphis,prod4190276-99189958208,Air: Thallax Gold,Air,8.1,A,true,false,false,false,9999
@@ -41861,9 +41868,7 @@ date,warehouse,sku,name,line,price,status_code,in_stock,is_preorder,is_selling_f
 2026-12-08,memphis,P-247155-56189951309,Layer: Warpfiend Grey,Layer,4.75,,false,false,false,false,9999
 2026-12-08,memphis,P-247157-56189960251,Contrast: Asurmen Blue,Contrast,8.1,,false,false,false,false,9999
 2026-12-08,memphis,P-247209-56189960252,Contrast: Celestium Blue,Contrast,8.1,,false,false,false,false,9999
-2026-12-08,memphis,P-248202-56189956131,Technical: Ardcoat Gloss Varnish,Technical,8.1,,false,false,false,false,9999
 2026-12-08,memphis,P-248291-56189956128,Technical Crackle: Mordant Earth,Technical Crackle,8.1,,false,false,false,false,9999
-2026-12-08,memphis,P-248595-56189960256,Contrast: Sigvald Burgundy,Contrast,8.1,,false,false,false,false,9999
 2026-12-08,memphis,P-246695-56189960240,Contrast: Aeldari Emerald,Contrast,8.1,,false,false,false,false,9999
 2026-12-08,memphis,P-246846-56189956129,Technical Crackle: Agrellan Earth,Technical Crackle,8.1,A,false,false,false,false,9999
 2026-12-08,memphis,P-246900-56189956123,Technical: Nurgle's Rot,Technical,4.75,A,false,false,false,false,9999
@@ -41873,21 +41878,16 @@ date,warehouse,sku,name,line,price,status_code,in_stock,is_preorder,is_selling_f
 2026-12-08,memphis,P-247154-56189950320,Base: Hobgrot Hide,Base,4.75,,false,false,false,false,9999
 2026-12-08,memphis,P-247160-56189960245,Contrast: Bad Moon Yellow,Contrast,8.1,,false,false,false,false,9999
 2026-12-08,memphis,P-247208-56189960248,Contrast: Briar Queen Chill,Contrast,8.1,,false,false,false,false,9999
-2026-12-08,memphis,P-247217-56189960236,Contrast: Garaghak's Sewer,Contrast,8.1,A,false,false,false,false,9999
 2026-12-08,memphis,P-247219-56189960227,Contrast: Gryph-Charger Grey,Contrast,8.1,,false,false,false,false,9999
 2026-12-08,memphis,P-247242-56189960241,Contrast: Gutrippa Flesh,Contrast,8.1,,false,false,false,false,9999
-2026-12-08,memphis,P-247243-56189960261,Contrast: Hexwraith Flame,Contrast,8.1,A,false,false,false,false,9999
 2026-12-08,memphis,P-247247-56189960242,Contrast: Karandras Green,Contrast,8.1,,false,false,false,false,9999
 2026-12-08,memphis,P-247248-56189960247,Contrast: Kroxigor Scales,Contrast,8.1,,false,false,false,false,9999
-2026-12-08,memphis,P-247250-56189960254,Contrast: Leviathan Purple,Contrast,8.1,A,false,false,false,false,9999
 2026-12-08,memphis,P-247252-56189960260,Contrast: Magmadroth Flame,Contrast,8.1,,false,false,false,false,9999
 2026-12-08,memphis,P-247254-56189960239,Contrast: Mantis Warriors Green,Contrast,8.1,,false,false,false,false,9999
 2026-12-08,memphis,P-247257-56189960215,Contrast: Nazdreg Yellow,Contrast,8.1,,false,false,false,false,9999
-2026-12-08,memphis,P-248285-56189956130,Technical Crackle: Martian Ironearth,Technical Crackle,8.1,A,false,false,false,false,9999
+2026-12-08,memphis,P-247614-56189953066,Shade: Tyran Blue,Shade,8.1,A,false,false,false,false,9999
 2026-12-08,memphis,P-248331-56189956133,Technical: Stormshield Satin Varnish,Technical,8.1,,false,false,false,false,9999
 2026-12-08,memphis,P-248343-56189956093,Technical Crackle: Agrellan Badland,Technical Crackle,8.1,,false,false,false,false,9999
-2026-12-08,memphis,P-248593-56189960238,Contrast: Ratling Grime,Contrast,8.1,A,false,false,false,false,9999
-2026-12-08,memphis,P-248641-56189960243,Contrast: Striking Scorpion Green,Contrast,8.1,A,false,false,false,false,9999
 2026-12-08,memphis,prod4190200-99189958131,Air: Averland Sunset,Air,8.1,A,false,false,false,false,9999
 2026-12-08,memphis,prod4190201-99189958132,Air: Mephiston Red,Air,8.1,A,false,false,false,false,9999
 2026-12-08,memphis,prod4190202-99189958133,Air: Khorne Red,Air,8.1,A,false,false,false,false,9999
