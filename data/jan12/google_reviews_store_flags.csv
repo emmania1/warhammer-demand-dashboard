@@ -1,0 +1,611 @@
+store_uid,store_id,name,city,country,reviews_2025,first_review_seen,same_store,jun_nov_2025,jun_nov_2026
+D32G1|AT,D32G1,Warhammer - Graz,Graz,AT,12,2025-01-04,True,4,5
+D32AI1|AT,D32AI1,Warhammer - Innsbruck,Innsbruck,AT,11,2025-02-03,True,6,6
+GWK7|AT,GWK7,Warhammer - Klagenfurt,Klagenfurt,AT,5,2025-02-14,True,3,3
+L4|AT,L4,Warhammer - Linz,Linz,AT,20,2025-02-14,True,15,11
+D32W7|AT,D32W7,Warhammer - Vienna 04,Wien,AT,0,,False,0,0
+GWW4|AT,GWW4,Warhammer - Wien 02,Wien,AT,0,,False,0,0
+94|AU,94,Warhammer - Adelaide,Adelaide,AU,10,2025-02-28,True,6,10
+66|AU,66,Warhammer - Albury,Albury,AU,4,2025-02-10,True,1,3
+48|AU,48,Warhammer - Ascot Vale,Ascot Vale,AU,14,2025-01-18,True,7,9
+78|AU,78,Warhammer - Baldivis,Baldivis,AU,14,2025-03-27,True,8,2
+83|AU,83,Warhammer - Ballarat,Ballarat,AU,7,2025-01-11,True,1,2
+82|AU,82,Warhammer - Baulkham Hills,Baulkham Hills,AU,6,2025-03-16,True,1,2
+65|AU,65,Warhammer - Belconnen,Belconnen,AU,14,2025-01-26,True,8,5
+70|AU,70,Warhammer - Bendigo,Bendigo,AU,4,2025-03-09,True,3,1
+64|AU,64,Warhammer - Brisbane,Brisbane,AU,15,2025-01-18,True,6,2
+45|AU,45,Warhammer - Broadbeach,Broadbeach,AU,16,2025-01-04,True,9,4
+90|AU,90,Warhammer - Cairns,Cairns,AU,1,2025-04-09,True,0,2
+79|AU,79,Warhammer - Capalaba,Capalaba,AU,8,2025-01-16,True,4,2
+92|AU,92,Warhammer - Chadstone,Chadstone,AU,20,2025-03-06,True,13,10
+89|AU,89,Warhammer - Chatswood,Chatswood,AU,9,2025-01-07,True,3,7
+75|AU,75,Warhammer - Erina,Erina,AU,3,2025-06-05,True,2,2
+81|AU,81,Warhammer - Frankston,Frankston,AU,5,2025-01-30,True,0,3
+29|AU,29,Warhammer - Fremantle,Fremantle,AU,3,2025-03-21,True,2,5
+56|AU,56,Warhammer - Geelong,Geelong,AU,12,2025-01-11,True,7,3
+57|AU,57,Warhammer - Hobart,Hobart,AU,9,2025-01-23,True,6,1
+47|AU,47,Warhammer - Joondalup,Joondalup,AU,10,2025-01-03,True,3,4
+88|AU,88,Warhammer - Karrinyup,Karrinyup,AU,11,2025-01-08,True,5,4
+68|AU,68,Warhammer - Launceston,Launceston,AU,4,2025-08-22,True,2,0
+54|AU,54,Warhammer - Maroochydore,Maroochydore,AU,6,2025-01-18,True,2,9
+8|AU,8,Warhammer - Melbourne,Melbourne,AU,29,2025-01-24,True,20,10
+4|AU,4,Warhammer - Miranda,Miranda,AU,11,2025-01-12,True,3,7
+17|AU,17,Warhammer - Mt Gravatt,Upper Mount Gravatt,AU,19,2025-02-03,True,10,3
+93|AU,93,Warhammer - Narellan,Narellan,AU,6,2025-01-10,True,3,2
+3|AU,3,Warhammer - Newcastle (NSW),Newcastle,AU,13,2025-02-04,True,7,4
+62|AU,62,Warhammer - Parramatta,Parramatta,AU,11,2025-01-17,True,4,1
+69|AU,69,Warhammer - Penrith,Penrith,AU,6,2025-02-23,True,3,4
+87|AU,87,Warhammer - Perth (AU),Perth,AU,11,2025-01-21,True,7,7
+73|AU,73,Warhammer - Phillip,Woden,AU,7,2025-01-11,True,4,3
+86|AU,86,Warhammer - Sydney,Sydney,AU,38,2025-01-02,True,21,28
+59|AU,59,Warhammer - Townsville,Hyde Park,AU,9,2025-02-06,True,0,3
+51|AU,51,Warhammer - Warradale,Warradale,AU,5,2025-01-18,True,4,2
+18|AU,18,Warhammer - Wollongong,Wollongong,AU,7,2025-01-23,True,3,3
+19|AU,19,Warhammer Chermside,Chermside,AU,4,2025-02-02,True,1,8
+85|AU,85,Warhammer Modbury,Modbury,AU,3,2025-01-20,True,0,0
+49|AU,49,Warhammer Ringwood,Ringwood,AU,0,,False,0,0
+ZM|BE,ZM,Warhammer - Antwerpen,Antwerpen,BE,15,2025-02-05,True,9,14
+B2|BE,B2,Warhammer - Bruxelles,Bruxelles,BE,39,2025-01-02,True,20,24
+ZG|BE,ZG,Warhammer - Gent,Gent,BE,14,2025-03-05,True,6,4
+L3|BE,L3,Warhammer - Liège,Liège,BE,4,2025-04-12,True,3,6
+N4|BE,N4,Warhammer - Namur,Namur,BE,8,2025-02-22,True,6,8
+C31|CA,C31,Games Workshop - Appleby Village,Burlington,CA,14,2025-01-05,True,5,9
+040|CA,040,Games Workshop - Kelowna,Kelowna,CA,8,2025-01-14,True,3,5
+C09|CA,C09,Games Workshop - Victoria,Victoria,CA,9,2025-02-05,True,3,4
+C15|CA,C15,Warhammer - Chinook Centre,Calgary,CA,10,2025-01-27,True,7,13
+C28|CA,C28,Warhammer - Durham Centre,Ajax,CA,15,2025-01-11,True,5,12
+C35|CA,C35,Warhammer - Fairway Road,Kitchener,CA,16,2025-01-30,True,11,4
+C22|CA,C22,Warhammer - Halifax,Halifax,CA,0,,False,0,0
+C30|CA,C30,Warhammer - Highgate Village,Burnaby,CA,20,2025-01-14,True,10,17
+045|CA,045,Warhammer - Mississauga,Mississauga,CA,23,2025-01-07,True,7,12
+C36|CA,C36,Warhammer - Montreal,Montreal,CA,20,2025-01-05,True,10,18
+2043|CA,2043,Warhammer - Red Deer,Red Deer,CA,0,,False,0,0
+038|CA,038,Warhammer - Regina,Regina,CA,8,2025-02-15,True,4,8
+2044|CA,2044,Warhammer - Royal Cachet Plaza,Concord,CA,18,2025-04-17,True,11,11
+2039|CA,2039,Warhammer - Saint John,Saint John,CA,6,2025-04-21,True,3,2
+GWC42|CA,GWC42,Warhammer - Saskatoon,Saskatoon,CA,8,2025-03-08,True,4,4
+037|CA,037,Warhammer - Surrey,Surrey,CA,8,2025-01-22,True,4,4
+C32|CA,C32,Warhammer - West Edmonton,Edmonton,CA,0,,False,0,0
+C04|CA,C04,Warhammer - White Oaks Mall,London,CA,6,2025-07-08,True,4,8
+C20|CA,C20,Warhammer - Winnipeg,Winnipeg,CA,19,2025-01-04,True,13,14
+C06|CA,C06,Warhammer - Yonge and Lawrence,Toronto,CA,30,2025-01-03,True,16,13
+C33|CA,C33,Warhammer Coliseum Shopping Center,Ottawa,CA,0,,False,0,0
+C12|CA,C12,Warhammer- Kingsway,Edmonton,CA,0,,False,0,0
+SV1|CH,SV1,Warhammer - Genève,Genève,CH,0,,False,0,0
+SZ1|CH,SZ1,Warhammer- Zürich,Zürich,CH,50,2025-01-02,True,18,19
+X5|CN,X5,Games Workshop - Huangpu,Shanghai,CN,0,,False,0,0
+ZX9|CN,ZX9,Warhammer - Book City,Shanghai,CN,0,,False,0,0
+K1|CN,K1,Warhammer - Morrison Hill,Wan Chai,CN,0,,False,0,0
+ZX6|CN,ZX6,Warhammer - Xinhua Road,Changning District,CN,0,2026-12-08,False,0,0
+D32B14|DE,D32B14,Warhammer -  Berlin 04,Berlin,DE,0,,False,0,0
+W3|DE,W3,Warhammer -  Wuppertal,Wuppertal,DE,3,2025-03-27,True,2,5
+GWA3|DE,GWA3,Warhammer - Aachen,Aachen,DE,18,2025-01-15,True,7,8
+GWA2|DE,GWA2,Warhammer - Augsburg,Augsburg,DE,13,2025-01-04,True,4,4
+GWB3|DE,GWB3,Warhammer - Berlin 03,Berlin,DE,0,,False,0,0
+GWB2|DE,GWB2,Warhammer - Berlin 2,Berlin,DE,30,2025-01-02,True,15,16
+BC|DE,BC,Warhammer - Bielefeld,Bielefeld,DE,5,2025-03-01,True,2,6
+D32B7|DE,D32B7,Warhammer - Bochum,Bochum,DE,18,2025-01-04,True,13,10
+GWB8|DE,GWB8,Warhammer - Braunschweig,Braunschweig,DE,10,2025-01-08,True,4,5
+GWB5|DE,GWB5,Warhammer - Bremen,Bremen,DE,28,2025-01-22,True,20,12
+D3C1|DE,D3C1,Warhammer - Chemnitz,Chemnitz,DE,11,2025-06-28,True,11,7
+D7|DE,D7,Warhammer - Darmstadt,Darmstadt,DE,12,2025-03-21,True,7,8
+GWD2|DE,GWD2,Warhammer - Dortmund,Dortmund,DE,11,2025-01-07,True,7,5
+GWD8|DE,GWD8,Warhammer - Dresden,Dresden,DE,8,2025-01-03,True,3,8
+GWD5|DE,GWD5,Warhammer - Duisburg,Duisburg,DE,30,2025-01-04,True,16,2
+D6|DE,D6,Warhammer - Düsseldorf,Düsseldorf,DE,23,2025-02-07,True,12,17
+GWE1|DE,GWE1,Warhammer - Erfurt,Erfurt,DE,10,2025-02-21,True,7,7
+D32E3|DE,D32E3,Warhammer - Erlangen,Erlangen,DE,17,2025-01-11,True,7,5
+D32E4|DE,D32E4,Warhammer - Essen,Essen,DE,17,2025-01-11,True,7,13
+DF5|DE,DF5,Warhammer - Frankfurt,Frankfurt,DE,27,2025-01-25,True,16,4
+D32G3|DE,D32G3,Warhammer - Gelsenkirchen,Gelsenkirchen,DE,12,2025-01-05,True,4,6
+D32G2|DE,D32G2,Warhammer - Göttingen,Göttingen,DE,10,2025-02-15,True,6,10
+GWH4|DE,GWH4,Warhammer - Halle,Halle Saale,DE,0,,False,0,0
+D32H6|DE,D32H6,Warhammer - Hamburg 03,Hamburg,DE,0,,False,0,0
+GWH8|DE,GWH8,Warhammer - Hamburg 04,Hamburg,DE,0,,False,0,0
+H5|DE,H5,Warhammer - Hamm,Hamm,DE,10,2025-02-08,True,5,9
+GWH3|DE,GWH3,Warhammer - Hannover,Hannover,DE,15,2025-04-25,True,10,12
+GERH7|DE,GERH7,Warhammer - Heidelberg,Heidelberg,DE,25,2025-01-05,True,9,7
+GWI1|DE,GWI1,Warhammer - Ingolstadt,Ingolstadt,DE,8,2025-02-03,True,4,3
+DJ1|DE,DJ1,Warhammer - Jena,Jena,DE,0,,False,0,0
+GWK1|DE,GWK1,Warhammer - Karlsruhe,Karlsruhe,DE,31,2025-01-07,True,12,11
+GWK5|DE,GWK5,Warhammer - Kassel,Kassel,DE,6,2025-03-10,True,2,2
+GWK6|DE,GWK6,Warhammer - Kiel,Kiel,DE,14,2025-01-22,True,9,5
+D32K8|DE,D32K8,Warhammer - Koblenz,Koblenz,DE,22,2025-02-15,True,7,9
+K9|DE,K9,Warhammer - Konstanz,Konstanz,DE,8,2025-01-03,True,4,6
+GWK2|DE,GWK2,Warhammer - Köln,Köln,DE,23,2025-01-25,True,16,16
+GWL1|DE,GWL1,Warhammer - Leipzig,Leipzig,DE,11,2025-01-11,True,7,11
+GWL3|DE,GWL3,Warhammer - Leverkusen,Leverkusen,DE,20,2025-02-01,True,10,6
+GWL2|DE,GWL2,Warhammer - Lübeck,Lübeck,DE,11,2025-01-01,True,3,15
+DM7|DE,DM7,Warhammer - Magdeburg,Magdeburg,DE,13,2025-01-25,True,7,4
+M6|DE,M6,Warhammer - Mainz,Mainz,DE,11,2025-03-28,True,6,14
+GWM1|DE,GWM1,Warhammer - Mannheim,Mannheim,DE,19,2025-01-07,True,14,5
+GWM2|DE,GWM2,Warhammer - Mönchengladbach,Mönchengladbach,DE,17,2025-01-18,True,12,8
+GWM3|DE,GWM3,Warhammer - München,München,DE,0,,False,0,0
+D32M8|DE,D32M8,Warhammer - München 02,München,DE,0,,False,0,0
+GWM5|DE,GWM5,Warhammer - Münster,Münster,DE,13,2025-06-13,True,12,6
+GWN2|DE,GWN2,Warhammer - Neuss,Neuss,DE,9,2025-02-12,True,3,7
+GWN1|DE,GWN1,Warhammer - Nürnberg,Nürnberg,DE,28,2025-02-03,True,20,12
+GWO3|DE,GWO3,Warhammer - Oldenburg,Oldenburg,DE,19,2025-01-08,True,8,3
+D32O4|DE,D32O4,Warhammer - Osnabrück,Osnabrück,DE,8,2025-01-07,True,1,13
+GWP2|DE,GWP2,Warhammer - Paderborn,Paderborn,DE,14,2025-01-31,True,6,10
+D32R1|DE,D32R1,Warhammer - Regensburg,Regensburg,DE,21,2025-01-04,True,9,7
+D32S4|DE,D32S4,Warhammer - Saarbrücken,Saarbrücken,DE,21,2025-01-09,True,10,9
+D32S5|DE,D32S5,Warhammer - Schweinfurt,Schweinfurt,DE,9,2025-02-20,True,5,2
+DS6|DE,DS6,Warhammer - Siegen,Siegen,DE,0,2026-03-17,False,0,13
+GWS2|DE,GWS2,Warhammer - Solingen,Solingen,DE,7,2025-01-11,True,2,4
+GWB9|DE,GWB9,Warhammer - Spandau,Berlin,DE,7,2025-01-14,True,4,7
+GWS1|DE,GWS1,Warhammer - Stuttgart,Stuttgart,DE,25,2025-01-26,True,11,29
+DT2|DE,DT2,Warhammer - Trier,Trier,DE,14,2025-04-05,True,9,9
+GWU1|DE,GWU1,Warhammer - Ulm,Ulm,DE,17,2025-02-11,True,9,11
+GWW2|DE,GWW2,Warhammer - Wiesbaden,Wiesbaden,DE,11,2025-01-02,True,1,11
+GWW6|DE,GWW6,Warhammer - Wurzburg,Würzburg,DE,16,2025-01-28,True,8,6
+GWB6|DE,GWB6,Warhammer Bonn,Bonn,DE,14,2025-04-15,True,8,7
+DF4|DE,DF4,Warhammer Flensburg,Flensburg,DE,0,2026-05-16,False,0,7
+GERR2|DE,GERR2,Warhammer Rostock,Rostock,DE,35,2025-01-01,True,15,13
+DS7|DE,DS7,Warhammer Schwerin,Schwerin,DE,0,2026-06-06,False,0,13
+Z5|DK,Z5,Warhammer - Aarhus,Aarhus C,DK,12,2025-10-18,True,6,11
+Z4|DK,Z4,Warhammer - København,København,DK,21,2025-01-06,True,10,16
+CSR VGV|EH,CSR VGV,Ministratum Outpost,Imperial Palace,EH,0,,False,0,0
+3202|ES,3202,Warhammer - Argüelles,Madrid,ES,22,2025-02-01,True,9,14
+3207|ES,3207,Warhammer - Bernabéu,Madrid,ES,24,2025-01-30,True,10,8
+3208|ES,3208,Warhammer - Bilbao,Bilbao,ES,13,2025-01-21,True,8,12
+3213|ES,3213,Warhammer - Deu i Mata,Barcelona,ES,15,2025-01-08,True,7,9
+3221|ES,3221,Warhammer - Gaudí,Barcelona,ES,22,2025-01-02,True,9,10
+3224|ES,3224,Warhammer - Girona,Girona,ES,8,2025-01-17,True,3,2
+3210|ES,3210,Warhammer - Goya,Madrid,ES,37,2025-01-02,True,17,21
+3212|ES,3212,Warhammer - Málaga,Málaga,ES,29,2025-01-07,True,14,12
+3206|ES,3206,Warhammer - Palma,Palma de Mallorca,ES,16,2025-01-14,True,9,11
+3220|ES,3220,Warhammer - Pamplona,Pamplona,ES,8,2025-01-10,True,5,12
+3216|ES,3216,Warhammer - Roger de Lluria,Barcelona,ES,50,2025-01-11,True,21,25
+3211|ES,3211,Warhammer - Sevilla,Sevilla,ES,27,2025-01-25,True,17,9
+S3225|ES,S3225,Warhammer - València,València,ES,47,2025-01-04,True,23,20
+3205|ES,3205,Warhammer - Zaragoza,Zaragoza,ES,29,2025-01-07,True,16,17
+EA1|ES,EA1,Warhammer Alicante,Alicante,ES,16,2025-01-07,True,7,21
+EM7|ES,EM7,Warhammer Murcia,Murcia,ES,31,2025-01-03,True,5,10
+N32ZX|FI,N32ZX,Warhammer - Helsinki,Helsinki,FI,25,2025-01-16,True,11,9
+A1|FR,A1,Warhammer - Aix En Provence,Aix en Provence,FR,24,2025-01-05,True,13,14
+A2|FR,A2,Warhammer - Amiens,Amiens,FR,12,2025-01-16,True,5,9
+FA5|FR,FA5,Warhammer - Angers 01,Angers,FR,10,2025-01-08,True,5,4
+A4|FR,A4,Warhammer - Avignon,Avignon,FR,7,2025-03-02,True,4,5
+FB6|FR,FB6,Warhammer - Besançon,Besançon,FR,1,2025-11-13,True,1,12
+B5|FR,B5,Warhammer - Bordeaux,Bordeaux,FR,27,2025-01-06,True,15,12
+B4|FR,B4,Warhammer - Brest,Brest,FR,15,2025-03-15,True,13,8
+C1|FR,C1,Warhammer - Caen,Caen,FR,13,2025-01-02,True,1,2
+C2|FR,C2,Warhammer - Clermont Ferrand,Clermont-Ferrand,FR,16,2025-01-08,True,8,7
+D1|FR,D1,Warhammer - Dijon,Dijon,FR,10,2025-06-02,True,9,8
+FG03|FR,FG03,Warhammer - Grenoble,Grenoble,FR,0,,False,0,0
+H1|FR,H1,Warhammer - Le Havre,Le Havre,FR,6,2025-04-15,True,4,4
+L7|FR,L7,Warhammer - Le Mans,Le Mans,FR,22,2025-02-08,True,12,3
+L2|FR,L2,Warhammer - Lille,Lille,FR,40,2025-01-10,True,22,17
+L5|FR,L5,Warhammer - Limoges,Limoges,FR,8,2025-01-12,True,5,6
+L1|FR,L1,Warhammer - Lyon 01 Joseph Serlin,Lyon,FR,28,2025-01-14,True,11,19
+L6|FR,L6,Warhammer - Lyon 06 Brotteaux,Lyon,FR,18,2025-01-10,True,8,15
+M5|FR,M5,Warhammer - Marseille,Marseille,FR,16,2025-01-08,True,10,9
+M2|FR,M2,Warhammer - Metz,Metz,FR,21,2025-01-10,True,10,11
+M4|FR,M4,Warhammer - Mulhouse,Mulhouse,FR,15,2025-01-04,True,6,4
+N2|FR,N2,Warhammer - Nancy,Nancy,FR,19,2025-01-11,True,7,6
+N1|FR,N1,Warhammer - Nantes,Nantes,FR,16,2025-01-12,True,10,12
+N3|FR,N3,Warhammer - Nice,Nice,FR,0,,False,0,0
+N5|FR,N5,Warhammer - Nîmes,Nîmes,FR,13,2025-01-10,True,3,6
+O1|FR,O1,Warhammer - Orléans,Orléans,FR,5,2025-01-30,True,4,8
+F32PC|FR,F32PC,Warhammer - Paris 01,Paris,FR,55,2025-02-24,True,33,28
+P1|FR,P1,Warhammer - Paris 06,Paris,FR,0,,False,0,0
+PA|FR,PA,Warhammer - Paris 09,Paris,FR,0,,False,0,0
+P4|FR,P4,Warhammer - Paris 12,Paris,FR,30,2025-01-13,True,11,14
+P2|FR,P2,Warhammer - Paris 14e,Paris,FR,21,2025-01-16,True,8,3
+P7|FR,P7,Warhammer - Paris 15e,Paris,FR,17,2025-02-01,True,10,11
+P6|FR,P6,Warhammer - Pau,Pau,FR,5,2025-01-15,True,2,3
+P5|FR,P5,Warhammer - Perpignan,Perpignan,FR,12,2025-01-09,True,10,8
+R3|FR,R3,Warhammer - Reims,Reims,FR,9,2025-02-13,True,6,7
+R1|FR,R1,Warhammer - Rennes,Rennes,FR,9,2025-02-12,True,3,7
+R2|FR,R2,Warhammer - Rouen,Rouen,FR,24,2025-01-03,True,12,13
+FRAS3|FR,FRAS3,Warhammer - Saint Etienne,Saint Etienne,FR,7,2025-01-22,True,1,7
+S4|FR,S4,Warhammer - Strasbourg,Strasbourg,FR,16,2025-01-15,True,9,14
+FT3|FR,FT3,Warhammer - Toulon,Toulon,FR,9,2025-04-02,True,6,7
+T2|FR,T2,Warhammer - Toulouse,Toulouse,FR,24,2025-01-16,True,15,25
+T1|FR,T1,Warhammer - Tours,Tours,FR,0,,False,0,0
+V1|FR,V1,Warhammer - Versailles,Versailles,FR,28,2025-01-18,True,16,12
+B3|FR,B3,Warhammer Boulogne-Billancourt,Boulogne Billancourt,FR,12,2025-01-28,True,5,9
+M3|FR,M3,Warhammer Montpellier,Montpellier,FR,59,2025-01-04,True,26,32
+L9|GB,L9,Games Workshop - Warhammer World,Nottingham,GB,592,2025-01-01,True,347,335
+DL|GB,DL,Wahammer - Derry/Londonderry,Derry/Londonderry,GB,8,2025-01-10,True,5,7
+A1|GB,A1,Warhammer - Aberdeen,Aberdeen,GB,13,2025-03-14,True,8,4
+A6|GB,A6,Warhammer - Altrincham,Altrincham,GB,3,2025-05-11,True,1,2
+A7|GB,A7,Warhammer - Ashford,Ashford,GB,10,2025-01-25,True,5,3
+A4|GB,A4,Warhammer - Aylesbury,Aylesbury,GB,7,2025-01-09,True,3,7
+A3|GB,A3,Warhammer - Ayr,Ayr,GB,5,2025-03-12,True,4,2
+BR|GB,BR,Warhammer - Banbury,Banbury,GB,14,2025-01-26,True,8,4
+BJ|GB,BJ,Warhammer - Barnstaple,Barnstaple,GB,3,2025-01-16,True,1,0
+BB|GB,BB,Warhammer - Basingstoke,Basingstoke,GB,7,2025-02-08,True,4,2
+B0|GB,B0,Warhammer - Bath,Bath,GB,23,2025-01-13,True,8,12
+BI|GB,BI,Warhammer - Bedford,Bedford,GB,5,2025-04-14,True,3,4
+BT|GB,BT,Warhammer - Belfast,Belfast,GB,12,2025-02-19,True,8,8
+BV|GB,BV,Warhammer - Birmingham,Birmingham,GB,33,2025-01-04,True,16,14
+B9|GB,B9,Warhammer - Blackpool,Blackpool,GB,18,2025-01-16,True,7,12
+B8|GB,B8,Warhammer - Bolton,Bolton,GB,10,2025-01-23,True,6,6
+BL|GB,BL,Warhammer - Boston,Boston,GB,0,,False,0,0
+B7|GB,B7,Warhammer - Bournemouth,Bournemouth,GB,10,2025-01-18,True,3,4
+BO|GB,BO,Warhammer - Bradford,Bradford,GB,9,2025-01-06,True,3,3
+B3|GB,B3,Warhammer - Brighton,Brighton,GB,20,2025-01-20,True,12,15
+B4|GB,B4,Warhammer - Bristol,Bristol,GB,0,,False,0,0
+B6|GB,B6,Warhammer - Bromley,Bromley,GB,24,2025-01-08,True,12,8
+BH|GB,BH,Warhammer - Burton-upon-Trent,Burton-upon-Trent,GB,8,2025-01-12,True,4,4
+BK|GB,BK,Warhammer - Bury,Bury,GB,13,2025-02-10,True,6,20
+BS|GB,BS,Warhammer - Bury St Edmunds,Bury St Edmunds,GB,10,2025-02-01,True,4,4
+C1|GB,C1,Warhammer - Cambridge,Cambridge,GB,19,2025-01-02,True,7,6
+CA|GB,CA,Warhammer - Canterbury,Canterbury,GB,11,2025-01-20,True,8,5
+CL|GB,CL,Warhammer - Cardiff,Cardiff,GB,18,2025-02-01,True,7,11
+C0|GB,C0,Warhammer - Carlisle,Carlisle,GB,9,2025-01-03,True,3,7
+CG|GB,CG,Warhammer - Carmarthen,Carmarthen,GB,3,2025-08-05,True,3,1
+CN|GB,CN,Warhammer - Chatham,Chatham,GB,7,2025-02-09,True,4,5
+C8|GB,C8,Warhammer - Chelmsford,Chelmsford,GB,9,2025-01-23,True,4,2
+C7|GB,C7,Warhammer - Cheltenham,Cheltenham,GB,1,2025-03-19,True,0,5
+C2|GB,C2,Warhammer - Chester,Chester,GB,18,2025-01-09,True,8,6
+CE|GB,CE,Warhammer - Chesterfield,Chesterfield,GB,3,2025-02-06,True,2,2
+C6|GB,C6,Warhammer - Colchester,Colchester,GB,8,2025-05-10,True,6,7
+CM|GB,CM,Warhammer - Coventry,Coventry,GB,6,2025-02-10,True,2,7
+C9|GB,C9,Warhammer - Crawley,Crawley,GB,15,2025-01-18,True,9,3
+CF|GB,CF,Warhammer - Crewe,Crewe,GB,2,2025-10-05,True,1,4
+CB|GB,CB,Warhammer - Cribbs Causeway,Bristol,GB,5,2025-04-21,True,3,7
+C4|GB,C4,Warhammer - Croydon,Croydon,GB,17,2025-01-08,True,8,10
+CD|GB,CD,Warhammer - Cwmbran,Cwmbran,GB,4,2025-04-03,True,2,1
+D5|GB,D5,Warhammer - Darlington,Darlington,GB,9,2025-03-01,True,8,5
+D1|GB,D1,Warhammer - Derby,Derby,GB,6,2025-01-19,True,2,2
+D4|GB,D4,Warhammer - Doncaster,Doncaster,GB,15,2025-01-09,True,4,9
+D8|GB,D8,Warhammer - Dudley,Dudley,GB,14,2025-01-04,True,9,6
+D3|GB,D3,Warhammer - Dundee,Dundee,GB,13,2025-01-07,True,3,4
+D7|GB,D7,Warhammer - Durham,Durham,GB,5,2025-01-22,True,2,1
+E5|GB,E5,Warhammer - Eastbourne,Eastbourne,GB,4,2025-06-29,True,4,3
+EB|GB,EB,Warhammer - Edinburgh,Edinburgh,GB,69,2025-01-06,True,47,52
+E6|GB,E6,Warhammer - Enfield,Enfield,GB,10,2025-01-15,True,4,2
+E7|GB,E7,Warhammer - Epsom,Epsom,GB,10,2025-01-25,True,4,2
+E9|GB,E9,Warhammer - Exeter,Exeter,GB,12,2025-03-23,True,5,3
+F1|GB,F1,Warhammer - Falkirk,Falkirk,GB,3,2025-06-14,True,2,3
+G6|GB,G6,Warhammer - Glasgow,Glasgow,GB,32,2025-01-03,True,21,11
+G3|GB,G3,Warhammer - Gloucester,Gloucester,GB,10,2025-03-17,True,6,1
+G2|GB,G2,Warhammer - Guildford,Guildford,GB,9,2025-01-01,True,3,5
+HG|GB,HG,Warhammer - Harrogate,Harrogate,GB,3,2025-02-10,True,1,1
+H7|GB,H7,Warhammer - Hemel Hempstead,Hemel Hempstead,GB,3,2025-01-06,True,0,7
+H8|GB,H8,Warhammer - Hereford,Hereford,GB,4,2025-06-12,True,3,3
+HW|GB,HW,Warhammer - High Wycombe,High Wycombe,GB,5,2025-01-11,True,4,2
+HA|GB,HA,Warhammer - Huddersfield,Huddersfield,GB,5,2025-01-12,True,3,3
+H4|GB,H4,Warhammer - Hull,Hull,GB,0,,False,0,0
+I3|GB,I3,Warhammer - Inverness,Inverness,GB,8,2025-01-14,True,3,5
+I1|GB,I1,Warhammer - Ipswich,Ipswich,GB,1,2025-01-01,True,0,5
+I4|GB,I4,Warhammer - Isle of Wight,Newport,GB,2,2025-03-21,True,0,1
+K4|GB,K4,Warhammer - Kendal,Kendal,GB,7,2025-01-04,True,4,6
+K3|GB,K3,Warhammer - Kettering,Kettering,GB,6,2025-03-28,True,4,4
+K5|GB,K5,Warhammer - Kings Lynn,Kings Lynn,GB,8,2025-01-23,True,3,0
+K1|GB,K1,Warhammer - Kingston,Kingston,GB,7,2025-02-01,True,3,12
+L5|GB,L5,Warhammer - Leamington Spa,Leamington Spa,GB,20,2025-01-06,True,12,5
+L1|GB,L1,Warhammer - Leeds (Central),Leeds,GB,22,2025-01-10,True,10,14
+L2|GB,L2,Warhammer - Leicester,Leicester,GB,10,2025-01-22,True,4,7
+L7|GB,L7,Warhammer - Lincoln,Lincoln,GB,0,,False,0,0
+L3|GB,L3,Warhammer - Liverpool,Liverpool,GB,22,2025-01-01,True,13,14
+LB|GB,LB,Warhammer - Loughborough,Loughborough,GB,4,2025-04-23,True,3,4
+M6|GB,M6,Warhammer - Maidenhead,Maidenhead,GB,2,2025-04-04,True,0,1
+M1|GB,M1,Warhammer - Maidstone,Maidstone,GB,7,2025-01-28,True,4,4
+MN|GB,MN,Warhammer - Manchester,Manchester,GB,43,2025-01-02,True,21,28
+MA|GB,MA,Warhammer - Metro Centre,Gateshead,GB,0,,False,0,0
+M4|GB,M4,Warhammer - Middlesbrough,Middlesbrough,GB,7,2025-01-18,True,2,1
+M7|GB,M7,Warhammer - Milton Keynes,Milton Keynes,GB,11,2025-02-25,True,6,9
+N7|GB,N7,Warhammer - Newbury,Newbury,GB,2,2025-02-02,True,1,0
+N9|GB,N9,Warhammer - Newcastle,Newcastle,GB,18,2025-02-21,True,13,5
+N8|GB,N8,Warhammer - Northampton,Northampton,GB,7,2025-01-16,True,5,6
+NR|GB,NR,Warhammer - Norwich,Norwich,GB,12,2025-02-24,True,5,4
+N3|GB,N3,Warhammer - Nottingham,Nottingham,GB,0,,False,0,0
+N6|GB,N6,Warhammer - Nuneaton,Nuneaton,GB,5,2025-06-05,True,5,2
+O1|GB,O1,Warhammer - Oxford,Oxford,GB,17,2025-01-28,True,8,5
+P8|GB,P8,Warhammer - Perth,Perth,GB,0,,False,0,0
+P4|GB,P4,Warhammer - Peterborough,Peterborough,GB,8,2025-01-29,True,4,6
+P3|GB,P3,Warhammer - Plymouth,Plymouth,GB,11,2025-01-13,True,5,6
+P5|GB,P5,Warhammer - Poole,Poole,GB,6,2025-05-04,True,4,2
+P1|GB,P1,Warhammer - Portsmouth,Portsmouth,GB,14,2025-01-08,True,5,9
+R1|GB,R1,Warhammer - Reading,Reading,GB,0,,False,0,0
+R2|GB,R2,Warhammer - Romford,Romford,GB,4,2025-01-31,True,0,5
+R5|GB,R5,Warhammer - Rotherham,Rotherham,GB,3,2025-02-08,True,2,2
+SD|GB,SD,Warhammer - Salisbury,Salisbury,GB,7,2025-01-11,True,3,7
+S1|GB,S1,Warhammer - Sheffield (Central),Sheffield,GB,13,2025-01-13,True,7,10
+SQ|GB,SQ,Warhammer - Shrewsbury,Shrewsbury,GB,14,2025-01-02,True,7,4
+SA|GB,SA,Warhammer - Solihull,Solihull,GB,9,2025-03-01,True,5,3
+SK|GB,SK,Warhammer - South Shields,South Shields,GB,1,2025-03-18,True,0,2
+S2|GB,S2,Warhammer - Southampton,Southampton,GB,19,2025-03-02,True,10,14
+SL|GB,SL,Warhammer - Southend,Southend,GB,6,2025-02-08,True,4,3
+S9|GB,S9,Warhammer - St Albans,St Albans,GB,9,2025-03-01,True,5,1
+S8|GB,S8,Warhammer - Staines,Staines,GB,6,2025-05-09,True,2,4
+SJ|GB,SJ,Warhammer - Stevenage,Stevenage,GB,10,2025-01-29,True,6,5
+SF|GB,SF,Warhammer - Stirling,Stirling,GB,6,2025-01-24,True,4,1
+SP|GB,SP,Warhammer - Stockport,Stockport,GB,6,2025-03-01,True,2,1
+H2|GB,H2,Warhammer - Stoke,Stoke on Trent,GB,8,2025-01-04,True,3,6
+SH|GB,SH,Warhammer - Stratford,Stratford-upon-Avon,GB,9,2025-01-04,True,4,2
+SC|GB,SC,Warhammer - Sunderland,Sunderland,GB,4,2025-01-11,True,0,2
+S0|GB,S0,Warhammer - Swansea,Swansea,GB,2,2025-09-10,True,2,1
+SM|GB,SM,Warhammer - Swindon,Swindon,GB,10,2025-01-31,True,3,4
+T8|GB,T8,Warhammer - Taunton,Taunton,GB,15,2025-01-24,True,8,1
+T9|GB,T9,Warhammer - Tottenham Court Road,London,GB,201,2025-01-01,True,102,104
+T2|GB,T2,Warhammer - Truro,Truro,GB,9,2025-05-22,True,5,3
+T4|GB,T4,Warhammer - Tunbridge Wells,Tunbridge Wells,GB,6,2025-04-19,True,5,5
+U2|GB,U2,Warhammer - Uxbridge,Uxbridge,GB,16,2025-01-09,True,9,8
+WF|GB,WF,Warhammer - Wakefield,Wakefield,GB,11,2025-02-04,True,4,7
+W5|GB,W5,Warhammer - Walsall,Walsall,GB,4,2025-01-24,True,0,1
+WE|GB,WE,Warhammer - Warrington,Warrington,GB,6,2025-01-03,True,2,4
+W2|GB,W2,Warhammer - Watford,Watford,GB,2,2025-03-06,True,0,7
+WC|GB,WC,Warhammer - Wigan,Wigan,GB,2,2025-07-04,True,2,2
+W4|GB,W4,Warhammer - Winchester,Winchester,GB,0,,False,0,0
+WK|GB,WK,Warhammer - Woking,Woking,GB,10,2025-01-20,True,5,5
+W3|GB,W3,Warhammer - Wolverhampton,Wolverhampton,GB,8,2025-01-21,True,3,5
+WR|GB,WR,Warhammer - Worcester,Worcester,GB,12,2025-04-14,True,6,5
+WH|GB,WH,Warhammer - Worthing,Worthing,GB,15,2025-01-12,True,7,7
+Y1|GB,Y1,Warhammer - York,York,GB,12,2025-01-01,True,6,9
+BQ|GB,BQ,Warhammer- Basildon,Basildon,GB,3,2025-02-25,True,1,6
+CK|IE,CK,Warhammer - Cork,Cork,IE,18,2025-01-04,True,10,11
+DU|IE,DU,Warhammer - Dublin,Dublin,IE,74,2025-01-07,True,43,38
+3203|IT,3203,Warhammer - Bologna,Bologna,IT,21,2025-01-13,True,9,10
+3212|IT,3212,Warhammer - Genova,Genova,IT,5,2025-04-18,True,3,7
+3217|IT,3217,Warhammer - Milano,Milano,IT,52,2025-01-11,True,34,36
+3207|IT,3207,Warhammer - Modena,Modena,IT,8,2025-04-13,True,4,2
+3209|IT,3209,Warhammer - Monza,Monza,IT,10,2025-01-04,True,5,10
+3210|IT,3210,Warhammer - Padova,Padova,IT,20,2025-01-01,True,12,10
+3204|IT,3204,Warhammer - Roma 1,Roma,IT,25,2025-01-09,True,13,13
+3211|IT,3211,Warhammer - Roma 3,Roma,IT,23,2025-01-28,True,7,41
+IR4|IT,IR4,Warhammer - Roma Centro,Roma,IT,122,2025-01-02,True,64,39
+3202|IT,3202,Warhammer - Torino,Torino,IT,39,2025-01-06,True,16,11
+3215|IT,3215,Warhammer - Verona,Verona,IT,12,2025-01-04,True,5,4
+IF4|IT,IF4,Warhammer Florence,Firenze,IT,77,2025-01-03,True,32,37
+X15|JP,X15,Warhammer - Chiba,Chiba-shi,JP,0,,False,0,0
+X19|JP,X19,Warhammer - Fukuoka-Daimyo,Fukuoka-shi,JP,20,2025-01-27,True,9,12
+X26|JP,X26,Warhammer - Hachioji,Tokyo,JP,0,2026-03-15,False,0,1
+J3208|JP,J3208,Warhammer - Harajuku,Shibuya-ku,JP,13,2025-01-12,True,8,7
+X25|JP,X25,Warhammer - Hiroshima,Hiroshima-shi,JP,0,2026-01-07,False,0,0
+J32X4|JP,J32X4,Warhammer - Ikebukuro,Toshima-ku,JP,2,2025-02-10,True,0,4
+J3298|JP,J3298,Warhammer - Jimbocho,Chiyoda-Ku,JP,6,2025-01-30,True,3,1
+4045|JP,4045,Warhammer - Kanazawa,Kanazawa-shi,JP,4,2025-05-26,True,2,2
+x36|JP,x36,Warhammer - Kashiwa,Kashiwa,JP,0,,False,0,0
+x35|JP,x35,Warhammer - Kawaguchi,Kawaguchi-shi,JP,0,2026-11-30,False,0,1
+x22|JP,x22,Warhammer - Kawasaki,Kawasaki-shi,JP,1,2025-12-11,True,0,0
+J32X9|JP,J32X9,Warhammer - Kobe-Sannomiya,Kobe-shi,JP,4,2025-04-26,True,3,2
+X28|JP,X28,Warhammer - Kyoto - Kawaramachi,Kyoto-shi,JP,0,,False,0,0
+X16|JP,X16,Warhammer - Machida,Machida-shi,JP,2,2025-06-23,True,1,0
+X20|JP,X20,Warhammer - Nagoya-Osu,Nagoya-shi,JP,11,2025-01-13,True,5,8
+J32X5|JP,J32X5,Warhammer - Namba,Osaka-shi,JP,18,2025-02-17,True,13,10
+x32|JP,x32,Warhammer - Nippori,Arakawa,JP,0,2026-11-12,False,0,2
+X18|JP,X18,Warhammer - Omiya,Saitama-shi,JP,2,2025-03-11,True,1,1
+X37|JP,X37,Warhammer - Sapporo,Sapporo,JP,0,2026-11-21,False,0,2
+x34|JP,x34,Warhammer - Sasebo,Sasebo,JP,0,,False,0,0
+J32X23|JP,J32X23,Warhammer - Sendai,Sendai-shi,JP,7,2025-09-06,True,6,12
+X24|JP,X24,Warhammer - Shizuoka,Shizuoka-shi,JP,2,2025-11-08,True,2,1
+X30|JP,X30,Warhammer - Soka,Soka-shi,JP,0,2026-05-24,False,0,1
+J3214|JP,J3214,Warhammer - Tachikawa,Tachikawa-shi,JP,1,2025-02-19,True,0,4
+J32X7|JP,J32X7,Warhammer - Takadanobaba,Shinjuku-ku,JP,6,2025-01-25,True,2,3
+J3211|JP,J3211,Warhammer - Yokohama,Yokohama-shi,JP,9,2025-01-03,True,7,3
+X27|JP,X27,Warhammer - Yokosuka,Yokosuka-shi,JP,0,2026-02-07,False,0,5
+X32|JP,X32,Warhammer Okinawa - Toyosaki,Tomigusuku,JP,0,2026-08-14,False,0,15
+X17|JP,X17,Warhammer Store and Cafe Tokyo,Chiyoda-ku,JP,124,2025-01-08,True,63,99
+X31|JP,X31,Warhammer Tamaplaza,Yokohama-shi,JP,0,,False,0,0
+X29|JP,X29,Warhammer Utsunomiya,Utsunomiya-chi,JP,0,,False,0,0
+RS4600|KR,RS4600,Warhammer - Gangnam,서울특별,KR,0,2026-11-23,False,0,1
+ASK2|MY,ASK2,Warhammer - Publika,Kuala Lumpur,MY,9,2025-01-20,True,5,2
+ZN|NL,ZN,Warhammer - Alkmaar,Alkmaar,NL,8,2025-01-25,True,3,5
+ZR|NL,ZR,Warhammer - Amersfoort,Amersfoort,NL,6,2025-02-08,True,3,2
+ZU|NL,ZU,Warhammer - Amsterdam South,Amsterdam,NL,18,2025-02-09,True,7,18
+ZT|NL,ZT,Warhammer - Amsterdam West,Amsterdam,NL,17,2025-02-02,True,10,12
+ZJ|NL,ZJ,Warhammer - Breda,Breda,NL,5,2025-01-05,True,2,3
+ZE|NL,ZE,Warhammer - Den Haag,Den Haag,NL,15,2025-01-28,True,9,15
+ZF|NL,ZF,Warhammer - Eindhoven,Eindhoven,NL,9,2025-09-02,True,8,8
+Z1|NL,Z1,Warhammer - Enschede,Enschede,NL,9,2025-01-31,True,7,2
+ZQ|NL,ZQ,Warhammer - Groningen,Groningen,NL,17,2025-01-26,True,7,4
+Z6|NL,Z6,Warhammer - Maastricht,Maastricht,NL,0,,False,0,0
+ZB|NL,ZB,Warhammer - Rotterdam,Rotterdam,NL,16,2025-03-17,True,9,8
+Z3|NL,Z3,Warhammer - Utrecht,Utrecht,NL,20,2025-01-08,True,9,9
+ZY|NL,ZY,Warhammer - Zwolle,Zwolle,NL,8,2025-01-11,True,2,4
+ZH|NO,ZH,Warhammer - Oslo,Oslo,NO,32,2025-01-31,True,19,18
+71|NZ,71,Warhammer - Dunedin,Dunedin,NZ,4,2025-02-16,True,2,0
+67|NZ,67,Warhammer - Mt Albert,Mt Albert,NZ,14,2025-02-01,True,7,6
+42|NZ,42,Warhammer Lower Hutt,Lower Hutt,NZ,5,2025-04-16,True,2,0
+84|NZ,84,Warhammer Wellington,Wellington,NZ,3,2025-02-13,True,1,5
+,,Warhammer - Bydgoszcz - Wkrótce otwarcie nowego sklepu,Bydgoszcz,PL,0,,False,0,0
+ZG2|PL,ZG2,Warhammer - Gdansk,Gdansk,PL,0,,False,0,0
+ZK2|PL,ZK2,Warhammer - Katowice,Katowice,PL,0,,False,0,0
+ZK1|PL,ZK1,Warhammer - Krakow,Krakow,PL,0,,False,0,0
+ZP1|PL,ZP1,Warhammer - Poznań,Poznań,PL,0,,False,0,0
+ZS1|PL,ZS1,Warhammer - Szczecin,Szczecin,PL,0,2026-04-11,False,0,19
+ZW2|PL,ZW2,Warhammer - Warsaw,Warsaw,PL,70,2025-01-11,True,35,27
+ZW3|PL,ZW3,Warhammer - Wroclaw,Wroclaw,PL,0,,False,0,0
+GB|SE,GB,Warhammer - Göteborg,Göteborg,SE,24,2025-01-05,True,10,9
+ZSE1|SE,ZSE1,Warhammer - Malmö,Malmö,SE,13,2025-07-19,True,11,10
+ZD|SE,ZD,Warhammer - Stockholm,Stockholm,SE,47,2025-01-12,True,24,24
+ASS1|SG,ASS1,Warhammer - Red House,Singapore,SG,7,2025-01-26,True,5,9
+202|US,202,Columbia - Columbia Palace,Columbia,US,0,,False,0,0
+245|US,245,Games Workshop - Eastport Plaza,Portland,US,13,2025-01-11,True,6,22
+244|US,244,Games Workshop - Man O War,Lexington,US,0,,False,0,0
+254|US,254,Games Workshop - Riverbend,New Orleans,US,0,,False,0,0
+191|US,191,Games Workshop - Sunrise Village,Puyallup,US,9,2025-02-01,True,3,6
+248|US,248,Games Workshop - Westminster Center,Westminster,US,0,,False,0,0
+416|US,416,The Warhammer Citadel - Store and Cafe,Grapevine,US,61,2025-01-13,True,27,25
+269|US,269,Warhammer -  8th St Greenwich Village,New York,US,25,2025-03-13,True,15,16
+261|US,261,Warhammer - Acadia on the Green,Downers Grove,US,19,2025-01-22,True,11,12
+419|US,419,Warhammer - Allentown,Allentown,US,11,2025-01-26,True,5,5
+464|US,464,Warhammer - Amarillo,Amarillo,US,10,2025-04-08,True,6,2
+275|US,275,Warhammer - Ann Arbor,Ann Arbor,US,14,2025-01-04,True,5,8
+424|US,424,Warhammer - Apple Valley,Apple Valley,US,13,2025-01-06,True,4,3
+500|US,500,Warhammer - Arlington TX,Arlington,US,0,2026-05-02,False,0,13
+1487|US,1487,"Warhammer - Athens, GA",Athens,US,13,2025-03-30,True,6,6
+466|US,466,"Warhammer - BIllings, MT",Billings,US,9,2025-01-21,True,6,6
+484|US,484,Warhammer - Bakersfield,Bakersfield,US,10,2025-08-26,True,7,6
+458|US,458,Warhammer - Baltimore 14,Mount Airy,US,0,,False,0,0
+409|US,409,Warhammer - Bellingham,Bellingham,US,20,2025-02-13,True,10,3
+452|US,452,Warhammer - Birmingham 02,Hoover,US,0,,False,0,0
+243|US,243,Warhammer - Blue Diamond Crossing,Las Vegas,US,26,2025-01-02,True,17,15
+GW428|US,GW428,Warhammer - Boca Raton,Boca Raton,US,18,2025-02-26,True,11,7
+286|US,286,Warhammer - Boise,Boise,US,17,2025-02-07,True,12,17
+274|US,274,Warhammer - Boulder,Boulder,US,10,2025-01-15,True,5,9
+267|US,267,Warhammer - Bridgeville,Bridgeville,US,28,2025-01-05,True,13,11
+289|US,289,Warhammer - Brookline,Brookline,US,15,2025-02-26,True,7,15
+GW471|US,GW471,Warhammer - Brownsville,Brownsville,US,13,2025-02-02,True,4,7
+215|US,215,Warhammer - Central Avenue,Glendale,US,16,2025-01-26,True,8,6
+438|US,438,Warhammer - Chandler,Chandler,US,27,2025-01-11,True,8,15
+277|US,277,Warhammer - Chapel View,Cranston,US,14,2025-01-05,True,6,5
+GW502|US,GW502,Warhammer - Chattanooga,Chattanooga,US,0,2026-04-27,False,0,17
+230|US,230,Warhammer - Chesterfield Crossing,Chesterfield,US,3,2025-04-30,True,2,7
+490|US,490,Warhammer - Chico Crossroads,Chico,US,9,2025-05-17,True,8,8
+224|US,224,Warhammer - City Walk,Sandy Springs,US,19,2025-01-04,True,10,15
+448|US,448,Warhammer - Clifton Park,Clifton Park,US,19,2025-01-30,True,11,10
+280|US,280,Warhammer - Colleyville,Colleyville,US,12,2025-01-18,True,6,7
+GW470|US,GW470,Warhammer - Colorado Springs,Colorado Springs,US,0,,False,0,0
+1489|US,1489,"Warhammer - Columbus, GA",Columbus,US,15,2025-06-01,True,12,10
+234|US,234,Warhammer - Cool Springs Village,Franklin,US,18,2025-01-08,True,6,9
+276|US,276,Warhammer - Cornerbrook Plaza,South Portland,US,10,2025-01-26,True,8,3
+422|US,422,Warhammer - Corpus Christi,Corpus Christi,US,11,2025-01-29,True,5,4
+1494|US,1494,Warhammer - Dallas - Casa Linda Plaza,Dallas,US,0,2026-02-18,False,0,17
+GW479|US,GW479,Warhammer - Daphne,Daphne,US,19,2025-01-09,True,7,4
+1200|US,1200,Warhammer - Deer Grove,Palatine,US,13,2025-01-03,True,6,6
+239|US,239,Warhammer - Deerwood Village,Jacksonville,US,21,2025-01-18,True,13,6
+218|US,218,Warhammer - Denton Town Crossing,Denton,US,12,2025-01-01,True,5,5
+285|US,285,Warhammer - Des Moines,Des Moines,US,10,2025-01-12,True,5,2
+506|US,506,Warhammer - Duluth - Burning Tree Plaza,Duluth,US,0,2026-10-19,False,0,2
+255|US,255,Warhammer - Eastgate Shopping Center,Mayfield Heights,US,13,2025-03-02,True,10,8
+455|US,455,Warhammer - Easton,Easton,US,7,2025-02-10,True,3,2
+GW473|US,GW473,Warhammer - El Paso,El Paso,US,9,2025-02-06,True,5,4
+404|US,404,Warhammer - Elgin,Elgin,US,9,2025-02-15,True,2,5
+237|US,237,Warhammer - Entrada De Oro,Oro Valley,US,0,,False,0,0
+457|US,457,Warhammer - Eugene,Eugene,US,19,2025-01-14,True,10,5
+291|US,291,Warhammer - Fairwood Green,Bowie,US,11,2025-04-11,True,5,2
+298|US,298,Warhammer - Fargo,Fargo,US,7,2025-01-04,True,3,6
+456|US,456,Warhammer - Fayetteville (AR),Fayetteville,US,19,2025-02-09,True,11,8
+433|US,433,Warhammer - Fayetteville (NC),Fayetteville,US,10,2025-01-02,True,4,2
+284|US,284,Warhammer - Fitchburg,Fitchburg,US,12,2025-03-08,True,8,5
+242|US,242,Warhammer - Forest Park,Columbia,US,0,,False,0,0
+297|US,297,Warhammer - Fort Collins,Loveland,US,0,,False,0,0
+441|US,441,Warhammer - Fort Mill,Fort Mill,US,9,2025-01-09,True,3,5
+444|US,444,Warhammer - Fort Wayne,Fort Wayne,US,8,2025-01-04,True,0,8
+279|US,279,Warhammer - Fort Worth,Fort Worth,US,11,2025-01-04,True,5,5
+252|US,252,Warhammer - Fountain Place,Eden Prairie,US,0,,False,0,0
+283|US,283,Warhammer - Franklin,Franklin,US,6,2025-01-23,True,3,6
+405|US,405,Warhammer - Fredericksburg,Fredericksburg,US,13,2025-01-12,True,5,3
+219|US,219,Warhammer - Freeway V,Lynnwood,US,0,,False,0,0
+403|US,403,Warhammer - Gaithersburg,Gaithersburg,US,11,2025-02-08,True,6,5
+260|US,260,Warhammer - Garden Park Plaza,Palm Beach Garden,US,0,,False,0,0
+421|US,421,Warhammer - Garland,Garland,US,13,2025-01-29,True,8,6
+163|US,163,Warhammer - Geneva Commons,Geneva,US,5,2025-01-04,True,1,4
+282|US,282,Warhammer - Glenview,Glenview,US,13,2025-02-13,True,7,5
+295|US,295,Warhammer - Goodyear,Goodyear,US,26,2025-01-14,True,14,11
+445|US,445,Warhammer - Grand Rapids,Grand Rapids,US,14,2025-03-03,True,8,7
+450|US,450,Warhammer - Green Bay 01,De Pere,US,10,2025-03-02,True,3,4
+GW481|US,GW481,Warhammer - Green River Road,Evansville,US,0,,False,0,0
+173|US,173,Warhammer - Hampton Village,Rochester Hills,US,27,2025-01-04,True,9,9
+GW467|US,GW467,Warhammer - Harrisburg,Harrisburg,US,23,2025-01-12,True,10,8
+266|US,266,Warhammer - High Point,Victor,US,11,2025-03-12,True,5,6
+222|US,222,Warhammer - Hill Country Plaza,San Antonio,US,28,2025-01-17,True,13,13
+417|US,417,Warhammer - Hillsboro,Hillsboro,US,13,2025-01-23,True,8,8
+436|US,436,Warhammer - Holmdel,Aberdeen,US,12,2025-01-07,True,5,2
+228|US,228,Warhammer - Hyde Park Plaza,Cincinnati,US,17,2025-01-05,True,9,8
+427|US,427,Warhammer - Independence,Independence,US,18,2025-01-13,True,11,6
+401|US,401,Warhammer - Jenkintown,Jenkintown,US,11,2025-01-01,True,4,3
+475|US,475,Warhammer - Kennewick,Kennewick,US,7,2025-01-03,True,1,5
+265|US,265,Warhammer - Kent Station,Kent,US,0,,False,0,0
+435|US,435,Warhammer - Kingwood,Kingwood,US,9,2025-02-04,True,4,3
+461|US,461,Warhammer - Lafayette,Lafayette,US,11,2025-01-24,True,5,3
+241|US,241,Warhammer - Lake Crest Village,Sacramento,US,11,2025-01-14,True,3,10
+503|US,503,Warhammer - Lake Havasu,Lake Havasu City,US,0,2026-06-23,False,0,3
+431|US,431,Warhammer - Lakeside Plaza,Collinsville,US,10,2025-02-17,True,5,20
+259|US,259,Warhammer - Lakeview Plaza,Orland Park,US,22,2025-01-08,True,12,15
+216|US,216,Warhammer - Larwin Square,Tustin,US,10,2025-01-07,True,5,6
+423|US,423,Warhammer - Lawrence,Lawrence,US,6,2025-02-13,True,3,1
+294|US,294,Warhammer - Lawrenceville,Lawrenceville,US,19,2025-02-14,True,13,11
+412|US,412,Warhammer - Layton,Layton,US,15,2025-02-04,True,10,8
+164|US,164,Warhammer - Layton Plaza,Greenfield,US,15,2025-02-11,True,11,6
+410|US,410,Warhammer - Los Gatos,Los Gatos,US,10,2025-01-27,True,6,5
+262|US,262,Warhammer - Mallard Point,Charlotte,US,0,,False,0,0
+415|US,415,Warhammer - Manhattan Beach,Manhattan Beach,US,12,2025-01-12,True,6,6
+1485|US,1485,Warhammer - Medford,Medford,US,12,2025-06-02,True,12,9
+439|US,439,Warhammer - Midland,Midland,US,1,2025-11-04,True,1,2
+408|US,408,Warhammer - Modesto,Modesto,US,7,2025-01-06,True,2,8
+212|US,212,Warhammer - Morningside Plaza,Fullerton,US,0,,False,0,0
+293|US,293,Warhammer - Mountain Marketplace,Pasadena,US,11,2025-01-05,True,5,4
+425|US,425,Warhammer - Murrieta,Murrieta,US,5,2025-01-09,True,3,7
+402|US,402,Warhammer - Naperville,Naperville,US,10,2025-01-22,True,3,9
+418|US,418,Warhammer - Naples,Naples,US,8,2025-01-02,True,3,4
+251|US,251,Warhammer - North Heights Plaza,Huber Heights,US,10,2025-01-20,True,6,10
+273|US,273,Warhammer - Northwoods Center,Wesley Chapel,US,0,,False,0,0
+209|US,209,Warhammer - Oakbrook Plaza,Thousand Oaks,US,0,,False,0,0
+426|US,426,Warhammer - Oceanside,Oceanside,US,3,2025-08-11,True,3,5
+1478|US,1478,Warhammer - Olde Town at Berwick,Savannah,US,11,2025-01-15,True,5,5
+407|US,407,Warhammer - Palmdale,Palmdale,US,13,2025-01-10,True,6,5
+465|US,465,Warhammer - Paoli,Paoli,US,11,2025-02-03,True,8,3
+446|US,446,Warhammer - Peachtree,Peachtree City,US,5,2025-03-21,True,4,6
+263|US,263,Warhammer - Pender Village,Fairfax,US,19,2025-01-04,True,7,21
+429|US,429,Warhammer - Petaluma,Petaluma,US,7,2025-02-09,True,4,4
+1231|US,1231,Warhammer - Pinecrest Pointe,Raleigh,US,15,2025-01-02,True,7,10
+288|US,288,Warhammer - Plainview,Plainview,US,20,2025-01-01,True,12,5
+1203|US,1203,Warhammer - Portola Plaza,Mission Viejo,US,8,2025-05-10,True,4,4
+GW493|US,GW493,Warhammer - Potomac Festival,Woodbridge,US,0,2026-05-15,False,0,20
+406|US,406,Warhammer - Powell,Powell,US,35,2025-02-08,True,18,5
+204|US,204,Warhammer - Prairie Ridge,Pleasant Prairie,US,4,2025-04-11,True,2,3
+437|US,437,Warhammer - Prescott,Prescott,US,5,2025-01-30,True,1,5
+GW1499|US,GW1499,Warhammer - Provo - The Festival,Orem,US,0,,False,0,0
+1238|US,1238,Warhammer - Quail Spring Village,Oklahoma City,US,19,2025-01-04,True,8,9
+498|US,498,Warhammer - Rancho Cucamonga,Rancho Cucamonga,US,0,2026-10-17,False,0,6
+482|US,482,Warhammer - Rapid City,Rapid City,US,10,2025-03-10,True,4,1
+169|US,169,Warhammer - Red Top Plaza,Libertyville,US,5,2025-01-26,True,1,9
+1491|US,1491,Warhammer - Redlands,Redlands,US,6,2025-10-29,True,3,12
+287|US,287,Warhammer - Richmond,Richmond,US,22,2025-01-28,True,9,1
+413|US,413,Warhammer - Rio Rancho,Rio Rancho,US,13,2025-01-08,True,5,4
+430|US,430,Warhammer - Riverside,Riverside,US,15,2025-01-12,True,4,3
+GW477|US,GW477,Warhammer - Rockford,Rockford,US,25,2025-02-13,True,18,8
+196|US,196,Warhammer - Royal Oaks,Houston,US,0,,False,0,0
+505|US,505,Warhammer - Saginaw TX,Saginaw,US,0,,False,0,0
+495|US,495,Warhammer - Saint Anthony,Saint Anthony,US,0,2026-03-28,False,0,15
+443|US,443,Warhammer - Saint Augustine,St. Augustine,US,6,2025-03-16,True,4,7
+449|US,449,Warhammer - Sarasota,Sarasota,US,7,2025-01-15,True,3,4
+257|US,257,Warhammer - Shoppes at Woodruff,Greenville,US,15,2025-01-14,True,5,3
+440|US,440,Warhammer - Shreveport,Shreveport,US,5,2025-01-09,True,3,9
+236|US,236,Warhammer - Silas Creek Crossing,Winston - Salem,US,14,2025-02-08,True,6,10
+432|US,432,Warhammer - Sioux Falls,Sioux Falls,US,4,2025-05-28,True,3,5
+497|US,497,Warhammer - South Bend,South Bend,US,0,2026-04-11,False,0,5
+434|US,434,Warhammer - Spring,Spring,US,0,,False,0,0
+459|US,459,Warhammer - Springfield,Springfield,US,26,2025-01-09,True,13,30
+1486|US,1486,"Warhammer - Springfield, IL",Springfield,US,28,2025-06-06,True,23,4
+225|US,225,Warhammer - Square One Denver,Glendale,US,21,2025-01-04,True,13,14
+414|US,414,Warhammer - Stamford,Stamford,US,9,2025-05-14,True,5,6
+253|US,253,Warhammer - Stony Brook East,Louisville,US,23,2025-01-06,True,12,11
+171|US,171,Warhammer - Tacoma Place,Tacoma,US,13,2025-01-14,True,5,7
+GW462|US,GW462,Warhammer - Tallahassee,Tallahassee,US,31,2025-01-10,True,19,8
+281|US,281,Warhammer - The District,South Jordan,US,0,,False,0,0
+271|US,271,Warhammer - The Summit,Reno,US,0,,False,0,0
+235|US,235,Warhammer - Tower Center,Springfield,US,6,2025-01-24,True,4,5
+453|US,453,Warhammer - Tulsa,Bixby,US,21,2025-01-04,True,7,5
+268|US,268,Warhammer - Turkey Creek,Knoxville,US,36,2025-01-03,True,16,6
+GW480|US,GW480,"Warhammer - Tyler, TX",Tyler,US,20,2025-01-19,True,7,9
+208|US,208,Warhammer - Union Landing,Union City,US,9,2025-01-14,True,6,6
+GW292|US,GW292,Warhammer - University Commons,Round Rock,US,17,2025-01-08,True,7,12
+214|US,214,Warhammer - Ventura Village,Ventura,US,6,2025-01-07,True,1,1
+207|US,207,Warhammer - Village Center,Katy,US,0,,False,0,0
+GW476|US,GW476,Warhammer - Voorhees,Voorhees,US,18,2025-03-22,True,11,7
+483|US,483,Warhammer - Waco,Waco,US,23,2025-01-18,True,11,6
+507|US,507,"Warhammer - Warminster, PA",Warminster,US,0,2026-11-15,False,0,1
+411|US,411,Warhammer - Webster,Webster,US,19,2025-03-07,True,11,18
+442|US,442,Warhammer - West Bend,West Bend,US,6,2025-01-17,True,3,3
+264|US,264,Warhammer - West Hartford,West Hartford,US,7,2025-01-02,True,2,6
+272|US,272,Warhammer - Westbury Square,Huntsville,US,0,,False,0,0
+249|US,249,Warhammer - Westwood Plaza,Omaha,US,0,,False,0,0
+460|US,460,Warhammer - Wichita,Wichita,US,29,2025-03-06,True,9,4
+227|US,227,Warhammer - Willow Lake East,Indianapolis,US,20,2025-01-02,True,9,11
+299|US,299,Warhammer - Wilmington,Wilmington,US,11,2025-04-17,True,6,0
+420|US,420,"Warhammer - Winchester, VA",Winchester,US,11,2025-01-18,True,4,6
+270|US,270,Warhammer - Winter Park,Winter Park,US,27,2025-01-02,True,12,14
+1492|US,1492,Warhammer - Yakima,Yakima,US,3,2025-12-06,True,0,4
+258|US,258,Warhammer Brodie Oaks Shopping Ctr,Austin,US,20,2025-01-13,True,13,7
+469|US,469,Warhammer Casper,Casper,US,8,2025-03-01,True,3,2
+GW468|US,GW468,Warhammer Corona,Corona,US,8,2025-01-06,True,4,4
+246|US,246,Warhammer Hilltop East Shopping Ctr,Virginia Beach,US,26,2025-01-04,True,9,8
+504|US,504,Warhammer Johnson CIty,Johnson City,US,0,2026-07-21,False,0,18
+GW463|US,GW463,Warhammer Mendenhall Commons,Memphis,US,15,2025-01-02,True,7,5
+501|US,501,Warhammer Missoula,Missoula,US,0,2026-05-23,False,0,9
+250|US,250,Warhammer Plaza Rancho Penasquitos,San Diego,US,16,2025-03-26,True,8,3
+226|US,226,Warhammer Scottsdale Towne Center,Scottsdale,US,15,2025-02-07,True,7,4
+454|US,454,Warhammer Spokane,Spokane,US,9,2025-03-19,True,6,4
+451|US,451,Warhammer Store and Cafe Los Angeles,Monrovia,US,38,2025-01-25,True,16,17
+278|US,278,Warhammer – Mt Pleasant,Mt. Pleasant,US,11,2025-01-07,True,8,9
+472|US,472,Warhammer- Erie,Erie,US,9,2025-01-06,True,5,6
+447|US,447,Warhammer-Lincoln-01,Lincoln,US,7,2025-01-15,True,4,3
+1488|US,1488,"Warhammer: Mansfield, TX",Mansfield,US,19,2025-03-07,True,10,7

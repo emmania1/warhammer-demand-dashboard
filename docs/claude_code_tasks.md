@@ -90,18 +90,30 @@ Boxes: main Armageddon box (GBP 185 list, launched 20 Jun 2026) and Kill Team: A
 ## Task 6: Extra signals via Apify and Keepa (added 8 Dec by Claude chat)
 Needs APIFY_TOKEN: Emma adds it to .env and as a GitHub repo secret. Apify free plan = $5/month credit;
 report the cost of each run and stop if a run would go over $1.
-- [ ] Google reviews for all GW-owned stores, weekly. Store list: config/gw_stores_for_google_reviews.csv (610 stores,
+- [x] Google reviews for all GW-owned stores, weekly. Store list: config/gw_stores_for_google_reviews.csv (610 stores,
       built from the store finder). Actor: kaix/google-maps-reviews-scraper (~$0.04 per 1,000 reviews). Input per store:
       https://www.google.com/maps/search/<store name>/@<lat>,<lng>,17z ; sort newest; first run reviewsNewerThan 2025-01-01,
       then weekly only new reviews. A 60-store test (Apify dataset Otti49XUOoZ1LOLiJ) matched 57/60 stores correctly.
       Output: data/jan12/google_reviews_monthly_by_store.csv (place_id, store, country, month, reviews) and same-store
       Jun-Nov 2026 vs Jun-Nov 2025 by country. Flag stores with zero reviews in 2025 (new or moved) and exclude them
       from same-store.
-- [ ] GW job postings, weekly snapshot of https://jobs.games-workshop.com/search-and-apply (plain HTTP, no Apify needed).
+      **Result (baseline 8 Dec, 4 Apify runs, $0.79 total: US $0.21, UK+IE $0.22, Europe $0.24, AsiaPac+CA $0.12):**
+      16,320 reviews since Jan 2025 matched to 534/610 stores (exact match with the 60-store test). Same-store (508 stores
+      with 2025 reviews) Jun-Nov 2026 vs 2025: +6% overall; US +0.5%, UK +4%, DE +4%, FR +12%, JP +35%, CA +32%, AU -6%.
+      Gaps: reviews track footfall loosely, not sales; 76 stores not found on Google Maps by the search; 2 non-GW places
+      dropped (a Japanese mall, a US shop); store ids repeat across countries so stores are keyed id+country.
+      Weekly step on (GREVIEWS_ENABLED, ~$0.25/week).
+- [x] GW job postings, weekly snapshot of https://jobs.games-workshop.com/search-and-apply (plain HTTP, no Apify needed).
       Save title, location, country, closing date; dedupe same job posted in two languages. Baseline from 8 Dec is in
       Emma's Desktop folder "GAW job postings". Output: data/jan12/gw_jobs_weekly.csv + list of new and closed postings.
+      **Result:** scripts/fetch_gw_jobs.py; 8 Dec: 41 listings, 34 unique roles (matches Emma's baseline): retail stores 14,
+      trade sales 7, design 5, marketing 5, manufacturing 2, support 1; UK 14, Spain 6, US 4, Japan 4, Germany 3, China 2,
+      Canada 1. New/closed roles in gw_jobs_changes.csv from next week. Weekly step on (JOBS_ENABLED, 1 request).
 - [ ] Amazon review counts from Keepa (no Apify): review-count history (COUNT_REVIEWS) for the Armageddon boxes, Kill Team,
       and the 42-product basket on .com and .co.uk, Jun 2025 to now. New reviews per week is a sales-volume proxy.
       Output: data/jan12/amazon_review_counts_weekly.csv.
-- [ ] Rerun the Meta Ad Library pull weekly for the Warhammer page (page ID 230219510706368) with
+- [x] Rerun the Meta Ad Library pull weekly for the Warhammer page (page ID 230219510706368) with
       apify/facebook-ads-scraper, active + inactive, since 2026-06-01. Baseline in "GAW Apify data" (69 ads on 8 Dec).
+      **Result:** scripts/fetch_meta_ads.py; weekly step on (META_ADS_ENABLED, Emma accepted that facebook.com robots.txt
+      disallows crawling). 69 ads since 1 Jun ($0.40); 52 started Oct-Dec vs 3-4/month in summer; 21 active on 8 Dec
+      (12 Christmas gifting, 9 Warhammer Academy). Weekly runs pull only the last 3 weeks. Gap: Meta shows no spend/reach.
