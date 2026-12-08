@@ -136,11 +136,11 @@ def armageddon():
 # the best-selling matches by current rank. Selection is by today's rank, so the basket leans to products
 # that are selling now (survivor bias) — read the weekly series for direction.
 BASKET = [  # (group, search term, how many, title must match, title must not match)
-    ("starter set", "Warhammer 40,000 starter set", 3, r"(?i)(starter|introductory|recruit|command|elite|ultimate).*set|set.*(starter|introductory)", r"(?i)paint|kill team|age of sigmar"),
+    ("starter set", "Warhammer 40,000 starter set", 3, r"(?i)(starter|introductory|recruit|command|elite|ultimate).*set|set.*(starter|introductory)", r"(?i)paint|kill team|age of sigmar|horus heresy|underworlds|tool|clipper"),
     ("combat patrol", "Warhammer 40,000 Combat Patrol", 10, r"(?i)combat patrol", r"(?i)age of sigmar|spearhead"),
-    ("paint", "Citadel paint", 10, r"(?i)citadel|paint|base|layer|shade|contrast", r"(?i)\bset\b|brush|spray|primer|case|mega"),
-    ("codex", "Warhammer 40,000 Codex Space Marines", 1, r"(?i)codex.*space marines|space marines.*codex", r"(?i)supplement|blood angels|dark angels|space wolves|black templars|chaos|grey knights"),
-    ("codex", "Warhammer 40,000 Codex Orks", 1, r"(?i)codex.*orks|orks.*codex", r"(?i)xxxx"),
+    ("paint", "Citadel paint", 10, r"(?i)\b(base|layer|shade|contrast|technical|dry)\b", r"(?i)\bset\b|brush|spray|primer|case|mega|handle|tools?\b"),
+    ("codex", "Warhammer 40,000 Codex Space Marines", 1, r"(?i)codex.*space marines|space marines.*codex", r"(?i)supplement|blood angels|dark angels|space wolves|black templars|chaos|grey knights|v\.9|9th"),
+    ("codex", "Warhammer 40,000 Codex Orks", 1, r"(?i)codex\W+orks\b|\borks\W+codex", r"(?i)v\.9|9th|chaos|space marines"),
 ]
 GW_BRANDS = ("games workshop", "citadel", "warhammer")
 
@@ -212,8 +212,15 @@ def basket():
         days_with_rank=("best_seller_rank", lambda x: int(x.notna().sum()))).reset_index()
     w.to_csv(OUT / "online_amazon_basket_bsr_weekly.csv", index=False)
     # basket index: median rank across products with a rank that week, and how many sit in the hobby top 100
+    # Each product's rank vs its own June base (same product, same category), so products whose rank starts
+    # later or sits in another Amazon category don't shift the index. <1 = selling better than in June.
+    base = w[w["week_start"] < "2026-07-01"].groupby(["marketplace", "asin"])["best_seller_rank"].median().rename("june_rank")
+    w = w.join(base, on=["marketplace", "asin"])
+    w["rank_vs_june"] = w["best_seller_rank"] / w["june_rank"]
     idx = w.groupby(["marketplace", "week_start"]).agg(
         products_ranked=("best_seller_rank", lambda x: int(x.notna().sum())),
+        products_in_index=("rank_vs_june", lambda x: int(x.notna().sum())),
+        median_rank_vs_june=("rank_vs_june", "median"),
         median_bsr=("best_seller_rank", "median"),
         basket_items_in_hobby_top100=("sub_category_rank", lambda x: int((x <= 100).sum()))).reset_index()
     idx.to_csv(OUT / "online_amazon_basket_weekly_index.csv", index=False)
