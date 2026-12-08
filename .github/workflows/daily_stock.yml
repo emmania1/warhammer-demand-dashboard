@@ -187,10 +187,20 @@ jobs:
           step=$(echo "$jobs" | jq -r '[.jobs[] | select(.conclusion=="failure")][0].steps[]? | select(.conclusion=="failure") | .name' | head -1)
           errors=""
           if [ -n "$job_id" ]; then
-            errors=$(gh api "repos/$repo/actions/jobs/$job_id/logs" 2>/dev/null \
-              | sed -E 's/^[0-9T:.-]+Z //' \
-              | grep -E '##\[error\]|remote: error|^Traceback|Error:|error: ' \
-              | grep -v 'echo "::error' | sed -E 's/##\[error\]//' | head -15 | cut -c1-300)
+            # 1) error annotations on the failed job (available as soon as it ends)
+            errors=$(gh api "repos/$repo/check-runs/$job_id/annotations" \
+                       -q '.[] | select(.annotation_level=="failure") | .message' 2>&1 \
+                     | grep -v 'Process completed with exit code' | head -15 | cut -c1-300 || true)
+            # 2) else error lines from the job log (can take a minute to become available)
+            for i in 1 2 3 4 5 6; do
+              [ -n "$errors" ] && break
+              errors=$(gh api "repos/$repo/actions/jobs/$job_id/logs" 2>/dev/null \
+                | sed -E 's/^[0-9T:.-]+Z //' \
+                | grep -E '##\[error\]|remote: error|^Traceback|Error:|error: ' \
+                | grep -v -e 'echo "::error' -e 'Process completed with exit code' \
+                | sed -E 's/##\[error\]//' | head -15 | cut -c1-300 || true)
+              [ -z "$errors" ] && sleep 10
+            done
           fi
           [ -z "$errors" ] && errors="(no error lines found in the log — open the run)"
           text=$(printf '*Warhammer daily run FAILED* — %s (%s)\n*Job:* %s\n*Step:* %s\n*Error:*\n```%s```\n<%s|Open the run>' \
