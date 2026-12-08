@@ -50,23 +50,36 @@ Boxes: main Armageddon box (GBP 185 list, launched 20 Jun 2026) and Kill Team: A
       **Result:** armageddon_amazon_daily.csv / _weekly.csv + armageddon_amazon.png. Amazon itself never sold
       either box; all 3rd-party. .com main box ~USD 249 (-15% vs 295) since launch, ~38 offers; .co.uk -11% to +5%
       vs GBP 185, ~10 offers. Gaps: Keepa has no BSR 12 Jun-18 Nov; US rank is in Arts, Crafts & Sewing, not Toys.
-- [ ] eBay (ebay.co.uk, ebay.com): Sold items, condition New. Weekly count of sealed boxes sold
+- [x] eBay (ebay.co.uk, ebay.com): Sold items, condition New. Weekly count of sealed boxes sold
       and median sold price vs list since launch. If scraping is blocked, say so; Emma can export
       from Terapeak instead.
-      **Blocked:** ebay robots.txt disallows /sch/ (search/sold listings), so not scraped. Need a Terapeak export
-      (Sold, New, 20 Jun-now, .co.uk + .com, "Warhammer 40,000 Armageddon").
+      **Result (from Emma's export; eBay robots.txt blocks automated search):** armageddon_ebay_weekly.csv; eBay panels in
+      armageddon_amazon.png. Launch box: UK 134 sold since 17 Aug, median GBP 161 (-13% vs 185), 5-14/week;
+      US 83 since 1 Sep, median USD 225 (-24% vs 295). Kill Team pre-sales from 29 Nov: UK 33, median GBP 157 (+5%);
+      US 33, USD 230 (-4%). Gaps: no history before mid-Aug; counts are listings, not units; US drops UK-located sellers.
 - Output: data/jan12/armageddon_*.csv + one chart (price vs list, BSR, eBay median) 20 Jun to now.
 
 ## Task 5b: Online traffic and Amazon basket
-- [ ] Traffic: warhammer.com monthly visits by country (UK, US, DE, AU, JP), Jun-Nov 2026 vs
+- [x] Traffic: warhammer.com monthly visits by country (UK, US, DE, AU, JP), Jun-Nov 2026 vs
       Jun-Nov 2025, then weekly through Dec. Source: Semrush (Emma has access; she may need to
       export manually). Label Semrush numbers as estimates.
-- [ ] Amazon basket (Keepa): ~30 GW ASINs on .com and .co.uk: 3 starter sets, top 10 Combat Patrol
+      **Result (Semrush estimates, Emma's export):** online_visits_by_country.csv, online_visits_yoy.csv. Jun-Nov 2026 vs 2025:
+      warhammer.com WW -24%, US -32%, UK -38%, DE -9%, FR -10%, AU -4%, CA +11%. But warhammer-community.com +27%, so the two
+      sites together are -3%: news traffic is moving sites, so read warhammer.com alone with care. Gaps: no Japan in the
+      export; monthly only (weekly through Dec not exported); Dec 2026 is partial.
+- [x] Amazon basket (Keepa): ~30 GW ASINs on .com and .co.uk: 3 starter sets, top 10 Combat Patrol
       boxes, top 10 paints, Space Marines and Orks codexes. Weekly Best Seller Rank since June.
       Reuse ASINs already in scripts/fetch_keepa_stock.py where they fit.
+      **Result:** 42 ASINs (24 .co.uk, 18 .com; .com found only 3 single paints). Index = each product's rank vs its own
+      June rank, median. .co.uk flat Jun-Sep, then ~1.6-2.0x worse Oct-Dec; .com ~1.3-1.4x worse. Gaps: BSR is relative to
+      the whole category, so Q4 toy demand pushes GW ranks down (not a GW fall by itself); .com index has only 6 products with
+      June ranks; US ranks sit in Arts, Crafts & Sewing; .com SM codex is an old Books listing.
 - [ ] Weekly count of GW items in Amazon Toys & Games "Hobby and Tabletop" top 100.
+      **Partial:** history only for basket items (UK: 4-9 in the Tabletop top 100 Jun-Sep, 1 since mid-Nov; US 0-1).
+      Keepa keeps no history of the full top-100 list; a weekly snapshot (~50 tokens/market) is a new recurring job: needs Emma's OK.
 - Caveat for write-up: Amazon is a small share of GW sales; direction signal, not revenue proxy.
 - Output: data/jan12/online_*.csv + one chart: visits YoY by country, Trends, basket BSR.
+  Chart: data/jan12/online_trends_basket.png. Trends stand-in: "Warhammer" Jun-Nov 2026 vs 2025 avg WW +17%, US +24%.
 
 ## Housekeeping
 - [x] Split data/indie_paint_panel_daily.csv.gz by month so the repo stops growing ~12 MB/day.
