@@ -7,7 +7,7 @@ and Vallejo (Game Color, Xpress Color, Model Color) — at the stores that publi
 unit counts. No network requests; reads data/ only; runs daily after the fetchers.
 
 Inputs
-  data/indie_paint_panel_daily.csv.gz   daily counts at the 10 daily-count stores
+  data/indie_paint_panel_daily/ (by day) daily counts at the 10 daily-count stores
                                       (exact counts only; capped "10+" counts ignored)
   data/page_qty_weekly.csv           product-page counts at the 30 weekly stores
   data/rival_paint_qty.csv.gz         Army Painter / Vallejo counts (fetch_rival_paint_qty.py)
@@ -30,10 +30,11 @@ Output: data/paint_scoreboard_store_week.csv, data/paint_scoreboard.csv
 
 from pathlib import Path
 import pandas as pd
+import panel_daily
 
 ROOT = Path(__file__).parent.parent
 D = ROOT / "data"
-PANEL, PAGES, RIVAL = D / "indie_paint_panel_daily.csv.gz", D / "page_qty_weekly.csv", D / "rival_paint_qty.csv.gz"
+PANEL, PAGES, RIVAL = None, D / "page_qty_weekly.csv", D / "rival_paint_qty.csv.gz"
 OUT_STORE, OUT = D / "paint_scoreboard_store_week.csv", D / "paint_scoreboard.csv"
 MAX_GAP_DAYS = 10
 
@@ -48,8 +49,8 @@ COLS = ["iso_week", "week_start", "brand", "stores", "paints_per_store", "units_
 
 def observations() -> pd.DataFrame:
     frames = []
-    if PANEL.exists():
-        p = pd.read_csv(PANEL, dtype=str, keep_default_na=False)
+    if panel_daily.exists():
+        p = panel_daily.read()
         p = p[(p["qty"] != "") & (p["qty_is_floor"] != "true")]
         frames.append(p[["date", "store_id", "country", "paint", "line", "qty", "on_order"]])
     if PAGES.exists():

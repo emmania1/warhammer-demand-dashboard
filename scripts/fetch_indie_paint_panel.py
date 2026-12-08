@@ -27,7 +27,7 @@ deliveries, NOT a sample of all GW stockists — panel stores are online-active 
 skew UK/Canada.
 
 Output:
-  data/indie_paint_panel_daily.csv.gz  one row per (date, store, paint)
+  data/indie_paint_panel_daily/YYYY-MM/YYYY-MM-DD.csv.gz  one row per (date, store, paint), one file per day
   data/indie_paint_panel_summary.csv   one row per (date, store, line)
   data/indie_paint_panel_runs.csv      one row per (date, store): status, counts
   data/indie_paint_panel_unmatched.csv latest run's unmatched titles (for QA)
@@ -43,7 +43,8 @@ import pandas as pd
 ROOT        = Path(__file__).parent.parent
 CONFIG      = ROOT / "config" / "indie_paint_panel.csv"
 GW_PAINTS   = ROOT / "data" / "gw_paint_stock_daily.csv"
-OUT_DAILY   = ROOT / "data" / "indie_paint_panel_daily.csv.gz"   # gzipped: the plain CSV passed GitHub's 100 MB limit (Nov 2026)
+sys.path.insert(0, str(Path(__file__).parent))
+import panel_daily   # daily rows: data/indie_paint_panel_daily/YYYY-MM/YYYY-MM-DD.csv.gz (one file per day)
 OUT_SUMMARY = ROOT / "data" / "indie_paint_panel_summary.csv"
 OUT_RUNS    = ROOT / "data" / "indie_paint_panel_runs.csv"
 OUT_UNMATCH = ROOT / "data" / "indie_paint_panel_unmatched.csv"
@@ -613,7 +614,7 @@ def main():
 
     daily = pd.DataFrame(rows)
     if not daily.empty:
-        upsert(OUT_DAILY, daily, ["date", "store_id", "paint"])
+        panel_daily.write(daily)
         summ = (daily.groupby(["date", "store_id", "country", "line"])
                 .agg(listed=("paint", "size"),
                      available=("available_online", lambda x: int((x == "true").sum())),
@@ -625,12 +626,12 @@ def main():
                      on_order_sum=("on_order", lambda x: int(pd.to_numeric(x, errors="coerce").fillna(0).sum())))
                 .reset_index())
         upsert(OUT_SUMMARY, summ, ["date", "store_id", "line"])
-        build_qty_series(pd.read_csv(OUT_DAILY, dtype=str, keep_default_na=False))
+        build_qty_series(panel_daily.read())
     upsert(OUT_RUNS, pd.DataFrame(runs), ["date", "store_id"])
     pd.DataFrame(unmatched, columns=["date", "store_id", "title"]).to_csv(OUT_UNMATCH, index=False)
 
     ok = sum(r["status"] == "ok" for r in runs)
-    print(f"\n✓ {ok}/{len(runs)} stores ok · {len(daily)} paint rows → {OUT_DAILY.relative_to(ROOT)}")
+    print(f"\n✓ {ok}/{len(runs)} stores ok · {len(daily)} paint rows → {panel_daily.DIR.relative_to(ROOT)}/")
     print(f"✓ {len(unmatched)} unmatched Base/Layer/Tone Pro-looking titles → {OUT_UNMATCH.relative_to(ROOT)}")
 
 

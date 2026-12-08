@@ -5,7 +5,7 @@ Turns the store-level unit counts into Tone Pro delivery, pack-size and reorder
 estimates. No network requests — reads data/ only; runs daily after the fetchers.
 
 Inputs
-  data/indie_paint_panel_daily.csv.gz   daily counts at the 10 daily-count stores
+  data/indie_paint_panel_daily/ (by day) daily counts at the 10 daily-count stores
                                       (exact counts only; "10+" floors ignored)
   data/page_qty_weekly.csv           product-page counts at 30 stores (weekly,
                                       daily subset during the launch window)
@@ -38,10 +38,11 @@ returns or corrections; weekly reads net restocks against sales.
 
 from pathlib import Path
 import pandas as pd
+import panel_daily
 
 ROOT = Path(__file__).parent.parent
 D = ROOT / "data"
-PANEL, PAGES, SF_COUNTRY = D / "indie_paint_panel_daily.csv.gz", D / "page_qty_weekly.csv", D / "gw_storefinder_country.csv"
+PANEL, PAGES, SF_COUNTRY = None, D / "page_qty_weekly.csv", D / "gw_storefinder_country.csv"
 OUT_REC, OUT_PACK = D / "tone_pro_receipts.csv", D / "tone_pro_pack_test.csv"
 OUT_EST, OUT_REORD = D / "tone_pro_units_estimate.csv", D / "tone_pro_reorders.csv"
 OUT_SELL = D / "tone_pro_sellthrough.csv"
@@ -59,8 +60,8 @@ EST_COLS = ["country", "pro_label_stores", "pack_basis", "pots_per_paint_low", "
 
 def observations() -> pd.DataFrame:
     frames = []
-    if PANEL.exists():
-        p = pd.read_csv(PANEL, dtype=str, keep_default_na=False)
+    if panel_daily.exists():
+        p = panel_daily.read()
         p = p[(p["qty"] != "") & (p.get("qty_is_floor", "") != "true")]
         frames.append(p[["date", "store_id", "country", "paint", "line", "qty", "status"]].assign(source="panel",
                       on_order=p.get("on_order", "")))

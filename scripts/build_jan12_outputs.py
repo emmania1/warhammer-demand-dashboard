@@ -27,6 +27,7 @@ Outputs (data/jan12/):
 from pathlib import Path
 import numpy as np
 import pandas as pd
+import panel_daily
 
 ROOT = Path(__file__).parent.parent
 D, OUT = ROOT / "data", ROOT / "data" / "jan12"
@@ -52,7 +53,7 @@ def iso_week(s):
 # ── Load count observations ──────────────────────────────────────────────────
 
 def load_obs():
-    p = pd.read_csv(D / "indie_paint_panel_daily.csv.gz", dtype=str, keep_default_na=False)
+    p = panel_daily.read()
     p = p[(p["qty"] != "") & (p["qty_is_floor"] != "true") & p["line"].isin(GRP)]
     p = p.assign(source="daily listing",
                  pos=pd.to_numeric(p["qty"], errors="coerce") + pd.to_numeric(p["on_order"].replace("", "0"), errors="coerce").fillna(0))
@@ -208,8 +209,7 @@ def main():
     rate.sort_values(["line", "store_id"]).to_csv(OUT / "b_selldown_rates.csv", index=False)
 
     # c) sold-out Tone Pro paints (delisted, or shown at 0 / sold out), every panel store
-    p = pd.read_csv(D / "indie_paint_panel_daily.csv.gz", dtype=str, keep_default_na=False,
-                    usecols=["date", "store_id", "country", "line", "paint", "status", "qty"])
+    p = panel_daily.read(usecols=["date", "store_id", "country", "line", "paint", "status", "qty"])
     tp = p[p["line"] == "Tone Pro"]
     ran = p.groupby(["store_id", "date"]).size()                       # store answered that day (any line)
     rows = []
