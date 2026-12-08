@@ -1,0 +1,53 @@
+store_id,grp,source,reads,paints,share_changed,rises,falls,included,reason
+401_games,Citadel Base/Layer,product page,14,2,0.143,0,2,True,counts move
+401_games,Tone Pro,product page,70,10,0.0,0,0,False,static: counts change on 0.0% of reads
+accidentally_cool_games,Citadel Base/Layer,product page,7,1,0.0,0,0,False,static: counts change on 0.0% of reads
+armada_games,Citadel Base/Layer,product page,14,2,0.071,1,0,True,counts move
+armada_games,Tone Pro,product page,62,10,0.048,1,2,True,counts move
+battle_city_games,Citadel Base/Layer,daily listing,1782,99,0.0,0,0,False,static: Base/Layer counts change on 0.1% of reads
+bd_cosmos,Citadel Base/Layer,product page,14,2,0.0,0,0,False,static: counts change on 0.0% of reads
+bd_cosmos,Tone Pro,product page,70,10,0.0,0,0,False,static: counts change on 0.0% of reads
+beanie_games,Citadel Base/Layer,daily listing,2388,138,0.039,10,82,True,counts move
+black_knight_games,Citadel Base/Layer,product page,14,2,0.0,0,0,False,static: counts change on 0.0% of reads
+boutique_fdb,Citadel Base/Layer,product page,21,9,0.0,0,0,False,static: counts change on 0.0% of reads
+boutique_fdb,Tone Pro,product page,95,30,0.042,0,4,True,counts move
+collector_store_llc,Citadel Base/Layer,product page,14,2,0.214,1,2,True,counts move
+collector_store_llc,Tone Pro,product page,70,10,0.0,0,0,False,static: counts change on 0.0% of reads
+cosmic_collectables_uk,Citadel Base/Layer,product page,14,2,0.0,0,0,False,static: counts change on 0.0% of reads
+deals_n_dragons,Citadel Base/Layer,product page,22,10,0.0,0,0,False,static: counts change on 0.0% of reads
+deals_n_dragons,Tone Pro,product page,90,30,0.011,0,1,False,static: counts change on 1.1% of reads
+draco_gaming,Citadel Base/Layer,product page,22,10,0.182,2,2,True,counts move
+draco_gaming,Tone Pro,product page,100,30,0.15,1,14,True,counts move
+element_games,Citadel Base/Layer,daily listing,135,18,0.437,2,57,False,capped: shows 10 for anything at or above 10 ('10+')
+element_games,Tone Pro,daily listing,73,23,0.767,2,54,False,capped: shows 10 for anything at or above 10 ('10+')
+event_horizon_hobbies_ca,Citadel Base/Layer,product page,14,2,0.0,0,0,False,static: counts change on 0.0% of reads
+fantasy_forged,Citadel Base/Layer,product page,6,4,0.167,0,1,True,counts move
+firestorm_games,Citadel Base/Layer,daily listing,2643,147,0.157,64,352,True,counts move
+firestorm_games,Tone Pro,daily listing,2697,150,0.245,39,621,True,counts move
+gamers_grove,Citadel Base/Layer,product page,14,2,0.0,0,0,False,static: counts change on 0.0% of reads
+games_a_plunder,Citadel Base/Layer,daily listing,2679,149,0.003,1,6,False,static: Tone Pro sits at 6 per paint; <1% of day-to-day reads change
+games_a_plunder,Tone Pro,daily listing,1650,150,0.0,0,0,False,static: Tone Pro sits at 6 per paint; <1% of day-to-day reads change
+gaming_giant,Citadel Base/Layer,product page,14,2,0.0,0,0,False,static: counts change on 0.0% of reads
+grognard_games,Citadel Base/Layer,product page,14,2,0.214,2,1,True,counts move
+highlander_games,Citadel Base/Layer,product page,14,2,0.071,1,0,True,counts move
+hw_wargames,Citadel Base/Layer,product page,12,5,0.0,0,0,False,static: counts change on 0.0% of reads
+jeux_az_games,Citadel Base/Layer,daily listing,2661,148,0.054,145,0,False,noise: counts of 1–3 flick up and down by 1 every day (as many rises as falls)
+jeux_az_games,Tone Pro,daily listing,2700,150,0.057,150,5,False,noise: counts of 1–3 flick up and down by 1 every day (as many rises as falls)
+kingslayer_games,Citadel Base/Layer,product page,14,2,0.071,0,1,True,counts move
+level_one_game_shop,Citadel Base/Layer,product page,14,2,0.0,0,0,False,static: counts change on 0.0% of reads
+lionheart_hobby,Citadel Base/Layer,product page,14,2,0.0,0,0,False,static: counts change on 0.0% of reads
+lionheart_hobby,Tone Pro,product page,70,10,0.043,0,3,True,counts move
+loaded_dice,Citadel Base/Layer,daily listing,2381,137,0.132,37,277,True,counts move
+loaded_dice,Tone Pro,daily listing,2233,149,0.214,117,360,True,counts move
+nutmeg_games,Citadel Base/Layer,daily listing,2643,147,0.03,0,78,True,counts move
+nutmeg_games,Tone Pro,daily listing,1200,150,0.005,0,6,False,static: counts change on 0.5% of reads
+obsidian_games,Citadel Base/Layer,product page,14,2,0.071,0,1,True,counts move
+pastime_sports_games,Citadel Base/Layer,daily listing,2679,149,0.062,50,116,True,counts move
+taps_games,Citadel Base/Layer,product page,14,2,0.357,1,4,True,counts move
+the_arcanum_sanctorum,Citadel Base/Layer,product page,14,2,0.0,0,0,False,static: counts change on 0.0% of reads
+the_outpost,Citadel Base/Layer,daily listing,2490,147,0.05,9,115,True,counts move
+the_outpost,Tone Pro,daily listing,2082,138,0.159,205,125,True,counts move
+titan_games,Citadel Base/Layer,product page,14,2,0.071,0,1,True,counts move
+travelling_man_uk,Citadel Base/Layer,product page,22,10,0.636,1,13,True,counts move
+travelling_man_uk,Tone Pro,product page,90,30,0.378,3,31,True,counts move
+wandering_adventures,Citadel Base/Layer,product page,22,10,0.045,1,0,True,counts move

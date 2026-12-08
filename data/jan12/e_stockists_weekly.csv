@@ -1,0 +1,29 @@
+iso_week,week_start,source_2026,read_date_2025,indie_stockists_2025,gw_stores_2025,full_pro_range_2025,read_date_2026,indie_stockists_2026,gw_stores_2026,full_pro_range_2026,indie_yoy_pct,gw_yoy_pct
+2026-W23,2026-06-01,no capture (Wayback has none after 2026-04-05; live reads began 2026-10-13),no Wayback capture that week,,,,,,,,,
+2026-W24,2026-06-08,no capture (Wayback has none after 2026-04-05; live reads began 2026-10-13),2025-06-14,6202.0,571.0,0.0,,,,,,
+2026-W25,2026-06-15,no capture (Wayback has none after 2026-04-05; live reads began 2026-10-13),no Wayback capture that week,,,,,,,,,
+2026-W26,2026-06-22,no capture (Wayback has none after 2026-04-05; live reads began 2026-10-13),no Wayback capture that week,,,,,,,,,
+2026-W27,2026-06-29,no capture (Wayback has none after 2026-04-05; live reads began 2026-10-13),no Wayback capture that week,,,,,,,,,
+2026-W28,2026-07-06,no capture (Wayback has none after 2026-04-05; live reads began 2026-10-13),2025-07-07,6286.0,575.0,0.0,,,,,,
+2026-W29,2026-07-13,no capture (Wayback has none after 2026-04-05; live reads began 2026-10-13),2025-07-20,6276.0,573.0,0.0,,,,,,
+2026-W30,2026-07-20,no capture (Wayback has none after 2026-04-05; live reads began 2026-10-13),2025-07-21,6276.0,573.0,0.0,,,,,,
+2026-W31,2026-07-27,no capture (Wayback has none after 2026-04-05; live reads began 2026-10-13),2025-07-28,6313.0,573.0,0.0,,,,,,
+2026-W32,2026-08-03,no capture (Wayback has none after 2026-04-05; live reads began 2026-10-13),2025-08-07,6241.0,574.0,0.0,,,,,,
+2026-W33,2026-08-10,no capture (Wayback has none after 2026-04-05; live reads began 2026-10-13),no Wayback capture that week,,,,,,,,,
+2026-W34,2026-08-17,no capture (Wayback has none after 2026-04-05; live reads began 2026-10-13),no Wayback capture that week,,,,,,,,,
+2026-W35,2026-08-24,no capture (Wayback has none after 2026-04-05; live reads began 2026-10-13),2025-08-30,6342.0,578.0,0.0,,,,,,
+2026-W36,2026-08-31,no capture (Wayback has none after 2026-04-05; live reads began 2026-10-13),no Wayback capture that week,,,,,,,,,
+2026-W37,2026-09-07,no capture (Wayback has none after 2026-04-05; live reads began 2026-10-13),2025-09-13,6437.0,578.0,0.0,,,,,,
+2026-W38,2026-09-14,no capture (Wayback has none after 2026-04-05; live reads began 2026-10-13),2025-09-16,6453.0,578.0,0.0,,,,,,
+2026-W39,2026-09-21,no capture (Wayback has none after 2026-04-05; live reads began 2026-10-13),2025-09-26,6477.0,579.0,0.0,,,,,,
+2026-W40,2026-09-28,no capture (Wayback has none after 2026-04-05; live reads began 2026-10-13),2025-10-04,6442.0,579.0,0.0,,,,,,
+2026-W41,2026-10-05,no capture (Wayback has none after 2026-04-05; live reads began 2026-10-13),2025-10-10,6543.0,580.0,0.0,,,,,,
+2026-W42,2026-10-12,live daily read,2025-10-18,6584.0,581.0,0.0,2026-10-18,8400.0,608.0,3053.0,27.6,4.6
+2026-W43,2026-10-19,live daily read,2025-10-24,6584.0,583.0,0.0,2026-10-25,8396.0,608.0,3057.0,27.5,4.3
+2026-W44,2026-10-26,live daily read,2025-10-29,6626.0,582.0,0.0,2026-11-01,8426.0,614.0,3082.0,27.2,5.5
+2026-W45,2026-11-02,live daily read,2025-11-03,6731.0,581.0,0.0,2026-11-08,8424.0,613.0,3088.0,25.2,5.5
+2026-W46,2026-11-09,recovered from run log,2025-11-12,6783.0,581.0,0.0,2026-11-15,8412.0,613.0,3087.0,24.0,5.5
+2026-W47,2026-11-16,recovered from run log,2025-11-23,6867.0,580.0,0.0,2026-11-22,8526.0,613.0,3091.0,24.2,5.7
+2026-W48,2026-11-23,recovered from run log,2025-11-29,6890.0,578.0,0.0,2026-11-29,8546.0,613.0,3089.0,24.0,6.1
+2026-W49,2026-11-30,recovered from run log,2025-12-01,6890.0,578.0,0.0,2026-12-06,8402.0,616.0,3069.0,21.9,6.6
+2026-W50,2026-12-07,live daily read,no Wayback capture that week,,,,2026-12-08,8402.0,616.0,3069.0,,
