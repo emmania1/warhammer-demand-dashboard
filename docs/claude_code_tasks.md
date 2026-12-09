@@ -276,3 +276,6 @@ UK 456 -> 443 (-3%), US 313 -> 371 (+19%), Jun-Aug +18% in both. Claude chat cou
 - [x] Don't change anything else. This is a recheck only (0 or a few Keepa tokens).
       **Result:** nothing else changed (new script scripts/recheck_amazon_reviews_basket.py, 0 Keepa tokens). The Task 6
       result line above still shows the old numbers; superseded by this recheck.
+- [ ] Follow-up (added after the recheck): also give the same-ASIN Sep-Nov totals without codexes (Amazon re-lists
+      codexes per edition) and the paint total without Nuln Oil (UK 21 -> 80, US 39 -> 81 in the weekly file),
+      since one paint may drive most of the paint rise. Add as columns/rows in amazon_reviews_basket_recheck.csv.
