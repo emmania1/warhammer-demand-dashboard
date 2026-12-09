@@ -215,8 +215,10 @@ def main():
     elif args.all:
         jobs = [(s, "weekly") for _, s in cfg.iterrows()]
     else:
-        jobs = [(s, "weekly" if int(s["weekday"]) == wd else "daily") for _, s in cfg.iterrows()
-                if int(s["weekday"]) == wd or in_window]
+        # daily=true (Task 14 stores): the small daily subset every day, not just in the launch window
+        daily_on = cfg.get("daily", pd.Series("", index=cfg.index)).str.lower() == "true"
+        jobs = [(s, "weekly" if int(s["weekday"]) == wd else "daily") for (_, s), d in zip(cfg.iterrows(), daily_on)
+                if int(s["weekday"]) == wd or in_window or d]
     n_w = sum(1 for _, t in jobs if t == "weekly")
     print(f"Product-page counts — {today} (weekday {wd}{', launch window' if in_window else ''}) — "
           f"{n_w} weekly + {len(jobs) - n_w} daily-subset stores")

@@ -226,16 +226,25 @@ Report which steps you added, their cost (Keepa tokens / Apify $), and anything 
 
 Emma approved this. Cost is about 100 Keepa tokens a day (2 lists × 50) plus a few lookups for new products.
 
-- [ ] In `.github/workflows/daily_stock.yml`, make the "Amazon top-100 snapshot (Keepa)" step run every day instead of
+- [x] In `.github/workflows/daily_stock.yml`, make the "Amazon top-100 snapshot (Keepa)" step run every day instead of
       only when `monday == 'true'`. Leave all the other weekly steps (Armageddon, DoW4, jobs, Google reviews, Meta ads) on Monday.
-- [ ] Keep `data/jan12/online_amazon_top100_snapshots.csv` as one row per product per day, and don't overwrite earlier days.
-- [ ] In `online_amazon_top100_weekly.csv`, give each week the average daily count of GW products in the top 100
+      **Result:** done 9 Dec: the top-100 step runs every day through 12 Jan 2027 (then back to Mondays); Armageddon,
+      Tone Pro, DoW4, jobs, Google reviews, Meta ads stay weekly (Monday, or first run after a missed Monday).
+- [x] Keep `data/jan12/online_amazon_top100_snapshots.csv` as one row per product per day, and don't overwrite earlier days.
+      **Result:** append-only, one row per product per day (200 rows on 9 Dec); daily counts in online_amazon_top100_daily.csv.
+- [x] In `online_amazon_top100_weekly.csv`, give each week the average daily count of GW products in the top 100
       (UK and US separately), plus the best GW rank that week and how many days went into the average.
       Week-on-week comparisons should use those weekly averages.
-- [ ] Keep it running through Jan 12, 2027. Make sure the Keepa wait-for-tokens logic still leaves room for the
+      **Result:** weekly = average daily GW count (UK, US separately), average in top 10, best GW rank, min/max, days
+      used, week-on-week change of the averages. Week of 7 Dec so far (2 days): UK 36.5 (43 on 8 Dec, 30 on 9 Dec), US 25.5.
+- [x] Keep it running through Jan 12, 2027. Make sure the Keepa wait-for-tokens logic still leaves room for the
       Monday steps, so nothing else gets starved.
-- [ ] Report back: confirm the first daily run worked and show the token balance after it.
+      **Result:** the top-100 step runs first in the weekly job; Monday steps (~70 tokens) wait for the bucket to refill
+      (1/min) inside the 210-min timeout, so ~100 + ~70 tokens fit on Mondays. New verify job flags a missing day.
+- [x] Report back: confirm the first daily run worked and show the token balance after it.
 
+      **Result:** first daily cloud run 9 Dec (run 48347246589) succeeded. It waited 54 min for tokens because my local
+      test runs had left the balance at -50; balance after the run: 0 (refills 1/min, ~1,440/day vs ~100 used).
 ## Task 11: Recheck the Amazon basket review counts (added 9 Dec by Claude chat)
 
 The doc quotes your Task 5/6 result: new reviews on the 42-product basket (Armageddon excluded), Sep-Nov 2026 vs 2025,
