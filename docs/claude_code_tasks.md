@@ -282,8 +282,8 @@ UK 456 -> 443 (-3%), US 313 -> 371 (+19%), Jun-Aug +18% in both. Claude chat cou
 
 ## Task 12: Track what Reddit is saying (added 9 Dec by Claude chat)
 
-**ON HOLD: don't start this.** Emma is checking with PLC first whether automated Reddit collection is OK (Reddit's
-terms require an agreement for commercial use, including via archives like Arctic Shift). Wait until this line is removed.
+**Approved 9 Dec:** PLC signed off on automated Reddit collection. Go ahead. Keep it light: Arctic Shift only, polite
+rate (the existing WAIT), counts plus short quotes in the repo, full text in data/private/.
 
 Emma wants Reddit tracked so the dashboard picks up what hobbyists say about Tone Pro, paints and Warhammer
 in general. Right now we only have `scripts/fetch_reddit_intel.py` (top posts 2023-2025, one-off, not in the
@@ -324,3 +324,14 @@ workflow) and `data/reddit_members_weekly.csv` (last row Sep 4, 2026). Nothing t
       reviews" row. Save as data/jan12/google_reviews_themes_stars_yoy.csv, and keep it updating with the weekly run.
       Claude chat already ran this once from data/private on Emma's Mac. Expected: all 4.64 -> 4.62 (9% -> 10% at 1-3 stars),
       out_of_stock 3.76 -> 2.85 (41% -> 55%), tone_pro 2026 4.69 (13 reviews). Confirm you get the same numbers.
+- [ ] **Let our own data pick Reddit search terms (feedback loop):** each Monday, build an "auto" list of extra terms
+      from what our other data flags that week, and search Reddit for them alongside config/reddit_topics.csv:
+      - Amazon: any basket product whose weekly new reviews or sales rank moved a lot vs its own last 8 weeks
+        (e.g. Nuln Oil), and any GW product newly in the top 100.
+      - GW webstore and indie scraper: products that went sold out or came back this week.
+      - Google store review themes: a theme whose weekly count or average stars moved a lot.
+      Save the list to config/reddit_terms_auto.csv (term, source, reason, date added), and keep each term for 8 weeks
+      unless it's flagged again.
+      Reverse direction: list terms that newly show up often on Reddit (product names, "sold out", "price increase")
+      in data/jan12/reddit_suggested_terms.csv for Emma to review. Don't add them to our other trackers automatically.
+
