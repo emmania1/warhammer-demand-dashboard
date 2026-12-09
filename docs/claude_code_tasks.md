@@ -338,6 +338,10 @@ workflow) and `data/reddit_members_weekly.csv` (last row Sep 4, 2026). Nothing t
 
 ## Task 14: Get more indie stores with real stock counts (added 9 Dec by Claude chat)
 
+**TOP PRIORITY (Emma, 9 Dec 10:04):** do the store discovery below before Tasks 12 and 13. Every day a store is added
+earlier is another day of sell-through data before Jan 12. Add stores to the daily run as soon as each is confirmed, and
+don't wait to finish the whole search.
+
 Tone Pro sell-through (Ask 1) rests on only 5-8 stores whose counts actually move (the 17.2% vs 14.4% figure is from
 5 stores). Goal: as many stores as possible with counts that fall as paint sells, before Jan 12. No bot-check
 workarounds, no add-to-cart tricks, no logins; only what each shop shows the public.
