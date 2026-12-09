@@ -1,0 +1,11 @@
+view,grp,stores,paints,units_gone,paint_days,avg_stock,pct_per_week
+original 5,Citadel Base/Layer,5,149.0,1425,8233.0,8.75144436071339,13.8
+original 5,Tone Pro,5,150.0,1434,7944.0,7.80138629698747,16.2
+all 15 moving (audit),Citadel Base/Layer,15,149.0,1728,19307.0,8.199326102979889,7.6
+all 15 moving (audit),Tone Pro,11,150.0,1452,12561.0,5.947078923243604,13.6
+15 minus jeux_az (noise),Citadel Base/Layer,14,149.0,1728,16499.0,9.178858272581245,8.0
+15 minus jeux_az (noise),Tone Pro,10,150.0,1446,9711.0,7.004372062520494,14.9
+15 minus Firestorm,Citadel Base/Layer,14,149.0,1226,16518.0,7.812526997840172,6.7
+15 minus Firestorm,Tone Pro,10,150.0,548,9711.0,4.444711538461538,8.9
+11 of the 15 with both lines (like-for-like),Citadel Base/Layer,11,,1518,13935.0,6.640287769784172,11.5
+11 of the 15 with both lines (like-for-like),Tone Pro,11,,1452,12561.0,5.947078923243604,13.6
