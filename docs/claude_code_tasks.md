@@ -357,8 +357,20 @@ workarounds, no add-to-cart tricks, no logins; only what each shop shows the pub
 ## Task 15: Which stores dropped off the store finder on Dec 2? (quick check, added 9 Dec by Claude chat)
 
 On Dec 2 the store finder lost 144 independents (20 of them tagged Full Pro range) in one day.
-- [ ] Compare the Dec 1 and Dec 2 store-finder snapshots and list the stores that disappeared: name, country, city,
+- [x] Compare the Dec 1 and Dec 2 store-finder snapshots and list the stores that disappeared: name, country, city,
       store type/tags, Full Pro yes/no. Save to data/jan12/storefinder_drop_2026-12-02.csv.
-- [ ] Summarise in 3-4 lines: counts by country and by store type; whether they're clustered (one country, one type,
+      **Result:** the Dec 1 and Dec 2 per-store snapshots don't exist: the daily runs 12 Nov-7 Dec were lost (100 MB
+      push failure) and the run logs printed only totals (recovered_storefinder_daily.csv: indies 8,544 → 8,400, Pro
+      3,089 → 3,069 on Dec 2), not names. Closest exact list: independents in the 11 Nov snapshot and gone in the 8 Dec
+      one = 245 stores, which contain the Dec 2 drop → data/jan12/storefinder_drop_2026-12-02.csv (name, country, city,
+      region, range tag, Full Pro, first seen, back on list). Can't split the 245 by day.
+- [x] Summarise in 3-4 lines: counts by country and by store type; whether they're clustered (one country, one type,
       online-only, etc.); and how many have reappeared on the list since Dec 2 (check every daily snapshot to today).
-- [ ] Facts only. No new scraping needed.
+      **Result:** 245 dropped 11 Nov → 8 Dec: GB 51, FR 44, ES 34, IT 21, DE 18, NL 9, AU 8, CZ 7, BE 6, PL 5, US 4,
+      CA 1, 18 other countries 1-4 each. Range: 174 BSF (20-paint Warhammer Colour tier), P150 31, P210 17, P360 9, no
+      label 14; Full Pro 27 (GB 9, FR 4). Clustered: Europe (231 of 245) and the smallest paint tier (71% BSF); 93 were
+      first listed in Oct 2026, 92 in Jun 2025. Back on the list: totals flat at 8,402 from Dec 3 to Dec 9 (+2 on Dec 3);
+      by name, 5 are listed again on Dec 9 with the same name and city (new map position) and 2 under the same name in
+      another city; 238 not back. Per-day check Dec 3-7 not possible (snapshots lost).
+- [x] Facts only. No new scraping needed.
+      **Result:** no new scraping; from saved snapshots, the change log and the recovered run-log totals.
