@@ -235,3 +235,24 @@ Emma approved this. Cost is about 100 Keepa tokens a day (2 lists × 50) plus a 
 - [ ] Keep it running through Jan 12, 2027. Make sure the Keepa wait-for-tokens logic still leaves room for the
       Monday steps, so nothing else gets starved.
 - [ ] Report back: confirm the first daily run worked and show the token balance after it.
+
+## Task 11: Recheck the Amazon basket review counts (added 9 Dec by Claude chat)
+
+The doc quotes your Task 5/6 result: new reviews on the 42-product basket (Armageddon excluded), Sep-Nov 2026 vs 2025,
+UK 456 -> 443 (-3%), US 313 -> 371 (+19%), Jun-Aug +18% in both. Claude chat could not rebuild these numbers from
+`data/jan12/amazon_review_counts_weekly.csv`:
+- Summing `new_reviews_this_week` by calendar month of week_start gives UK 451 -> 434 (-4%), US 311 -> 318 (+2%);
+  Jun-Aug UK +12%, US +10%.
+- Taking reviews_total at the end of the period minus the start, per ASIN, gives UK 405 -> 423 (+4%), US 271 -> 318 (+17%).
+- The paint and starter-set splits do match (UK paint 196 -> 259, US paint 73 -> 131; starter sets down in both).
+
+- [ ] Pick ONE method and say which one it is. Preferred: per ASIN, reviews_total on the last day of the period minus
+      the last day before it, using Keepa's raw COUNT_REVIEWS history (not the weekly file), with exact month boundaries.
+- [ ] Use the same ASINs in both years. Only count products that have review history covering both periods. Report how
+      many ASINs that is per market, and list any you dropped and why.
+- [ ] Report missing data: per market, how many ASIN-weeks have no review value in each period, and whether a gap
+      straddles a period boundary.
+- [ ] Output: Jun-Aug and Sep-Nov, 2025 vs 2026, UK and US: totals, % change, and the split by group (paint, combat
+      patrol, starter set, codex). Save to data/jan12/amazon_reviews_basket_recheck.csv and explain in 3-4 lines why your
+      earlier numbers differed.
+- [ ] Don't change anything else. This is a recheck only (0 or a few Keepa tokens).
