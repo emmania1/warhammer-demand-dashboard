@@ -239,8 +239,8 @@ Emma approved this. Cost is about 100 Keepa tokens a day (2 lists × 50) plus a 
       used, week-on-week change of the averages. Week of 7 Dec so far (2 days): UK 36.5 (43 on 8 Dec, 30 on 9 Dec), US 25.5.
 - [x] Keep it running through Jan 12, 2027. Make sure the Keepa wait-for-tokens logic still leaves room for the
       Monday steps, so nothing else gets starved.
-      **Result:** the top-100 step runs first in the weekly job; Monday steps (~70 tokens) wait for the bucket to refill
-      (1/min) inside the 210-min timeout, so ~100 + ~70 tokens fit on Mondays. New verify job flags a missing day.
+      **Result:** the top-100 step runs first in the weekly job; Monday steps (~46 tokens: Armageddon ~26, Tone Pro ~20) wait for the bucket to refill
+      (1/min) inside the 210-min timeout, so ~100 + ~46 tokens fit on Mondays. New verify job flags a missing day.
 - [x] Report back: confirm the first daily run worked and show the token balance after it.
 
       **Result:** first daily cloud run 9 Dec (run 48347246589) succeeded. It waited 54 min for tokens because my local
