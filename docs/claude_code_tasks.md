@@ -279,3 +279,26 @@ UK 456 -> 443 (-3%), US 313 -> 371 (+19%), Jun-Aug +18% in both. Claude chat cou
 - [ ] Follow-up (added after the recheck): also give the same-ASIN Sep-Nov totals without codexes (Amazon re-lists
       codexes per edition) and the paint total without Nuln Oil (UK 21 -> 80, US 39 -> 81 in the weekly file),
       since one paint may drive most of the paint rise. Add as columns/rows in amazon_reviews_basket_recheck.csv.
+
+## Task 12: Track what Reddit is saying (added 9 Dec by Claude chat)
+
+Emma wants Reddit tracked so the dashboard picks up what hobbyists say about Tone Pro, paints and Warhammer
+in general. Right now we only have `scripts/fetch_reddit_intel.py` (top posts 2023-2025, one-off, not in the
+workflow) and `data/reddit_members_weekly.csv` (last row Sep 4, 2026). Nothing tracks ongoing discussion.
+
+- [ ] Source: the Arctic Shift API (free, already used in fetch_reddit_intel.py), posts AND comments. No Reddit login, no
+      Apify, no bot-check workarounds. If Arctic Shift is down or limited, say so and stop; don't switch sources without asking.
+- [ ] Subreddits: Warhammer, Warhammer40k, minipainting, killteam, ageofsigmar, WarhammerCompetitive, Grimdank, 40kLore
+      (drop any that don't exist or return nothing, and say which).
+- [ ] Topics (case-insensitive keyword groups; put the list in config/reddit_topics.csv so we can edit it):
+      Tone Pro / Warhammer Colour / Tech Pro; Contrast paint (incl. "discontinued", "cut", "removed"); Nuln Oil and other
+      shades; paint price; Armageddon / Kill Team; Dawn of War 4 / DoW4; Space Marine 2; price increase; "sold out" /
+      "restock" / "out of stock"; starter set; new edition / 11th edition; Warhammer store / GW store.
+- [ ] Backfill Jun 2025 to today, then add a weekly step on Monday (Mondays only). Output:
+      data/jan12/reddit_mentions_monthly.csv (month, subreddit, topic, posts, comments, total score) and a weekly
+      version. Same months a year apart where we have both (e.g. Nov 2025 vs Nov 2026).
+- [ ] Text stays local: full post/comment text goes to data/private/ (already git-ignored), same rule as Google reviews.
+      Commit only counts, plus at most 3 short quotes (under 15 words) per topic per month, with link and date.
+- [ ] Also refresh data/reddit_members_weekly.csv weekly for the same subreddits.
+- [ ] Report: per topic, Nov 2025 vs Nov 2026 mention counts; the 5 highest-scoring Tone Pro threads since launch (title,
+      date, score, link); anything unusual (spikes, a topic that came from nowhere). Facts only, no interpretation.
