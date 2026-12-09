@@ -206,3 +206,10 @@ Element Games; Mondays: Amazon top-100, GW jobs, Google reviews, Meta ads.
       Also fixed: weekly steps now run on the first run after a missed Monday (GitHub dropped 9 Dec's 07:15 run), tracked
       in data/weekly_last_run.txt so a failed step can't trigger a daily re-run of paid Apify pulls.
 Report which steps you added, their cost (Keepa tokens / Apify $), and anything you couldn't automate.
+
+## Task 9: Is Tone Pro on Amazon? (quick check, added 9 Dec by Claude chat)
+- [ ] Search Keepa (product finder / search, few tokens) on amazon.co.uk and amazon.com for "Tone Pro" Citadel/Warhammer
+      Colour paints and the Tone Pro sets. Report: how many listings exist, who sells them (Amazon itself or third-party),
+      price vs GW list, current sales rank and category, and since when they've had a rank.
+- [ ] If there are listings with ranks, add up to 10 of them to the weekly Monday Keepa step (rank + review count) so
+      we can watch Tone Pro on Amazon through Christmas. If none, just say so and change nothing.
