@@ -316,14 +316,6 @@ workflow) and `data/reddit_members_weekly.csv` (last row Sep 4, 2026). Nothing t
          with 5+ mentions a month to the tracked list (e.g. faction subs like Tau40k or Necrontyr, wargaming, miniatures,
          HobbyDrama) and log what was added, and when, in config/reddit_subreddits.csv.
       Keep counts split by subreddit, so "main Warhammer subs" and "everywhere else" can be shown separately.
-
-## Task 13: Add star ratings per theme to the Google review themes (added 9 Dec by Claude chat)
-
-- [ ] In scripts/build_google_review_themes.py, for each theme and each period (Jun-Nov 2025, Jun-Nov 2026, same-store,
-      written reviews only), add the average stars and the share of reviews rated 1-3 stars. Also add an "all written
-      reviews" row. Save as data/jan12/google_reviews_themes_stars_yoy.csv, and keep it updating with the weekly run.
-      Claude chat already ran this once from data/private on Emma's Mac. Expected: all 4.64 -> 4.62 (9% -> 10% at 1-3 stars),
-      out_of_stock 3.76 -> 2.85 (41% -> 55%), tone_pro 2026 4.69 (13 reviews). Confirm you get the same numbers.
 - [ ] **Let our own data pick Reddit search terms (feedback loop):** each Monday, build an "auto" list of extra terms
       from what our other data flags that week, and search Reddit for them alongside config/reddit_topics.csv:
       - Amazon: any basket product whose weekly new reviews or sales rank moved a lot vs its own last 8 weeks
@@ -334,6 +326,14 @@ workflow) and `data/reddit_members_weekly.csv` (last row Sep 4, 2026). Nothing t
       unless it's flagged again.
       Reverse direction: list terms that newly show up often on Reddit (product names, "sold out", "price increase")
       in data/jan12/reddit_suggested_terms.csv for Emma to review. Don't add them to our other trackers automatically.
+
+## Task 13: Add star ratings per theme to the Google review themes (added 9 Dec by Claude chat)
+
+- [ ] In scripts/build_google_review_themes.py, for each theme and each period (Jun-Nov 2025, Jun-Nov 2026, same-store,
+      written reviews only), add the average stars and the share of reviews rated 1-3 stars. Also add an "all written
+      reviews" row. Save as data/jan12/google_reviews_themes_stars_yoy.csv, and keep it updating with the weekly run.
+      Claude chat already ran this once from data/private on Emma's Mac. Expected: all 4.64 -> 4.62 (9% -> 10% at 1-3 stars),
+      out_of_stock 3.76 -> 2.85 (41% -> 55%), tone_pro 2026 4.69 (13 reviews). Confirm you get the same numbers.
 
 
 ## Task 14: Get more indie stores with real stock counts (added 9 Dec by Claude chat)
