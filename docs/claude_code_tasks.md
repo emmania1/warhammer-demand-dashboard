@@ -208,11 +208,19 @@ Element Games; Mondays: Amazon top-100, GW jobs, Google reviews, Meta ads.
 Report which steps you added, their cost (Keepa tokens / Apify $), and anything you couldn't automate.
 
 ## Task 9: Is Tone Pro on Amazon? (quick check, added 9 Dec by Claude chat)
-- [ ] Search Keepa (product finder / search, few tokens) on amazon.co.uk and amazon.com for "Tone Pro" Citadel/Warhammer
+- [x] Search Keepa (product finder / search, few tokens) on amazon.co.uk and amazon.com for "Tone Pro" Citadel/Warhammer
       Colour paints and the Tone Pro sets. Report: how many listings exist, who sells them (Amazon itself or third-party),
       price vs GW list, current sales rank and category, and since when they've had a rank.
-- [ ] If there are listings with ranks, add up to 10 of them to the weekly Monday Keepa step (rank + review count) so
+      **Result:** yes. amazon.co.uk: ~198 Tone Pro + 4 Tech Pro listings (Keepa finder; GW pots plus a "Warhammer Colour"
+      brand listing per colour with the 5 steps as variations, and one £575 full-range listing). amazon.com: at least 12
+      GW pots (finder count of 1,329 is unreliable, brand filter didn't hold). All third-party: Amazon sells none. Price
+      £7.99-10.65 vs GW £4.10 (+95-160%); US $10.65-12.99 vs $6.75 (+58-92%). Ranked since late Oct (UK) / mid-Nov (US);
+      best UK #276 in Tabletop & Miniature Gaming (66k in Toys & Games), best US #37k in Arts, Crafts & Sewing. 0-1 reviews each.
+- [x] If there are listings with ranks, add up to 10 of them to the weekly Monday Keepa step (rank + review count) so
       we can watch Tone Pro on Amazon through Christmas. If none, just say so and change nothing.
+      **Result:** scripts/keepa_tonepro_weekly.py, Monday step, ~20 tokens/week: 5 best-ranked per marketplace (Blackstone
+      Void 5/1, Hawkshroud Yellow 3, Bloodtoof Red 3/4, Ultramar Blue 3, Tech Pro Shading Medium). Rebuilds weekly
+      rank / Tabletop sub-rank / reviews / lowest price / offers from 20 Oct each run → data/jan12/amazon_tonepro_weekly.csv.
 
 ## Task 10: Amazon top 100 daily instead of weekly (added 9 Dec by Claude chat)
 
