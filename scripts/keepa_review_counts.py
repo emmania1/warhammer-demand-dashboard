@@ -15,6 +15,7 @@ Output: data/jan12/amazon_review_counts_weekly.csv
 import sys, json, time, datetime as dt
 from pathlib import Path
 import requests, pandas as pd
+sys.path.insert(0, str(Path(__file__).parent)); import net_retry  # noqa: E402,F401  (survive Wi-Fi drops)
 
 sys.path.insert(0, str(Path(__file__).parent))
 import keepa_jan12 as k

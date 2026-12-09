@@ -18,6 +18,7 @@ Amazon is a small share of GW sales and Q4 toys crowd these charts: direction on
 import os, re, sys, json, time, datetime as dt
 from pathlib import Path
 import requests, pandas as pd
+sys.path.insert(0, str(Path(__file__).parent)); import net_retry  # noqa: E402,F401  (survive Wi-Fi drops)
 
 ROOT = Path(__file__).parent.parent
 OUT = ROOT / "data" / "jan12"
