@@ -316,3 +316,11 @@ workflow) and `data/reddit_members_weekly.csv` (last row Sep 4, 2026). Nothing t
          with 5+ mentions a month to the tracked list (e.g. faction subs like Tau40k or Necrontyr, wargaming, miniatures,
          HobbyDrama) and log what was added, and when, in config/reddit_subreddits.csv.
       Keep counts split by subreddit, so "main Warhammer subs" and "everywhere else" can be shown separately.
+
+## Task 13: Add star ratings per theme to the Google review themes (added 9 Dec by Claude chat)
+
+- [ ] In scripts/build_google_review_themes.py, for each theme and each period (Jun-Nov 2025, Jun-Nov 2026, same-store,
+      written reviews only), add the average stars and the share of reviews rated 1-3 stars. Also add an "all written
+      reviews" row. Save as data/jan12/google_reviews_themes_stars_yoy.csv, and keep it updating with the weekly run.
+      Claude chat already ran this once from data/private on Emma's Mac. Expected: all 4.64 -> 4.62 (9% -> 10% at 1-3 stars),
+      out_of_stock 3.76 -> 2.85 (41% -> 55%), tone_pro 2026 4.69 (13 reviews). Confirm you get the same numbers.
