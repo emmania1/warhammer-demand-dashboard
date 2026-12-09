@@ -74,9 +74,12 @@ Boxes: main Armageddon box (GBP 185 list, launched 20 Jun 2026) and Kill Team: A
       June rank, median. .co.uk flat Jun-Sep, then ~1.6-2.0x worse Oct-Dec; .com ~1.3-1.4x worse. Gaps: BSR is relative to
       the whole category, so Q4 toy demand pushes GW ranks down (not a GW fall by itself); .com index has only 6 products with
       June ranks; US ranks sit in Arts, Crafts & Sewing; .com SM codex is an old Books listing.
-- [ ] Weekly count of GW items in Amazon Toys & Games "Hobby and Tabletop" top 100.
+- [x] Weekly count of GW items in Amazon Toys & Games "Hobby and Tabletop" top 100.
       **Partial:** history only for basket items (UK: 4-9 in the Tabletop top 100 Jun-Sep, 1 since mid-Nov; US 0-1).
       Keepa keeps no history of the full top-100 list; a weekly snapshot (~50 tokens/market) is a new recurring job: needs Emma's OK.
+      **Result:** Emma OK'd it; scripts/keepa_top100_weekly.py, weekly step (Mondays). First snapshot 8 Dec: GW brand items
+      UK Tabletop top 100 = 43 (1 in top 10, best #4); US Figure Kits top 100 = 26 (best #12). Counts all GW-brand items, so
+      not comparable with the 16-19-item basket history above; week-on-week comparison starts 14 Dec.
 - Caveat for write-up: Amazon is a small share of GW sales; direction signal, not revenue proxy.
 - Output: data/jan12/online_*.csv + one chart: visits YoY by country, Trends, basket BSR.
   Chart: data/jan12/online_trends_basket.png. Trends stand-in: "Warhammer" Jun-Nov 2026 vs 2025 avg WW +17%, US +24%.
@@ -109,9 +112,13 @@ report the cost of each run and stop if a run would go over $1.
       **Result:** scripts/fetch_gw_jobs.py; 8 Dec: 41 listings, 34 unique roles (matches Emma's baseline): retail stores 14,
       trade sales 7, design 5, marketing 5, manufacturing 2, support 1; UK 14, Spain 6, US 4, Japan 4, Germany 3, China 2,
       Canada 1. New/closed roles in gw_jobs_changes.csv from next week. Weekly step on (JOBS_ENABLED, 1 request).
-- [ ] Amazon review counts from Keepa (no Apify): review-count history (COUNT_REVIEWS) for the Armageddon boxes, Kill Team,
+- [x] Amazon review counts from Keepa (no Apify): review-count history (COUNT_REVIEWS) for the Armageddon boxes, Kill Team,
       and the 42-product basket on .com and .co.uk, Jun 2025 to now. New reviews per week is a sales-volume proxy.
       Output: data/jan12/amazon_review_counts_weekly.csv.
+      **Result:** 38 products, 36 with review history. New reviews, Sep-Nov 2026 vs 2025, excluding Armageddon (new):
+      UK 456 → 443 (-3%), US 313 → 371 (+19%); Jun-Aug +18% in both. Armageddon adds 112 UK / 62 US Sep-Nov. UK paint
+      197 → 260, US paint 73 → 131; starter sets down in both. Gaps: no Kill Team ASINs with review history; codex
+      listings change by edition; reviews are a small, unknown share of buyers.
 - [x] Rerun the Meta Ad Library pull weekly for the Warhammer page (page ID 230219510706368) with
       apify/facebook-ads-scraper, active + inactive, since 2026-06-01. Baseline in "GAW Apify data" (69 ads on 8 Dec).
       **Result:** scripts/fetch_meta_ads.py; weekly step on (META_ADS_ENABLED, Emma accepted that facebook.com robots.txt
