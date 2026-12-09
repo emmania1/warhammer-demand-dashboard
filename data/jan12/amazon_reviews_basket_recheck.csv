@@ -1,0 +1,21 @@
+marketplace,group,period,asins,new_reviews_2025,new_reviews_2026,change_pct,method
+amazon.com,ALL,Jun-Aug,10,264,191,-27.7,per ASIN: Keepa raw COUNT_REVIEWS in force at 23:59 UTC on last day of period minus last day before; same ASINs both years; Armageddon/Kill Team excluded; negatives kept
+amazon.com,ALL,Sep-Nov,10,229,217,-5.2,per ASIN: Keepa raw COUNT_REVIEWS in force at 23:59 UTC on last day of period minus last day before; same ASINs both years; Armageddon/Kill Team excluded; negatives kept
+amazon.com,codex,Jun-Aug,1,0,0,,per ASIN: Keepa raw COUNT_REVIEWS in force at 23:59 UTC on last day of period minus last day before; same ASINs both years; Armageddon/Kill Team excluded; negatives kept
+amazon.com,codex,Sep-Nov,1,0,0,,per ASIN: Keepa raw COUNT_REVIEWS in force at 23:59 UTC on last day of period minus last day before; same ASINs both years; Armageddon/Kill Team excluded; negatives kept
+amazon.com,combat patrol,Jun-Aug,4,94,39,-58.5,per ASIN: Keepa raw COUNT_REVIEWS in force at 23:59 UTC on last day of period minus last day before; same ASINs both years; Armageddon/Kill Team excluded; negatives kept
+amazon.com,combat patrol,Sep-Nov,4,85,68,-20.0,per ASIN: Keepa raw COUNT_REVIEWS in force at 23:59 UTC on last day of period minus last day before; same ASINs both years; Armageddon/Kill Team excluded; negatives kept
+amazon.com,paint,Jun-Aug,3,70,111,58.6,per ASIN: Keepa raw COUNT_REVIEWS in force at 23:59 UTC on last day of period minus last day before; same ASINs both years; Armageddon/Kill Team excluded; negatives kept
+amazon.com,paint,Sep-Nov,3,73,125,71.2,per ASIN: Keepa raw COUNT_REVIEWS in force at 23:59 UTC on last day of period minus last day before; same ASINs both years; Armageddon/Kill Team excluded; negatives kept
+amazon.com,starter set,Jun-Aug,2,100,41,-59.0,per ASIN: Keepa raw COUNT_REVIEWS in force at 23:59 UTC on last day of period minus last day before; same ASINs both years; Armageddon/Kill Team excluded; negatives kept
+amazon.com,starter set,Sep-Nov,2,71,24,-66.2,per ASIN: Keepa raw COUNT_REVIEWS in force at 23:59 UTC on last day of period minus last day before; same ASINs both years; Armageddon/Kill Team excluded; negatives kept
+amazon.co.uk,ALL,Jun-Aug,18,384,319,-16.9,per ASIN: Keepa raw COUNT_REVIEWS in force at 23:59 UTC on last day of period minus last day before; same ASINs both years; Armageddon/Kill Team excluded; negatives kept
+amazon.co.uk,ALL,Sep-Nov,18,372,342,-8.1,per ASIN: Keepa raw COUNT_REVIEWS in force at 23:59 UTC on last day of period minus last day before; same ASINs both years; Armageddon/Kill Team excluded; negatives kept
+amazon.co.uk,codex,Jun-Aug,2,73,49,-32.9,per ASIN: Keepa raw COUNT_REVIEWS in force at 23:59 UTC on last day of period minus last day before; same ASINs both years; Armageddon/Kill Team excluded; negatives kept
+amazon.co.uk,codex,Sep-Nov,2,75,22,-70.7,per ASIN: Keepa raw COUNT_REVIEWS in force at 23:59 UTC on last day of period minus last day before; same ASINs both years; Armageddon/Kill Team excluded; negatives kept
+amazon.co.uk,combat patrol,Jun-Aug,4,67,51,-23.9,per ASIN: Keepa raw COUNT_REVIEWS in force at 23:59 UTC on last day of period minus last day before; same ASINs both years; Armageddon/Kill Team excluded; negatives kept
+amazon.co.uk,combat patrol,Sep-Nov,4,60,49,-18.3,per ASIN: Keepa raw COUNT_REVIEWS in force at 23:59 UTC on last day of period minus last day before; same ASINs both years; Armageddon/Kill Team excluded; negatives kept
+amazon.co.uk,paint,Jun-Aug,10,198,200,1.0,per ASIN: Keepa raw COUNT_REVIEWS in force at 23:59 UTC on last day of period minus last day before; same ASINs both years; Armageddon/Kill Team excluded; negatives kept
+amazon.co.uk,paint,Sep-Nov,10,196,263,34.2,per ASIN: Keepa raw COUNT_REVIEWS in force at 23:59 UTC on last day of period minus last day before; same ASINs both years; Armageddon/Kill Team excluded; negatives kept
+amazon.co.uk,starter set,Jun-Aug,2,46,19,-58.7,per ASIN: Keepa raw COUNT_REVIEWS in force at 23:59 UTC on last day of period minus last day before; same ASINs both years; Armageddon/Kill Team excluded; negatives kept
+amazon.co.uk,starter set,Sep-Nov,2,41,8,-80.5,per ASIN: Keepa raw COUNT_REVIEWS in force at 23:59 UTC on last day of period minus last day before; same ASINs both years; Armageddon/Kill Team excluded; negatives kept

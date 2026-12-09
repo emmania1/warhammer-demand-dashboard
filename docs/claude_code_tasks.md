@@ -246,13 +246,33 @@ UK 456 -> 443 (-3%), US 313 -> 371 (+19%), Jun-Aug +18% in both. Claude chat cou
 - Taking reviews_total at the end of the period minus the start, per ASIN, gives UK 405 -> 423 (+4%), US 271 -> 318 (+17%).
 - The paint and starter-set splits do match (UK paint 196 -> 259, US paint 73 -> 131; starter sets down in both).
 
-- [ ] Pick ONE method and say which one it is. Preferred: per ASIN, reviews_total on the last day of the period minus
+- [x] Pick ONE method and say which one it is. Preferred: per ASIN, reviews_total on the last day of the period minus
       the last day before it, using Keepa's raw COUNT_REVIEWS history (not the weekly file), with exact month boundaries.
-- [ ] Use the same ASINs in both years. Only count products that have review history covering both periods. Report how
+      **Result:** method = the preferred one: per ASIN, Keepa raw COUNT_REVIEWS in force at 23:59 UTC on the last day of
+      the period minus the last day before it (31 May / 31 Aug / 30 Nov), from the cached 9 Dec pull (0 tokens). Negatives kept (none occurred).
+- [x] Use the same ASINs in both years. Only count products that have review history covering both periods. Report how
       many ASINs that is per market, and list any you dropped and why.
-- [ ] Report missing data: per market, how many ASIN-weeks have no review value in each period, and whether a gap
+      **Result:** kept UK 18 of 25, US 10 of 17. Dropped 14, all because review history starts after 31 May 2025: the
+      2026 Starter Set (UK+US), and 2025-edition Combat Patrols (Death Guard, Emperor's Children, Thousand Sons, Space
+      Wolves, Black Templars, Tyranids, Grey Knights; Custodes 2026). List in amazon_reviews_basket_recheck_asins.csv.
+- [x] Report missing data: per market, how many ASIN-weeks have no review value in each period, and whether a gap
       straddles a period boundary.
-- [ ] Output: Jun-Aug and Sep-Nov, 2025 vs 2026, UK and US: totals, % change, and the split by group (paint, combat
+      **Result:** kept ASINs: 0 ASIN-weeks without a review value in any period, except 1 US week (Jun-Aug 2025). All 42:
+      UK 85/350 (Jun-Aug 25), 31/325 (Sep-Nov 25), 25/350, 9/350; US 78/238, 20/221, 11/238, 0/238 (= the dropped products).
+      Keepa stores changes only; 10 kept ASIN-periods have >30 days between points across a boundary (34-53 d; one US
+      codex unchanged for 3 years), so a few reviews may sit in the neighbouring period.
+- [x] Output: Jun-Aug and Sep-Nov, 2025 vs 2026, UK and US: totals, % change, and the split by group (paint, combat
       patrol, starter set, codex). Save to data/jan12/amazon_reviews_basket_recheck.csv and explain in 3-4 lines why your
       earlier numbers differed.
-- [ ] Don't change anything else. This is a recheck only (0 or a few Keepa tokens).
+      **Result:** data/jan12/amazon_reviews_basket_recheck.csv. Same 28 ASINs, 2025 → 2026:
+      UK Jun-Aug 384 → 319 (-17%), Sep-Nov 372 → 342 (-8%); US Jun-Aug 264 → 191 (-28%), Sep-Nov 229 → 217 (-5%).
+      Sep-Nov by group: paint UK 196 → 263 (+34%), US 73 → 125 (+71%); combat patrol UK 60 → 49, US 85 → 68;
+      starter set UK 41 → 8, US 71 → 24; codex UK 75 → 22, US 0 → 0.
+      Why the earlier numbers differed: (1) they mixed ASINs: products launched mid-2025 or 2026 (new Combat Patrols,
+      2026 Starter Set) added reviews in 2026 but had no 2025 base, which lifted 2026; (2) negative weekly changes were
+      clipped to 0; (3) periods were Monday-start weeks, not exact months. Caveat on this method: the same-ASIN set is
+      older products whose reviews naturally slow; GW's demand moved to the new editions, so this understates the
+      category. Paint (same products both years) is the cleanest like-for-like signal: up in both markets.
+- [x] Don't change anything else. This is a recheck only (0 or a few Keepa tokens).
+      **Result:** nothing else changed (new script scripts/recheck_amazon_reviews_basket.py, 0 Keepa tokens). The Task 6
+      result line above still shows the old numbers; superseded by this recheck.
