@@ -335,3 +335,21 @@ workflow) and `data/reddit_members_weekly.csv` (last row Sep 4, 2026). Nothing t
       Reverse direction: list terms that newly show up often on Reddit (product names, "sold out", "price increase")
       in data/jan12/reddit_suggested_terms.csv for Emma to review. Don't add them to our other trackers automatically.
 
+
+## Task 14: Get more indie stores with real stock counts (added 9 Dec by Claude chat)
+
+Tone Pro sell-through (Ask 1) rests on only 5-8 stores whose counts actually move (the 17.2% vs 14.4% figure is from
+5 stores). Goal: as many stores as possible with counts that fall as paint sells, before Jan 12. No bot-check
+workarounds, no add-to-cart tricks, no logins; only what each shop shows the public.
+
+- [ ] Audit the current panel (config/indie_paint_panel.csv, ~115 rows): for each active store, classify the last 4 weeks
+      of data as moving counts / in-stock only / capped / frozen / erratic / broken. Report the counts per class and list
+      the moving-count stores. Fix any store that's "broken" because of a scraper problem (changed URL, collection renamed).
+- [ ] Re-run scripts/discover_indie_shopify.py against the current store finder (8,402 indies; it last ran Oct 13), adding
+      AU and DE alongside US/GB/CA. Include the three Shopify shops the source audit says the first scan missed (Tyton
+      Games, Game Realm, Cardrade). Keep only shops whose public pages or product JSON show a real stock number.
+- [ ] Add every new store with real counts to the panel and the daily run. Report: how many stores now have moving counts
+      (by country), and the date each new one started. New stores have no history before they're added, so list the
+      sell-through comparison twice: the original 5 stores (Oct 24 onward) and all moving-count stores (from their
+      start date).
+- [ ] Keep request rates as in the existing fetchers (polite, robots.txt respected).
