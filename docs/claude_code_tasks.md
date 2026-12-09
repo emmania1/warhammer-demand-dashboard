@@ -213,3 +213,17 @@ Report which steps you added, their cost (Keepa tokens / Apify $), and anything 
       price vs GW list, current sales rank and category, and since when they've had a rank.
 - [ ] If there are listings with ranks, add up to 10 of them to the weekly Monday Keepa step (rank + review count) so
       we can watch Tone Pro on Amazon through Christmas. If none, just say so and change nothing.
+
+## Task 10: Amazon top 100 daily instead of weekly (added 9 Dec by Claude chat)
+
+Emma approved this. Cost is about 100 Keepa tokens a day (2 lists × 50) plus a few lookups for new products.
+
+- [ ] In `.github/workflows/daily_stock.yml`, make the "Amazon top-100 snapshot (Keepa)" step run every day instead of
+      only when `monday == 'true'`. Leave all the other weekly steps (Armageddon, DoW4, jobs, Google reviews, Meta ads) on Monday.
+- [ ] Keep `data/jan12/online_amazon_top100_snapshots.csv` as one row per product per day, and don't overwrite earlier days.
+- [ ] In `online_amazon_top100_weekly.csv`, give each week the average daily count of GW products in the top 100
+      (UK and US separately), plus the best GW rank that week and how many days went into the average.
+      Week-on-week comparisons should use those weekly averages.
+- [ ] Keep it running through Jan 12, 2027. Make sure the Keepa wait-for-tokens logic still leaves room for the
+      Monday steps, so nothing else gets starved.
+- [ ] Report back: confirm the first daily run worked and show the token balance after it.
