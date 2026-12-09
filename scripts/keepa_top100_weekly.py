@@ -1,7 +1,7 @@
 """
-keepa_top100_weekly.py — how many Games Workshop items sit in Amazon's hobby/tabletop top 100, once a week.
+keepa_top100_weekly.py — how many Games Workshop items sit in Amazon's hobby/tabletop top 100, daily (weekly until 9 Dec 2026).
 
-  python scripts/keepa_top100_weekly.py snapshot        # weekly (GitHub Action, Mondays): save today's top 100
+  python scripts/keepa_top100_weekly.py snapshot        # daily (GitHub Action, through 12 Jan 2027): save today's top 100
   python scripts/keepa_top100_weekly.py basket-history  # one-off: basket items in the top 100, Jun 2025 → now (cached data, 0 tokens)
 
 Charts read (Keepa /bestsellers, sub-category rank list, 50 tokens each):
@@ -9,10 +9,11 @@ Charts read (Keepa /bestsellers, sub-category rank list, 50 tokens each):
   amazon.com    166111011  Arts, Crafts & Sewing > Model & Hobby Building > Model Kits > Figure Kits
 amazon.com has no "Tabletop & Miniature Gaming" under Toys & Games (checked 8 Dec 2026); GW's US listings are ranked
 in Figure Kits, so that is the closest US hobby chart. Brand/title per ASIN is looked up once (1 token) and kept in
-config/keepa_asin_brands.csv, so later weeks only pay for new entrants. Budget ≈ 100 tokens/week + a few lookups.
+config/keepa_asin_brands.csv, so later days only pay for new entrants. Budget ≈ 100 tokens/day + a few lookups.
 
-Outputs: data/jan12/online_amazon_top100_snapshots.csv  one row per (date, marketplace, rank, asin)
-         data/jan12/online_amazon_top100_weekly.csv     GW items in the top 100 per snapshot
+Outputs: data/jan12/online_amazon_top100_snapshots.csv  one row per (date, marketplace, rank, asin); earlier days kept
+         data/jan12/online_amazon_top100_daily.csv      GW items in the top 100 per day
+         data/jan12/online_amazon_top100_weekly.csv     per Mon-Sun week: average daily GW count, best GW rank, days used
 Amazon is a small share of GW sales and Q4 toys crowd these charts: direction only, not sales.
 """
 import os, re, sys, json, time, datetime as dt
@@ -24,6 +25,7 @@ ROOT = Path(__file__).parent.parent
 OUT = ROOT / "data" / "jan12"
 BRANDS = ROOT / "config" / "keepa_asin_brands.csv"
 SNAP, WEEKLY = OUT / "online_amazon_top100_snapshots.csv", OUT / "online_amazon_top100_weekly.csv"
+DAILY = OUT / "online_amazon_top100_daily.csv"
 CHARTS = {2: ("amazon.co.uk", 364159031, "Tabletop & Miniature Gaming"),
           1: ("amazon.com", 166111011, "Figure Kits")}
 GW = re.compile(r"(?i)games workshop|citadel|warhammer|forge world|black library")
@@ -99,8 +101,21 @@ def snapshot():
         items_in_list=("asin", "size"), gw_items_in_top100=("gw", "sum"),
         gw_items_in_top10=("gw", lambda x: int(x[s.loc[x.index, "rank"].astype(int) <= 10].sum())),
         best_gw_rank=("rank", lambda x: min((int(r) for r, g in zip(x, s.loc[x.index, "gw"]) if g), default=None))).reset_index()
-    w.to_csv(WEEKLY, index=False)
-    print(w[w["date"] == today].to_string(index=False))
+    w.to_csv(DAILY, index=False)
+    # weekly = average of the daily counts (Mon-Sun weeks), best GW rank that week, and days that went in.
+    # Week-on-week comparisons should use these averages, not single days.
+    w["week_start"] = pd.to_datetime(w["date"]).dt.to_period("W-SUN").dt.start_time.dt.date.astype(str)
+    wk = w.groupby(["week_start", "marketplace", "chart"]).agg(
+        days=("date", "nunique"), avg_gw_items_in_top100=("gw_items_in_top100", "mean"),
+        avg_gw_items_in_top10=("gw_items_in_top10", "mean"), best_gw_rank=("best_gw_rank", "min"),
+        min_gw_items_in_top100=("gw_items_in_top100", "min"), max_gw_items_in_top100=("gw_items_in_top100", "max")).reset_index()
+    for c in ("avg_gw_items_in_top100", "avg_gw_items_in_top10"):
+        wk[c] = wk[c].round(1)
+    wk = wk.sort_values(["marketplace", "week_start"])
+    wk["wow_change_avg_gw_items"] = wk.groupby("marketplace")["avg_gw_items_in_top100"].diff().round(1)
+    wk.to_csv(WEEKLY, index=False)
+    print(w[w["date"] == today].drop(columns="week_start").to_string(index=False))
+    print(wk.tail(4).to_string(index=False))
 
 
 def basket_history():

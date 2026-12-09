@@ -27,7 +27,11 @@ on:
         type: boolean
         default: false
       amazon_top100:
-        description: "Take the weekly Amazon hobby/tabletop top-100 snapshot now (Keepa, ~100 tokens)"
+        description: "Run ALL weekly steps now (Amazon top 100 + Monday steps incl. paid Apify pulls)"
+        type: boolean
+        default: false
+      top100_only:
+        description: "Amazon top-100 snapshot only (Keepa ~100 tokens) — no stock snapshot, no other weekly steps"
         type: boolean
         default: false
 
@@ -60,7 +64,7 @@ jobs:
 
   snapshot:
     needs: check
-    if: needs.check.outputs.skip != 'true'
+    if: needs.check.outputs.skip != 'true' && github.event.inputs.top100_only != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
@@ -178,15 +182,16 @@ jobs:
           du -b data/*.gz | awk '{printf "  %-45s %.1f MB\n", $2, $1/1048576}'
 
   weekly:
-    # Weekly (Mondays, or the first run after a missed Monday). Amazon top 100 in UK Tabletop & Miniature Gaming and US Figure Kits, count of GW items.
+    # Amazon top 100 daily through 12 Jan 2027; everything else weekly (Mondays, or the first run after a missed Monday). Amazon top 100 in UK Tabletop & Miniature Gaming and US Figure Kits, count of GW items.
     # Keepa /bestsellers = 50 tokens per chart (~100/week) + 1 token per new ASIN; brands cached in config/.
     # Runs after the daily snapshot has committed, so waiting for Keepa tokens never delays the daily data.
     needs: [check, snapshot]
     if: >-
-      needs.check.outputs.skip != 'true' &&
-      (github.event_name == 'schedule' || github.event.inputs.amazon_top100 == 'true')
+      !cancelled() && needs.check.result == 'success' && needs.check.outputs.skip != 'true' &&
+      (needs.snapshot.result == 'success' || (needs.snapshot.result == 'skipped' && github.event.inputs.top100_only == 'true')) &&
+      (github.event_name == 'schedule' || github.event.inputs.amazon_top100 == 'true' || github.event.inputs.top100_only == 'true')
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 210   # Mondays: ~170 Keepa tokens at 1/min after the first 60 ≈ 2 h of waiting
     steps:
       - uses: actions/checkout@v4
       - id: day
@@ -198,21 +203,24 @@ jobs:
           echo "Last weekly snapshot: ${last:-none} ($age days ago)"
           due=$([ "$(date -u +%u)" = 1 ] || [ "$age" -ge 7 ] && echo true || echo false)
           [ "$(date -u +%u)" = 1 ] && [ "$age" -lt 1 ] && due=false     # already done today (e.g. by a manual run)
+          [ "${{ github.event.inputs.top100_only }}" = true ] && due=false   # manual top-100-only run
           echo "monday=$due" >> "$GITHUB_OUTPUT"
           echo "first=$([ "$(date -u +%d)" = 01 ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
+          # Amazon top 100 runs DAILY through 12 Jan 2027 (Task 10, ~100 Keepa tokens/day), then back to Mondays
+          echo "top100=$([ "$(date -u +%Y%m%d)" -le 20270112 ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-python@v5
-        if: steps.day.outputs.monday == 'true' || steps.day.outputs.first == 'true' || github.event.inputs.amazon_top100 == 'true'
+        if: steps.day.outputs.monday == 'true' || steps.day.outputs.first == 'true' || steps.day.outputs.top100 == 'true' || github.event.inputs.amazon_top100 == 'true'
         with:
           python-version: "3.12"
       - name: Install dependencies
-        if: steps.day.outputs.monday == 'true' || steps.day.outputs.first == 'true' || github.event.inputs.amazon_top100 == 'true'
+        if: steps.day.outputs.monday == 'true' || steps.day.outputs.first == 'true' || steps.day.outputs.top100 == 'true' || github.event.inputs.amazon_top100 == 'true'
         run: pip install requests pandas
       - name: Steam monthly players, 5 games incl. Dawn of War IV (SteamCharts, 5 requests; 1st of month + Mondays as backup)
         if: steps.day.outputs.monday == 'true' || steps.day.outputs.first == 'true' || github.event.inputs.amazon_top100 == 'true'
         continue-on-error: true
         run: python scripts/fetch_steam_monthly.py
-      - name: Amazon top-100 snapshot (Keepa)
-        if: steps.day.outputs.monday == 'true' || github.event.inputs.amazon_top100 == 'true'
+      - name: Amazon top-100 snapshot (Keepa, ~100 tokens; daily through 12 Jan 2027, runs first so Monday steps wait their turn)
+        if: steps.day.outputs.top100 == 'true' || steps.day.outputs.monday == 'true' || github.event.inputs.amazon_top100 == 'true'
         continue-on-error: true
         env:
           KEEPA_API_KEY: ${{ secrets.KEEPA_API_KEY }}
@@ -223,6 +231,12 @@ jobs:
         env:
           KEEPA_API_KEY: ${{ secrets.KEEPA_API_KEY }}
         run: python -u scripts/keepa_jan12.py armageddon
+      - name: Keepa Tone Pro watch, 10 listings (~20 tokens; rank + review count through Christmas)
+        if: steps.day.outputs.monday == 'true' || github.event.inputs.amazon_top100 == 'true'
+        continue-on-error: true
+        env:
+          KEEPA_API_KEY: ${{ secrets.KEEPA_API_KEY }}
+        run: python -u scripts/keepa_tonepro_weekly.py
       - name: Dawn of War IV weekly (Wayback SteamDB captures + Steam top sellers/reviews; stops itself after week 8, late Jan 2027)
         if: steps.day.outputs.monday == 'true' || github.event.inputs.amazon_top100 == 'true'
         continue-on-error: true
@@ -244,17 +258,17 @@ jobs:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
         run: python -u scripts/fetch_meta_ads.py
       - name: Commit
-        if: steps.day.outputs.monday == 'true' || steps.day.outputs.first == 'true' || github.event.inputs.amazon_top100 == 'true'
+        if: steps.day.outputs.monday == 'true' || steps.day.outputs.first == 'true' || steps.day.outputs.top100 == 'true' || github.event.inputs.amazon_top100 == 'true'
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898733+github-actions[bot]@users.noreply.github.com"
           [ "${{ steps.day.outputs.monday }}" = true ] && date -u +%Y-%m-%d > data/weekly_last_run.txt
-          for f in data/weekly_last_run.txt data/jan12/online_amazon_top100_snapshots.csv data/jan12/online_amazon_top100_weekly.csv config/keepa_asin_brands.csv \
-                   data/steam_monthly_history.csv data/jan12/armageddon_amazon_daily.csv data/jan12/armageddon_amazon_weekly.csv \
+          for f in data/weekly_last_run.txt data/jan12/online_amazon_top100_snapshots.csv data/jan12/online_amazon_top100_daily.csv data/jan12/online_amazon_top100_weekly.csv config/keepa_asin_brands.csv \
+                   data/steam_monthly_history.csv data/jan12/armageddon_amazon_daily.csv data/jan12/armageddon_amazon_weekly.csv data/jan12/amazon_tonepro_weekly.csv \
                    data/jan12/dow4_snapshots.csv data/jan12/dow4_weekly.csv data/jan12/dow4_twitch_weekly.csv \
                    data/jan12/gw_jobs_weekly.csv data/jan12/gw_jobs_changes.csv data/jan12/google_reviews_* data/jan12/meta_ads_warhammer*.csv; do [ -f "$f" ] && git add "$f"; done
           git diff --cached --quiet && exit 0
-          git commit -m "Weekly snapshot $(date -u +%Y-%m-%d) (Amazon top 100 + Armageddon, Steam, DoW4, jobs, Google reviews, Meta ads)"
+          git commit -m "Amazon top 100 $(date -u +%Y-%m-%d)$([ "${{ steps.day.outputs.monday }}" = true ] && echo ' + weekly (Armageddon, Tone Pro, Steam, DoW4, jobs, Google reviews, Meta ads)')"
           for i in 1 2 3; do
             git pull --rebase -X theirs origin main && git push origin HEAD:main && exit 0
             git rebase --abort 2>/dev/null || true; sleep 10
