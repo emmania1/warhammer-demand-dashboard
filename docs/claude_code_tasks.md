@@ -282,6 +282,9 @@ UK 456 -> 443 (-3%), US 313 -> 371 (+19%), Jun-Aug +18% in both. Claude chat cou
 
 ## Task 12: Track what Reddit is saying (added 9 Dec by Claude chat)
 
+**ON HOLD: don't start this.** Emma is checking with PLC first whether automated Reddit collection is OK (Reddit's
+terms require an agreement for commercial use, including via archives like Arctic Shift). Wait until this line is removed.
+
 Emma wants Reddit tracked so the dashboard picks up what hobbyists say about Tone Pro, paints and Warhammer
 in general. Right now we only have `scripts/fetch_reddit_intel.py` (top posts 2023-2025, one-off, not in the
 workflow) and `data/reddit_members_weekly.csv` (last row Sep 4, 2026). Nothing tracks ongoing discussion.
