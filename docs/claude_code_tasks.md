@@ -353,3 +353,12 @@ workarounds, no add-to-cart tricks, no logins; only what each shop shows the pub
       sell-through comparison twice: the original 5 stores (Oct 24 onward) and all moving-count stores (from their
       start date).
 - [ ] Keep request rates as in the existing fetchers (polite, robots.txt respected).
+
+## Task 15: Which stores dropped off the store finder on Dec 2? (quick check, added 9 Dec by Claude chat)
+
+On Dec 2 the store finder lost 144 independents (20 of them tagged Full Pro range) in one day.
+- [ ] Compare the Dec 1 and Dec 2 store-finder snapshots and list the stores that disappeared: name, country, city,
+      store type/tags, Full Pro yes/no. Save to data/jan12/storefinder_drop_2026-12-02.csv.
+- [ ] Summarise in 3-4 lines: counts by country and by store type; whether they're clustered (one country, one type,
+      online-only, etc.); and how many have reappeared on the list since Dec 2 (check every daily snapshot to today).
+- [ ] Facts only. No new scraping needed.
