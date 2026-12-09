@@ -1652,3 +1652,8 @@ date,prev_date,gap_days,store_id,country,paint,line,prev_qty,qty,received,type,s
 2026-12-08,2026-10-14,55,the_outpost,GB,Tone Pro: Bloodtoof Red 5,Tone Pro,0.0,9,9.0,reorder,panel
 2026-12-08,2026-10-15,54,the_outpost,GB,Tone Pro: Hawkshroud Yellow 3,Tone Pro,0.0,10,10.0,reorder,panel
 2026-12-08,2026-10-23,46,the_outpost,GB,Tone Pro: Hawkshroud Yellow 4,Tone Pro,1.0,10,9.0,reorder,panel
+2026-12-09,2026-10-28,42,gamers_grove,US,Base: Macragge Blue,Base,1.0,6,5.0,reorder,page
+2026-12-09,2026-10-28,42,gamers_grove,US,Base: Mephiston Red,Base,2.0,5,3.0,reorder,page
+2026-12-09,2026-10-28,42,gamers_grove,US,Base: Retributor Armour,Base,3.0,4,1.0,reorder,page
+2026-12-09,2026-12-08,1,loaded_dice,GB,Layer: Skullcrusher Brass,Layer,2.0,8,6.0,reorder,panel
+2026-12-09,2026-10-28,42,obsidian_games,CA,Layer: Administratum Grey,Layer,0.0,6,6.0,reorder,page
