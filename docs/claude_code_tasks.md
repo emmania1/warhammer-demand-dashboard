@@ -302,3 +302,14 @@ workflow) and `data/reddit_members_weekly.csv` (last row Sep 4, 2026). Nothing t
 - [ ] Also refresh data/reddit_members_weekly.csv weekly for the same subreddits.
 - [ ] Report: per topic, Nov 2025 vs Nov 2026 mention counts; the 5 highest-scoring Tone Pro threads since launch (title,
       date, score, link); anything unusual (spikes, a topic that came from nowhere). Facts only, no interpretation.
+- [ ] **Go beyond the fixed subreddit list (Emma's ask):** catch discussion anywhere on Reddit, not just the main
+      Warhammer subs. Two parts:
+      1. *Sitewide search for distinctive terms*: "Tone Pro", "Nuln Oil", "Games Workshop", "Citadel paint",
+         "Warhammer Colour", "Kill Team Armageddon", "Dawn of War 4"/"Dawn of War IV". First test whether Arctic Shift allows
+         keyword search with no subreddit filter. If it does, use it. If it needs a subreddit, say so and use part 2 only.
+         Don't search sitewide for the bare word "Warhammer"; it's too noisy. Don't use Reddit's own API or reddit.com
+         search pages without asking Emma first (Reddit's terms for business use).
+      2. *Discovery*: once a month, list which subreddits mentioned those terms in the last 30 days and how often. Add any
+         with 5+ mentions a month to the tracked list (e.g. faction subs like Tau40k or Necrontyr, wargaming, miniatures,
+         HobbyDrama) and log what was added, and when, in config/reddit_subreddits.csv.
+      Keep counts split by subreddit, so "main Warhammer subs" and "everywhere else" can be shown separately.
