@@ -676,7 +676,7 @@ gw:3731198701873547379,gw,3731198701873547379,1488,"Warhammer: Mansfield, TX",Ma
 "in:toymarthandelsgmbh@48.317,16.017",indie,C0000403,,TOY-MART HANDELSGMBH,LANGENROHR,3,AT,48.317423,16.016542,BSF,false,2026-10-13,2026-11-04,,false
 "in:tonidachinerdstore@46.614,13.844",indie,C0007694,,Tonidachi - Nerd Store,Villach,2,AT,46.614065,13.844041,P150,false,2025-06-14,2026-12-09,,true
 "in:tradingcardsunited@47.074,15.419",indie,C0006953,,Trading Cards United,Graz,6,AT,47.074348,15.419086,,false,2025-06-14,2026-04-05,,false
-"in:vault1b@48.41,15.603",indie,C0009761,,Vault1B,KREMS AN DER DONAU,NSW,AT,48.410406,15.603269,BSF,false,2026-10-13,2026-11-04,,false
+"in:vault1b@48.41,15.603",indie,C0009761,,Vault1B,KREMS AN DER DONAU,,AT,48.410406,15.603269,BSF,false,2026-10-13,2026-12-09,,true
 "in:warlockswarehouse@48.166,16.35",indie,C0007877,,Warlock's Warehouse,Wien,9,AT,48.166488,16.350168,P150_T150,false,2025-06-14,2026-12-09,2026-10-13,true
 "in:zerolatencyvirtualrealitygamingvienna@48.105,16.318",indie,C0007765,,Zero Latency Virtual Reality Gaming Vienna,V�sendorf,3,AT,48.104601,16.317608,BSF,false,2025-09-13,2026-11-11,,false
 "in:105tharmoury@-27.309,153.061",indie,AUS-C0000022,,105th Armoury,Brighton,QLD,AU,-27.308967,153.061091,BSF,false,2025-06-14,2026-12-09,,true
@@ -2240,6 +2240,7 @@ gw:3731198701873547379,gw,3731198701873547379,1488,"Warhammer: Mansfield, TX",Ma
 "in:imagotribe@49.825,18.157",indie,C0000166,,IMAGO TRIBE,OSTRAVA-PORUBA,MO,CZ,49.825396,18.156788,P360_T150,false,2026-10-13,2026-12-09,2026-10-13,true
 "in:kouzelnehry@50.385,13.273",indie,C0006685,,Kouzelne Hry,Kadan,US,CZ,50.385042,13.272547,,false,2025-06-14,2025-07-07,,false
 "in:kouzelnhry@50.385,13.273",indie,C0006685,,Kouzeln� Hry,Kadan,US,CZ,50.385028,13.272541,,false,2025-10-04,2026-04-05,,false
+"in:manavault@49.768,17.073",indie,C0010876,,ManaVault,PLZEN,,CZ,49.767736,17.073145,BSF,false,2026-12-09,2026-12-09,,true
 "in:nwtcomputer@49.411,14.678",indie,C0000277,,NWT COMPUTER,TABOR,JC,CZ,49.41107,14.678148,BSF,false,2025-06-14,2026-12-09,,true
 "in:najada@50.08,14.45",indie,C0003676,,Najada,PRAHA,PR,CZ,50.079526,14.450244,P210_T150,false,2025-06-14,2026-12-09,2026-10-13,true
 "in:nerdalert@50.072,14.461",indie,C0009194,,Nerd Alert,PRAGUE,PR,CZ,50.071585,14.461,,false,2025-11-02,2026-11-11,,false
@@ -2278,12 +2279,14 @@ gw:3731198701873547379,gw,3731198701873547379,1488,"Warhammer: Mansfield, TX",Ma
 "in:brettspielversand@52.599,7.864",indie,C0000409,,BRETTSPIELVERSAND,Nortrup,NI,DE,52.59941,7.864278,P360_T150,false,2025-06-14,2026-12-09,2026-10-13,true
 "in:backtomagic@52.011,8.54",indie,C0009182,,Back to Magic,BIELEFELD,NW,DE,52.010634,8.540025,BSF,false,2025-11-02,2026-12-09,,true
 "in:bapskiosk@50.671,7.166",indie,C0009447,,Bap's Kiosk,Bonn,NW,DE,50.670791,7.165708,,false,2026-01-10,2026-01-10,,false
+"in:bastellaedchentintenklecks@51.125,13.577",indie,C0010936,,Bastellaedchen & Tintenklecks,COSWIG,SN,DE,51.12547,13.577326,BSF,false,2026-12-09,2026-12-09,,true
 "in:battlebearlandstuhl@49.413,7.573",indie,C0008526,,Battle Bear Landstuhl,Landstuhl,RP,DE,49.412527,7.573161,P360_T150,false,2025-06-14,2026-12-09,2026-10-13,true
 "in:battlebearsaarbruecken@49.231,6.997",indie,C0009144,,Battle Bear Saarbruecken,Saarbrücken,SL,DE,49.23135,6.997311,,false,2026-10-13,2026-12-09,,true
 "in:battlebearsaarbrcken@49.231,6.997",indie,C0006716,,Battle Bear Saarbr�cken,Saarbrucken,SL,DE,49.23135,6.997311,,false,2025-06-14,2025-12-01,,false
 "in:battlefieldberlin@52.49,13.401",indie,C0000405,,Battlefield Berlin,Berlin,BE,DE,52.489814,13.401499,,false,2025-06-14,2026-04-05,,false
 "in:battlefieldberlin@52.49,13.402",indie,C0000405,,Battlefield Berlin,Berlin,BE,DE,52.489809,13.401521,P360_T150,false,2026-10-13,2026-12-09,2026-10-13,true
 "in:baufachzentrumgeisenfeld@48.678,11.592",indie,C0009851,,Baufachzentrum Geisenfeld,GEISENFELD,BY,DE,48.678137,11.592095,BSF,false,2026-10-13,2026-12-09,,true
+"in:biancaskiosk@49.796,9.936",indie,C0010967,,Bianca's Kiosk,WUERZBURG,BY,DE,49.795546,9.936404,BSF,false,2026-12-09,2026-12-09,,true
 "in:bluewhitewolvesgames@52.13,11.632",indie,C0007242,,Blue & White Wolves Games,Magdeburg,ST,DE,52.130206,11.631811,BSF,false,2025-06-14,2026-12-09,,true
 "in:bluscardsandcollectables@49.612,11.806",indie,C0010074,,Blu�s Cards and Collectables,VILSECK,BY,DE,49.612077,11.806221,P150_T150,false,2026-10-13,2026-12-09,2026-10-13,true
 "in:boltthebird@52.449,13.508",indie,C0007726,,Bolt the Bird,Berlin,BE,DE,52.449007,13.507937,P360_T150,false,2025-08-07,2026-12-09,2026-10-13,true
@@ -2315,8 +2318,10 @@ gw:3731198701873547379,gw,3731198701873547379,1488,"Warhammer: Mansfield, TX",Ma
 "in:cardcatcher@53.229,10.52",indie,C0005765,,Cardcatcher,REINSTORF,NI,DE,53.229067,10.519563,BSF,false,2025-06-14,2026-12-09,,true
 "in:cardcosmos@54.58,9.639",indie,C0008658,,Cardcosmos,Tolk,SH,DE,54.580088,9.639327,,false,2025-06-14,2025-07-07,,false
 "in:cardcosmos@54.577,9.642",indie,C0008658,,Cardcosmos,Tolk,SH,DE,54.577057,9.641956,,false,2025-08-07,2026-04-05,,false
+"in:cardcosmos@54.497,9.614",indie,C0008658,,Cardcosmos,FLENSBURG-ALTSTADT,SH,DE,54.49744,9.613689,BSF,false,2026-12-09,2026-12-09,,true
 "in:cardtrader24rinteln@52.21,9.121",indie,C0009776,,Cardtrader24 Rinteln,RINTELN,NI,DE,52.209587,9.12138,BSF,false,2026-10-13,2026-11-11,,false
 "in:caticalhit@50.596,7.609",indie,C0003866,,Catical Hit,Puderbach,RP,DE,50.596333,7.609036,P360_T150,false,2025-06-14,2026-12-09,2026-10-13,true
+"in:christiansittlergeschenkemehr@48.107,10.486",indie,C0010962,,Christian Sittler Geschenke & mehr,HAUSEN-ERBSHAUSEN,BY,DE,48.107285,10.485764,BSF,false,2026-12-09,2026-12-09,,true
 "in:chukkisgaminglounge@53.519,8.117",indie,C0007965,,Chukkis Gaminglounge,WILHELMSHAVEN,NI,DE,53.5189,8.1169,P150_T150,false,2025-06-14,2026-12-09,2026-10-13,true
 "in:closeupgmbh@49.412,8.706",indie,C0000439,,Close Up GmbH,Heidelberg,BW,DE,49.411631,8.706408,,false,2025-06-14,2026-01-10,,false
 "in:comicportal@51.046,13.738",indie,C0003978,,Comic Portal,Dresden,SN,DE,51.04567,13.737532,P210,false,2025-06-14,2026-12-09,,true
@@ -2474,6 +2479,7 @@ gw:3731198701873547379,gw,3731198701873547379,1488,"Warhammer: Mansfield, TX",Ma
 "in:lootbox@47.643,7.739",indie,C0004819,,LootBox,Steinen,BW,DE,47.643312,7.738547,P150_T150,false,2025-06-14,2026-12-09,2026-10-13,true
 "in:lootforge@53.367,9.717",indie,C0010106,,Lootforge,HOLLENSTEDT,NI,DE,53.366611,9.717019,P150_T150,false,2026-10-13,2026-12-09,2026-10-13,true
 "in:lottopostshopbieselt@52.528,13.388",indie,C0004336,,Lotto & Postshop Bieselt,BERLIN,BE,DE,52.528121,13.387963,BSF,false,2025-06-14,2026-12-09,,true
+"in:lottobosch@48.288,10.078",indie,C0010959,,Lotto Bosch,VOEHRINGEN,BY,DE,48.28785,10.078,BSF,false,2026-12-09,2026-12-09,,true
 "in:lottoklingbeiltabakundzeitschriftenhandel@52.253,8.781",indie,C0009204,,Lotto Klingbeil Tabak und Zeitschriftenhandel,Bad Oeynhausen,NW,DE,52.25314,8.781452,,false,2025-11-02,2026-01-10,,false
 "in:lottoluczak@48.876,12.549",indie,C0010903,,Lotto Luczak,STRAUBING,BY,DE,48.87622,12.5491,BSF,false,2026-12-08,2026-12-09,,true
 "in:lotusschmiede@48.361,11.376",indie,C0010232,,LotusSchmiede,MARKT INDERSDORF,BY,DE,48.361294,11.376071,BSF,false,2026-10-13,2026-12-09,,true
@@ -2569,6 +2575,7 @@ gw:3731198701873547379,gw,3731198701873547379,1488,"Warhammer: Mansfield, TX",Ma
 "in:schlattlohgfachmarkt@48.266,13.023",indie,C0005089,,Schlattl OHG - Fachmarkt,Simbach am Inn,BY,DE,48.265802,13.023301,BSF,false,2025-06-14,2026-12-09,,true
 "in:schreibundspielwarenmathasgmbh@49.845,8.355",indie,C0005165,,Schreib- und Spielwaren Mathas GmbH,Oppenheim,RP,DE,49.844614,8.354821,P360_T150,false,2025-06-14,2026-12-09,2026-10-13,true
 "in:schreibwarenkraunus@51.155,14.986",indie,C0008451,,Schreibwaren Kraunus,Gorlitz,,DE,51.154868,14.985628,,false,2025-06-14,2026-01-10,,false
+"in:schwabylon@48.162,11.575",indie,C0010203,,Schwabylon,MUENCHEN,BY,DE,48.162023,11.574513,BSF,false,2026-12-09,2026-12-09,,true
 "in:schwertspiele@52.552,13.2",indie,C0004481,,Schwert & Spiele,Berlin,BE,DE,52.551702,13.199624,BSF,false,2025-06-14,2026-12-09,,true
 "in:sicompcs@51.817,9.869",indie,C0005647,,SiCom PC's,Einbeck,NI,DE,51.817367,9.869202,BSF,false,2025-06-14,2026-12-09,,true
 "in:sidequest@53.554,8.57",indie,C0004242,,Sidequest,Bremerhaven,HB,DE,53.554345,8.569508,,false,2025-06-14,2026-01-10,,false
@@ -2612,6 +2619,7 @@ gw:3731198701873547379,gw,3731198701873547379,1488,"Warhammer: Mansfield, TX",Ma
 "in:t3terminalentertainment@50.116,8.679",indie,C0001590,,T3 - Terminal Entertainment,Frankfurt,HE,DE,50.116266,8.679481,,false,2025-06-14,2026-04-05,,false
 "in:t3terminalentertainment@50.116,8.68",indie,C0001590,,T3 - Terminal Entertainment,Frankfurt,HE,DE,50.116264,8.679522,P360_T150,false,2026-10-13,2026-12-09,2026-10-13,true
 "in:tabletopzone@48.929,8.967",indie,C0006297,,TABLETOP-ZONE,VAIHINGEN AN DER ENZ,BW,DE,48.928887,8.967097,P210_T150,false,2026-04-05,2026-12-09,2026-10-13,true
+"in:tcgcollectiblesplay@51.338,12.402",indie,C0010940,,TCG Collectibles & Play,LEIPZIG,SN,DE,51.338253,12.401676,BSF,false,2026-12-09,2026-12-09,,true
 "in:tcgtavern@48.258,11.453",indie,C0010283,,TCG Tavern,DACHAU,,DE,48.2579,11.452981,BSF,false,2026-10-13,2026-12-09,,true
 "in:tcgwarehouse@51.336,12.393",indie,C0001577,,TCG Warehouse,Leipzig,SN,DE,51.335826,12.392982,P210_T150,false,2025-06-14,2026-12-09,2026-10-13,true
 "in:tradingcardcave@49.353,6.729",indie,C0006672,,TRADING CARD CAVE,Dillingen,SL,DE,49.352835,6.728737,,false,2025-06-14,2026-01-10,,false
@@ -2952,6 +2960,7 @@ gw:3731198701873547379,gw,3731198701873547379,1488,"Warhammer: Mansfield, TX",Ma
 "in:equilux@41.452,2.217",indie,C0008181,,Equilux,Santa Coloma de Gramenet,B,ES,41.45161,2.21678,BSF,false,2025-06-14,2026-12-09,,true
 "in:escolademaquetismepicoypincel@41.435,2.193",indie,C0010637,,Escola de Maquetisme Picoypincel,Barcelona,B,ES,41.4346,2.19273,,false,2026-10-13,2026-12-09,,true
 "in:esenciadepapel@37.913,-3.124",indie,C0009434,,Esencia de papel,PEAL DE BECERRO,J,ES,37.913344,-3.124007,,false,2026-04-05,2026-04-05,,false
+"in:espiral@39.69,2.843",indie,C0010961,,Espiral,BINISSALEM,PM,ES,39.689535,2.842833,BSF,false,2026-12-09,2026-12-09,,true
 "in:estacionroguetrader@39.468,-6.377",indie,C0007878,,Estacion Rogue Trader,Caceres,CC,ES,39.467744,-6.376648,BSF,false,2025-06-14,2026-12-09,,true
 "in:estel@41.384,2.147",indie,C0009492,,Estel,Barcelona,B,ES,41.38438,2.14686,BSF,false,2026-04-05,2026-12-09,,true
 "in:freaktime@39.464,-0.343",indie,C0006497,,FREAK TIME,VALENCIA,V,ES,39.463624,-0.34267,BSF,false,2025-11-02,2026-11-11,,false
@@ -3173,7 +3182,7 @@ gw:3731198701873547379,gw,3731198701873547379,1488,"Warhammer: Mansfield, TX",Ma
 "in:lizardcomics@37.377,-5.996",indie,C0009569,,Lizard Comics,SEVILLA,SE,ES,37.376713,-5.996309,BSF,false,2026-04-05,2026-12-09,,true
 "in:lizaris@37.778,-3.795",indie,C0010638,,Lizaris,JAEN,J,ES,37.777703,-3.795258,BSF,false,2026-10-13,2026-12-09,,true
 "in:llibreriaelracodelesparaules@41.741,1.805",indie,C0008345,,Llibreria El Raco de les Paraules,Sant Joan de Vilatorrada,B,ES,41.740648,1.804887,BSF,false,2025-06-14,2026-10-13,,false
-"in:llibrerialestel@41.618,2.671",indie,C0008276,,Llibreria L'Estel,Pineda de Mar,B,ES,41.618142,2.671122,BSF,false,2025-06-14,2026-12-09,,true
+"in:llibrerialestel@41.618,2.671",indie,C0008276,,Llibreria L'Estel,Pineda de Mar,B,ES,41.618142,2.671122,BSF,false,2025-06-14,2026-12-09,,false
 "in:llibreriamary@41.989,2.825",indie,C0001472,,Llibreria Mary,Girona,GI,ES,41.988951,2.824735,BSF,false,2025-06-14,2026-12-09,,true
 "in:llibreriapapereriabarba@41.412,2.017",indie,C0008176,,Llibreria Papereria Barba,Molins de Rei,B,ES,41.4117,2.0169,,false,2025-07-07,2026-04-05,,false
 "in:llibreriaipapereriaabrera@41.517,1.9",indie,C0006177,,Llibreria i Papereria Abrera,Abrera,B,ES,41.51736,1.899781,BSF,false,2025-06-14,2026-12-09,,true
@@ -3395,6 +3404,7 @@ gw:3731198701873547379,gw,3731198701873547379,1488,"Warhammer: Mansfield, TX",Ma
 "in:ufotattoostudio@36.596,-4.514",indie,C0008630,,UFO Tattoo Studio,Benalmadena,MA,ES,36.595501,-4.514343,,false,2025-12-01,2026-04-05,,false
 "in:ulduar@36.114,-5.452",indie,C0008525,,Ulduar,ALGECIRAS,CA,ES,36.114043,-5.451991,BSF,false,2025-06-14,2026-12-09,,true
 "in:ultimagames@39.003,-1.862",indie,C0001478,,Ultima Games,Albacete,AB,ES,39.003004,-1.861656,P150_T150,false,2025-06-14,2026-12-09,2026-10-13,true
+"in:umbralfriki@39.228,-0.52",indie,C0010973,,Umbral Friki,LALCUDIA,V,ES,39.228081,-0.52021,BSF,false,2026-12-09,2026-12-09,,true
 "in:unmundoenminiatura@36.691,-6.128",indie,C0009304,,Un Mundo en Miniatura,Jerez de la Frontera,CA,ES,36.691441,-6.128218,BSF,false,2025-12-01,2026-12-09,,true
 "in:unchainedgames@37.376,-6.044",indie,C0009609,,Unchained Games,TOMARES,SE,ES,37.375501,-6.043929,BSF,false,2026-04-05,2026-12-09,,true
 "in:unik@41.066,1.06",indie,C0008726,,Unik,CAMBRILS,T,ES,41.06586,1.05981,BSF,false,2025-06-14,2026-12-09,,true
@@ -3603,7 +3613,8 @@ gw:3731198701873547379,gw,3731198701873547379,1488,"Warhammer: Mansfield, TX",Ma
 "in:centreeleclercblois@47.587,1.332",indie,C0006195,,CENTRE E.LECLERC BLOIS,BLOIS,41,FR,47.586657,1.331503,BSF,false,2025-06-14,2026-12-09,,true
 "in:centreeleclercgouesnouleclercjouets@48.431,-4.466",indie,C0006021,,CENTRE E.LECLERC GOUESNOU (LECLERC JOUETS),GOUESNOU,29,FR,48.431134,-4.465867,P360,false,2025-08-07,2026-12-09,,true
 "in:centreeleclercpontivyespacetechnologie@48.071,-2.946",indie,C0006036,,CENTRE E.LECLERC PONTIVY (ESPACE TECHNOLOGIE),PONTIVY,56,FR,48.070538,-2.946475,BSF,false,2025-06-14,2026-12-09,,true
-"in:centreeleclercquimperle@47.87,-3.567",indie,C0010667,,CENTRE E.LECLERC QUIMPERLE,QUIMPERLE,29,FR,47.87013,-3.567354,,false,2026-10-13,2026-12-09,,true
+"in:centreeleclercquimperle@47.87,-3.567",indie,C0010667,,CENTRE E.LECLERC QUIMPERLE,QUIMPERLE,29,FR,47.87013,-3.567354,,false,2026-10-13,2026-12-09,,false
+"in:centreeleclercquimperle@47.986,-4.084",indie,C0010667,,CENTRE E.LECLERC QUIMPERLE,QUIMPERLE,29,FR,47.985758,-4.083992,,false,2026-12-09,2026-12-09,,true
 "in:centreeleclercquimperleespcult@47.871,-3.568",indie,C0006045,,CENTRE E.LECLERC QUIMPERLE (ESP CULT),QUIMPERLE,29,FR,47.870683,-3.567742,,false,2025-06-14,2026-01-10,,false
 "in:centreeleclercroyanespaceculturel@45.631,-0.993",indie,C0010492,,CENTRE E.LECLERC ROYAN Espace Culturel,ROYAN,,FR,45.631193,-0.993446,BSF,false,2026-10-13,2026-12-09,,true
 "in:centreeleclercsaintpriest@45.698,4.919",indie,C0008115,,CENTRE E.LECLERC SAINT PRIEST,Saint priest,69,FR,45.69831,4.919465,,false,2025-06-14,2026-04-05,,false
@@ -3628,6 +3639,7 @@ gw:3731198701873547379,gw,3731198701873547379,1488,"Warhammer: Mansfield, TX",Ma
 "in:cashexpressaurillac@44.915,2.441",indie,C0008153,,Cash Express Aurillac,Aurillac,15,FR,44.91493,2.4406,,false,2025-06-14,2025-10-04,,false
 "in:cavernedestrolls@47.908,7.211",indie,C0004500,,Caverne des Trolls,Guebwiller,68,FR,47.90836,7.21146,,false,2025-06-14,2026-04-05,,false
 "in:cavernedestrolls@47.908,7.212",indie,C0004500,,Caverne des Trolls,GUEBWILLER,68,FR,47.9084,7.2115,P210,false,2026-10-13,2026-12-09,,true
+"in:centralparkeleclercespacecultureltours@47.429,0.671",indie,C0010972,,Central Park E.Leclerc Espace Culturel Tours,SAINT CYR SUR LOIRE,37,FR,47.429079,0.671288,BSF,false,2026-12-09,2026-12-09,,true
 "in:cheznicotabacservices@49.184,6.495",indie,C0010853,,Chez Nico - Tabac & Services,BOULAY-MOSELLE,57,FR,49.183954,6.494674,BSF,false,2026-12-08,2026-12-09,,true
 "in:chicechoppe@50.75,2.252",indie,C0007805,,Chic Echoppe,Saint Omer,62,FR,50.749572,2.252455,,false,2025-06-14,2025-09-13,,false
 "in:cledeschamps@49.08,-0.658",indie,C0009752,,Cle des champs,VILLERS BOCAGE,14,FR,49.080419,-0.658007,P150_T150,false,2026-04-05,2026-12-09,2026-10-13,true
@@ -4312,7 +4324,7 @@ gw:3731198701873547379,gw,3731198701873547379,1488,"Warhammer: Mansfield, TX",Ma
 "in:wieloinformatique@50.716,2.54",indie,C0000489,,WIELO INFORMATIQUE,Hazebrouck,59,FR,50.716296,2.540219,P210,false,2025-06-14,2026-12-09,,true
 "in:warforge@43.392,5.144",indie,C0010795,,Warforge,CHATEAUNEUF LES MARTIGUES,13,FR,43.39167,5.14427,P150_T150,false,2026-12-08,2026-12-09,2026-12-08,true
 "in:wargamespirit@45.19,5.723",indie,C0009255,,Wargame Spirit,Grenoble,38,FR,45.189549,5.722616,P210_T150,false,2026-01-10,2026-12-09,2026-10-13,true
-"in:wargameseure@49.023,1.175",indie,C0006001,,Wargames Eure,EVREUX,27,FR,49.022874,1.174679,BSF,false,2025-06-14,2026-10-13,,false
+"in:wargameseure@49.023,1.175",indie,C0006001,,Wargames Eure,EVREUX,27,FR,49.02288,1.17466,BSF,false,2025-06-14,2026-12-09,,true
 "in:wargamesspirit@45.189,5.723",indie,C0004577,,Wargames Spirit,Grenoble,38,FR,45.189476,5.722555,,false,2025-06-14,2025-12-01,,false
 "in:worldoftcg@48.973,2.202",indie,C0009088,,World of TCG,Cormeilles-en-Parisis,95,FR,48.972915,2.202211,BSF,false,2025-10-04,2026-12-09,,true
 "in:yamanoteshop@47.997,2.731",indie,C0009494,,YAMANOTE SHOP,MONTARGIS,45,FR,47.997456,2.731201,P150,false,2026-04-05,2026-12-09,,true
@@ -4452,7 +4464,7 @@ gw:3731198701873547379,gw,3731198701873547379,1488,"Warhammer: Mansfield, TX",Ma
 "in:bookpoint@55.949,-4.925",indie,C0004323,,Book Point,Sunoon,AGB,GB,55.948558,-4.925459,BSF,false,2025-06-14,2026-12-09,,true
 "in:booksonthebridge@52.9,-1.275",indie,C0010321,,Books on the Bridge,LONG EATON,DBY,GB,52.900284,-1.274579,P150_T150,false,2026-10-13,2026-12-09,2026-10-13,true
 "in:bossminiaturesandgamingltd@50.612,-2.455",indie,C0002089,,Boss Miniatures and Gaming Ltd,WEYMOUTH,DOR,GB,50.611508,-2.455047,P210_T150,false,2025-06-14,2026-12-09,2026-10-13,true
-"in:bowbooks@52.046,-0.023",indie,C0010432,,Bow Books,ROYSTON,HRT,GB,52.046456,-0.022516,BSF,false,2026-10-13,2026-12-09,,true
+"in:bowbooks@52.046,-0.023",indie,C0010432,,Bow Books,ROYSTON,HRT,GB,52.046456,-0.022516,BSF,false,2026-10-13,2026-12-09,,false
 "in:bridgetrollhobbies@50.903,-3.49",indie,C0002889,,Bridge Troll Hobbies,TIVERTON,DEV,GB,50.90269,-3.489583,P360_T150,false,2026-10-13,2026-12-09,2026-10-13,true
 "in:bugbearbooks@53.483,-2.236",indie,C0010923,,Bugbear Books,MANCHESTER,MAN,GB,53.482518,-2.236197,BSF,false,2026-12-08,2026-12-09,,true
 "in:bulwarkgames@53.35,-3.003",indie,C0004781,,Bulwark Games,Bebington,WRL,GB,53.349885,-3.003109,P360_T150,false,2025-06-14,2026-12-09,2026-10-13,true
@@ -4719,6 +4731,7 @@ gw:3731198701873547379,gw,3731198701873547379,1488,"Warhammer: Mansfield, TX",Ma
 "in:geekretreatglasgow@55.859,-4.257",indie,C0006320,,GEEK RETREAT GLASGOW,GLASGOW,GLG,GB,55.859083,-4.256667,,false,2025-06-14,2025-07-07,,false
 "in:geekretreatharrogate@53.994,-1.542",indie,C0008124,,GEEK RETREAT HARROGATE,HARROGATE,NYK,GB,53.99397,-1.542277,,false,2025-06-14,2026-04-05,,false
 "in:geekretreathartlepool@54.685,-1.217",indie,C0008287,,GEEK RETREAT HARTLEPOOL,HARTLEPOOL,HPL,GB,54.684957,-1.21704,BSF,false,2025-06-14,2026-10-13,,false
+"in:geekaboo@55.859,-4.252",indie,C0010964,,GEEK-ABOO,GLASGOW,GLG,GB,55.859337,-4.251974,BSF,false,2026-12-09,2026-12-09,,true
 "in:geeksofthegalaxy@54.701,-1.599",indie,C0008802,,GEEKS OF THE GALAXY,SPENNYMOOR,DUR,GB,54.700674,-1.599035,P150_T150,false,2025-07-07,2026-12-09,2026-10-13,true
 "in:geminigames@53.645,-1.784",indie,C0005472,,GEMINI GAMES,HUDDERSFIELD,KIR,GB,53.644817,-1.784274,P360_T150,false,2025-06-14,2026-12-09,2026-10-13,true
 "in:georgedonaldltd@57.504,-1.777",indie,C0002520,,GEORGE DONALD LTD,PETERHEAD,ABD,GB,57.504033,-1.776685,,false,2026-04-05,2026-04-05,,false
@@ -5089,7 +5102,7 @@ gw:3731198701873547379,gw,3731198701873547379,1488,"Warhammer: Mansfield, TX",Ma
 "in:magicmadhouseexp@51.538,-0.021",indie,C0004576,,MAGIC MADHOUSE EXP,ENFIELD,LND,GB,51.53778,-0.021331,,false,2025-06-14,2025-10-04,,false
 "in:magicmadhouseexp@51.538,-0.022",indie,C0004576,,MAGIC MADHOUSE EXP,ENFIELD,LND,GB,51.5379,-0.021985,P360_T150,false,2025-11-02,2026-12-09,2026-10-13,true
 "in:mallettsonltd@50.263,-5.053",indie,C0002538,,MALLETT & SON LTD,TRURO,CON,GB,50.263053,-5.053382,P150_T150,false,2025-06-14,2026-12-09,2026-10-13,true
-"in:managaming@50.768,0.288",indie,C0002358,,MANA GAMING,EASTBOURNE,ESX,GB,50.767743,0.288325,P150_T150,false,2025-06-14,2026-11-11,2026-11-05,false
+"in:managaming@50.768,0.288",indie,C0002358,,MANA GAMING,EASTBOURNE,ESX,GB,50.767743,0.288325,P150,false,2025-06-14,2026-12-09,2026-11-05,true
 "in:manaforgegames@52.919,-1.476",indie,C0007980,,MANAFORGE GAMES,DERBY,DER,GB,52.919495,-1.475809,,false,2025-06-14,2026-04-05,,false
 "in:manaforgegames@52.92,-1.476",indie,C0007980,,MANAFORGE GAMES,DERBY,DER,GB,52.91951,-1.475767,P210_T150,false,2026-10-13,2026-12-09,2026-10-13,true
 "in:marginmusic@53.261,-2.126",indie,C0008604,,MARGIN MUSIC,MACCLESFIELD,CHE,GB,53.261322,-2.125777,,false,2025-06-14,2026-01-10,,false
@@ -5210,7 +5223,7 @@ gw:3731198701873547379,gw,3731198701873547379,1488,"Warhammer: Mansfield, TX",Ma
 "in:northerncardgaming@54.593,-5.688",indie,C0002401,,Northern Card Gaming,Bangor,AND,GB,54.593468,-5.687923,P360_T150,false,2026-10-13,2026-11-11,2026-10-13,false
 "in:nortontcg@51.288,-2.479",indie,C0008442,,Norton TCG,Midsomer Norton,BAS,GB,51.287547,-2.479141,P150_T150,false,2025-06-14,2026-12-09,2026-10-13,true
 "in:numberonerecords@54.851,-5.819",indie,C0003574,,Number One Records,Larne,MEA,GB,54.850819,-5.819437,P150,false,2025-06-14,2026-12-09,,true
-"in:oconnellsvariety@51.872,0.363",indie,C0010376,,O Connells Variety,GREAT DUNMOW,ESS,GB,51.872003,0.362725,BSF,false,2026-10-13,2026-12-09,,true
+"in:oconnellsvariety@51.872,0.363",indie,C0010376,,O Connells Variety,GREAT DUNMOW,ESS,GB,51.872003,0.362725,BSF,false,2026-10-13,2026-12-09,,false
 "in:oeshop@55.979,-3.232",indie,C0008603,,OESHOP,EDINBURGH,EDH,GB,55.978841,-3.232163,,false,2025-06-14,2025-09-13,,false
 "in:offworldoutpost@51.601,0.446",indie,C0005608,,OFFWORLD OUTPOST,BILLERICAY,ESS,GB,51.601226,0.445541,P360_T150,false,2025-06-14,2026-12-09,2026-10-13,true
 "in:ollaklimited@51.997,-0.721",indie,C0010938,,OLLAK LIMITED,MILTON KEYNES,MIK,GB,51.996541,-0.720724,BSF,false,2026-12-08,2026-12-09,,true
@@ -5222,7 +5235,8 @@ gw:3731198701873547379,gw,3731198701873547379,1488,"Warhammer: Mansfield, TX",Ma
 "in:ohhbespoke@51.276,-2.778",indie,C0010817,,Ohh Bespoke,CHEDDAR,,GB,51.275708,-2.777735,BSF,false,2026-11-05,2026-12-09,,true
 "in:oldeltonsclothing@51.671,-4.699",indie,C0010534,,Old Eltons Clothing,TENBY,PEM,GB,51.671466,-4.699196,BSF,false,2026-10-13,2026-12-09,,true
 "in:ontargetsupplies@50.507,-4.302",indie,C0007951,,On Target Supplies,Callington,,GB,50.507408,-4.302322,BSF,false,2025-06-14,2026-12-09,,true
-"in:orcshead@51.699,-0.19",indie,C0010843,,Orc's Head,POTTERS BAR,HRT,GB,51.699276,-0.19048,BSF,false,2026-12-08,2026-12-09,,true
+"in:orcshead@51.699,-0.19",indie,C0010843,,Orc's Head,POTTERS BAR,HRT,GB,51.699276,-0.19048,BSF,false,2026-12-08,2026-12-09,,false
+"in:orcshead@51.698,-0.191",indie,C0010843,,Orc's Head,Potters Bar,HRT,GB,51.698017,-0.190805,BSF,false,2026-12-09,2026-12-09,,true
 "in:ormegalleries@53.576,-2.275",indie,C0009034,,Orme Galleries,BURY,BUR,GB,53.575933,-2.275424,BSF,false,2025-09-13,2026-12-09,,true
 "in:outdoorsramsey@55.378,-3.436",indie,C0009969,,Outdoors Ramsey,RAMSEY,,GB,55.378051,-3.435973,BSF,false,2026-10-13,2026-10-29,,false
 "in:outdoorsramsey@54.322,-4.378",indie,C0009969,,Outdoors Ramsey,RAMSEY,,GB,54.321672,-4.378201,BSF,false,2026-12-08,2026-12-09,,true
@@ -5235,6 +5249,7 @@ gw:3731198701873547379,gw,3731198701873547379,1488,"Warhammer: Mansfield, TX",Ma
 "in:patriotgames@53.374,-1.47",indie,C0002433,,PATRIOT GAMES,SHEFFIELD,SHF,GB,53.374049,-1.469661,P360_T150,false,2025-06-14,2026-12-09,2026-10-13,true
 "in:patriotgames@53.803,-1.533",indie,C0002422,,PATRIOT GAMES,Leeds,LDS,GB,53.802641,-1.533298,P360_T150,false,2025-06-14,2026-12-09,2026-10-13,true
 "in:pendulumngaming@52.912,-0.644",indie,C0007332,,PENDULUMN GAMING,GRANTHAM,LIN,GB,52.912422,-0.643602,P210_T150,false,2025-06-14,2026-12-09,2026-10-13,true
+"in:philipjonescomputers@53.273,-3.221",indie,C0010919,,PHILIP JONES COMPUTERS,HOLYWELL,,GB,53.273029,-3.221443,BSF,false,2026-12-09,2026-12-09,,true
 "in:phoenixgames@52.458,-2.148",indie,C0002426,,PHOENIX GAMES,Stourbridge,DUD,GB,52.458027,-2.147576,P360_T150,false,2025-06-14,2026-12-09,2026-10-13,true
 "in:phx@52.475,1.752",indie,C0007095,,PHX,LOWESTOFT,,GB,52.474819,1.751688,P150,false,2025-06-14,2026-12-09,,true
 "in:piranhacomicskingstonuponthames@51.41,-0.305",indie,C0007751,,PIRANHA COMICS (KINGSTON UPON THAMES),KINGSTON-UPON-THAMES,LND,GB,51.409648,-0.305441,,false,2026-04-05,2026-04-05,,false
@@ -5507,6 +5522,7 @@ gw:3731198701873547379,gw,3731198701873547379,1488,"Warhammer: Mansfield, TX",Ma
 "in:thecoffeegallery@50.629,-1.179",indie,C0010422,,The Coffee Gallery,SHANKLIN,IOW,GB,50.629275,-1.178991,P210_T150,false,2026-10-13,2026-12-09,2026-10-13,true
 "in:thecollectibleslounge@50.389,-3.922",indie,C0010237,,The Collectibles Lounge,IVYBRIDGE,DEV,GB,50.388713,-3.92202,P150,false,2026-10-13,2026-11-04,,false
 "in:thecomputerlab@50.154,-5.074",indie,C0008000,,The Computer Lab,Falmouth,CON,GB,50.154187,-5.073924,BSF,false,2025-06-14,2026-12-09,,true
+"in:thecrafterscollectivecic@51.292,-0.757",indie,C0010960,,The Crafters Collective CIC,FARNBOROUGH,HAM,GB,51.292103,-0.757315,BSF,false,2026-12-09,2026-12-09,,true
 "in:thedeckden@53.567,-2.885",indie,C0010443,,The Deck Den,ORMSKIRK,LAN,GB,53.56679,-2.884552,BSF,false,2026-10-13,2026-12-09,,true
 "in:theden@51.727,-2.53",indie,C0010256,,The Den,LYDNEY,GLS,GB,51.726629,-2.529961,BSF,false,2026-10-13,2026-10-13,,false
 "in:thedicecup@52.959,-1.149",indie,C0005135,,The Dice Cup,NOTTINGHAM,NGM,GB,52.959296,-1.149186,P210,false,2025-06-14,2026-12-09,,true
@@ -5555,6 +5571,7 @@ gw:3731198701873547379,gw,3731198701873547379,1488,"Warhammer: Mansfield, TX",Ma
 "in:thestamppad@53.536,-2.008",indie,C0002505,,The Stamp Pad,Greenfield,MAN,GB,53.536237,-2.00752,BSF,false,2025-06-14,2026-12-09,,true
 "in:thetechsurgery@54.993,-1.428",indie,C0009442,,The Tech Surgery,South Shields,STY,GB,54.99256,-1.428119,,false,2026-01-10,2026-04-05,,false
 "in:thetoyshop@51.374,-2.138",indie,C0009510,,The Toy Shop,MELKSHAM,WIL,GB,51.373988,-2.138226,BSF,false,2025-06-14,2026-12-09,,true
+"in:thetoyshop@54.664,-3.366",indie,C0010930,,The Toy Shop,COCKERMOUTH,CMA,GB,54.663936,-3.366115,BSF,false,2026-12-09,2026-12-09,,true
 "in:thetoybox@51.206,-3.479",indie,C0004889,,The Toybox,Minehead,SOM,GB,51.206388,-3.478545,,false,2025-06-14,2026-04-05,,false
 "in:thevenueplymouth@50.372,-4.132",indie,C0004885,,The Venue Plymouth,PLYMOUTH,,GB,50.372085,-4.132403,BSF,false,2025-06-14,2026-12-09,,true
 "in:thewargamer@52.595,-1.091",indie,C0007249,,The Wargamer,Oadby,LEC,GB,52.595059,-1.090503,P150,false,2025-06-14,2026-12-09,,true
@@ -5582,6 +5599,7 @@ gw:3731198701873547379,gw,3731198701873547379,1488,"Warhammer: Mansfield, TX",Ma
 "in:toysandmorenewmilton@50.753,-1.655",indie,C0004839,,Toys and More New Milton,New Milton,HAM,GB,50.752752,-1.654664,P150,false,2025-06-14,2026-12-09,,true
 "in:triplec@52.699,-1.074",indie,C0008813,,Triple C,Syston,LEC,GB,52.699471,-1.073697,,false,2025-07-07,2026-01-10,,false
 "in:trollcave@52.856,-2.723",indie,C0009412,,Troll Cave,Wem,SHR,GB,52.856202,-2.723122,P150,false,2026-01-10,2026-12-09,,true
+"in:turtlecards@50.81,-4.353",indie,C0010954,,Turtle Cards,HOLSWORTHY,DEV,GB,50.810177,-4.352929,BSF,false,2026-12-09,2026-12-09,,true
 "in:unitedbrickshobbyshop@54.941,-3.929",indie,C0008038,,UNITED BRICKS HOBBY SHOP,CASTLE DOUGLAS,DGY,GB,54.941259,-3.929318,P210_T150,false,2025-06-14,2026-12-09,2026-10-13,true
 "in:ultimacomputers@53.493,-1.289",indie,C0009317,,Ultima Computers,Mexborough,DNC,GB,53.493159,-1.289461,BSF,false,2026-01-10,2026-12-09,,true
 "in:ultimatemodellingproducts@52.767,-0.363",indie,C0008697,,Ultimate Modelling Products,Bourne,LIN,GB,52.766998,-0.362533,P360_T150,false,2025-06-14,2026-12-09,2026-10-13,true
@@ -5706,6 +5724,7 @@ gw:3731198701873547379,gw,3731198701873547379,1488,"Warhammer: Mansfield, TX",Ma
 "in:westonmodelcentre@51.328,0.797",indie,C0002634,,Weston Model Centre,Sittingbourne,KEN,GB,51.328358,0.796868,P210,false,2025-06-14,2026-12-09,,true
 "in:wharftoyshopandpostoffice@50.215,-5.48",indie,C0009686,,Wharf Toy Shop and Post Office,ST IVES,CON,GB,50.214984,-5.479778,BSF,false,2026-04-05,2026-12-09,,true
 "in:whichcraft@51.358,-0.217",indie,C0010347,,Whichcraft,SUTTON,LND,GB,51.358409,-0.216784,BSF,false,2026-10-13,2026-12-09,,true
+"in:wildcoastgaming@51.802,-4.969",indie,C0010969,,Wild Coast Gaming,HAVERFORDWEST,PEM,GB,51.801854,-4.969115,BSF,false,2026-12-09,2026-12-09,,true
 "in:wildgifts@50.637,-4.36",indie,C0008339,,Wild Gifts,Launceston,CON,GB,50.637326,-4.360251,BSF,false,2025-06-14,2026-11-11,,false
 "in:willengames@52.48,-0.922",indie,C0002620,,Willen Games,MARKET HARBOROUGH,LCE,GB,52.479871,-0.922424,P360_T150,false,2025-06-14,2026-12-09,2026-10-13,true
 "in:wltononthamespostoffice@51.377,-0.41",indie,C0004298,,Wlton on thames post office,Walton on thames,SRY,GB,51.377224,-0.409796,,false,2025-06-14,2026-01-10,,false
@@ -5780,7 +5799,7 @@ gw:3731198701873547379,gw,3731198701873547379,1488,"Warhammer: Mansfield, TX",Ma
 "in:gangstabear@40.939,24.41",indie,C0007852,,Gangsta Bear,Kavala,A,GR,40.939194,24.410235,P150,false,2025-06-14,2026-12-09,,true
 "in:greece@39.364,22.947",indie,C0008628,,Greece,Volos,E,GR,39.364183,22.946837,,false,2025-06-14,2025-07-07,,false
 "in:hartosinthesi@39.656,20.851",indie,C0010448,,Hartosinthesi,IOANNINA,D,GR,39.656245,20.850507,BSF,false,2026-10-13,2026-11-11,,false
-"in:hobbyplanetkantza@37.989,23.858",indie,C0005800,,Hobbyplanet Kantza,"KANTZA, PALLINI",I,GR,37.988865,23.857673,BSF,false,2025-06-14,2026-12-09,,true
+"in:hobbyplanetkantza@37.989,23.858",indie,C0005800,,Hobbyplanet Kantza,"KANTZA, PALLINI",I,GR,37.988865,23.857673,BSF,false,2025-06-14,2026-12-09,,false
 "in:kaissaamorousiou@38.058,23.805",indie,C0005306,,KAISSA AMOROUSIOU,MAROUSI,I,GR,38.057939,23.805023,P360_T150,false,2025-06-14,2026-12-09,2026-10-13,true
 "in:kaissaneaserythraia@38.088,23.814",indie,C0005311,,KAISSA NEAS ERYTHRAIA,Nea Erythraia - Athens,I,GR,38.088107,23.813649,P360_T150,false,2025-06-14,2026-12-09,2026-10-13,true
 "in:kaissastorekypselis@38.004,23.737",indie,C0005916,,KAISSA STORE KYPSELIS,ATHENS,I,GR,38.003577,23.737198,,false,2025-06-14,2025-07-07,,false
@@ -6054,7 +6073,7 @@ gw:3731198701873547379,gw,3731198701873547379,1488,"Warhammer: Mansfield, TX",Ma
 "in:antrodellupogrigio@41.438,12.969",indie,C0004330,,Antro del Lupo Grigio,Latina,LT,IT,41.438165,12.969204,,false,2025-06-14,2026-04-05,,false
 "in:araaracomics@45.631,12.586",indie,C0010310,,Ara Ara Comics,SAN DONA DI PIAVE,VE,IT,45.631054,12.586057,BSF,false,2026-10-13,2026-10-13,,false
 "in:archiviomistico@42.265,12.684",indie,C0009141,,Archivio Mistico,POGGIO MIRTETO (RI),RI,IT,42.2647,12.68413,BSF,false,2025-11-02,2026-12-09,,true
-"in:area7276@45.383,12.073",indie,C0010318,,Area 72 76,CAMPONOGARA,VE,IT,45.382811,12.072775,BSF,false,2026-10-13,2026-12-09,,true
+"in:area7276@45.383,12.073",indie,C0010318,,Area 72 76,CAMPONOGARA,VE,IT,45.382811,12.072775,BSF,false,2026-10-13,2026-12-09,,false
 "in:arsmanufactorea@45.553,10.216",indie,C0000401,,Ars Manufactorea,Brescia,BS,IT,45.553451,10.216121,P360_T150,false,2025-06-14,2026-12-09,2026-10-13,true
 "in:arthousedisabatinisilvia@42.947,12.696",indie,C0009778,,Art House di Sabatini Silvia,FOLIGNO,PG,IT,42.947495,12.695771,BSF,false,2026-04-05,2026-11-11,,false
 "in:artisticdefense@41.994,12.725",indie,C0006206,,Artistic Defense,Guidonia Montecelio,RM,IT,41.993615,12.724988,,false,2025-06-14,2026-01-10,,false
@@ -6362,7 +6381,7 @@ gw:3731198701873547379,gw,3731198701873547379,1488,"Warhammer: Mansfield, TX",Ma
 "in:libertdistampare@45.619,8.947",indie,C0008183,,Libert� di Stampare,Rescaldina,MI,IT,45.618914,8.946898,BSF,false,2025-06-14,2026-12-09,,true
 "in:libreriaincipit@41.447,12.628",indie,C0008701,,Libreria Incipit,Anzio,RM,IT,41.447069,12.628174,,false,2025-06-14,2025-11-02,,false
 "in:libreriamirtillo@45.413,10.391",indie,C0007665,,Libreria Mirtillo,Montichiari,BS,IT,45.412664,10.390636,BSF,false,2025-06-14,2026-11-11,,false
-"in:libreriamondolibro@45.354,11.761",indie,C0010218,,Libreria Mondolibro,ABANO TERME,PD,IT,45.3539,11.7613,BSF,false,2026-10-13,2026-11-04,,false
+"in:libreriamondolibro@45.354,11.761",indie,C0010218,,Libreria Mondolibro,ABANO TERME,PD,IT,45.3539,11.7613,BSF,false,2026-10-13,2026-12-09,,true
 "in:libreriaroma@41.713,13.604",indie,C0009624,,Libreria Roma,SORA,FR,IT,41.713122,13.604052,BSF,false,2026-04-05,2026-12-09,,true
 "in:libreriaubikspoleto@42.734,12.736",indie,C0010049,,Libreria Ubik Spoleto,SPOLETO,PG,IT,42.733952,12.735653,BSF,false,2026-10-13,2026-12-09,,true
 "in:libreriasotterranea@41.875,12.541",indie,C0010487,,Libreria sotterranea,ROMA,RM,IT,41.874812,12.541495,BSF,false,2026-10-13,2026-12-09,,true
@@ -6429,6 +6448,7 @@ gw:3731198701873547379,gw,3731198701873547379,1488,"Warhammer: Mansfield, TX",Ma
 "in:pclike@41.547,13.514",indie,C0008882,,Pclike,CEPRANO (FR),FR,IT,41.547418,13.513911,BSF,false,2025-08-07,2026-12-09,,true
 "in:pegasoteam@45.406,9.27",indie,C0004594,,Pegaso Team,San Giuliano Milanese,MI,IT,45.406378,9.270363,,false,2025-06-14,2025-09-13,,false
 "in:pegasoteam@45.404,9.273",indie,C0004594,,Pegaso Team,San Giuliano Milanese,MI,IT,45.404257,9.272664,P150,false,2025-11-02,2026-12-09,,true
+"in:pickyourquest@43.23,13.176",indie,C0010956,,Pick Your Quest,SAN SEVERINO MARCHE,MC,IT,43.229813,13.175747,BSF,false,2026-12-09,2026-12-09,,true
 "in:pikapika@41.683,12.778",indie,C0009775,,Pika Pika,VELLETRI,RM,IT,41.6827,12.7776,BSF,false,2026-04-05,2026-11-11,,false
 "in:planetfun@45.562,10.0",indie,C0003644,,Planet Fun,Rovato,BS,IT,45.561672,9.999856,BSF,false,2025-06-14,2026-12-09,,true
 "in:pokecardsstore@41.836,12.557",indie,C0009251,,Pokecardsstore,Roma,RM,IT,41.83633,12.557146,,false,2025-11-02,2026-01-10,,false
@@ -7004,6 +7024,7 @@ gw:3731198701873547379,gw,3731198701873547379,1488,"Warhammer: Mansfield, TX",Ma
 "in:wargamerlt@54.675,25.282",indie,C0004900,,WARGAMER.LT,Vilnius,VL,LT,54.674658,25.281743,P360,false,2025-06-14,2026-12-09,,true
 "in:cinemotion@49.515,6.307",indie,C0008873,,Cinemotion,Ellange Gare,RM,LU,49.515376,6.307161,,false,2025-08-07,2026-01-10,,false
 "in:inkedgeeks13pinkfluffyunicorns@49.494,5.982",indie,C0001258,,Inked Geeks / 13PinkFluffyUnicorns,Esch-Sur-Alzette,ES,LU,49.494423,5.982149,P360_T150,false,2025-06-14,2026-12-09,2026-10-13,true
+"in:jbftoysandtrains@49.584,6.136",indie,C0010888,,JBF Toys and Trains,HOWALD,LU,LU,49.584377,6.136084,P150,false,2026-12-09,2026-12-09,,true
 "in:lereservoir@49.612,6.131",indie,C0005233,,Le Reservoir,Luxembourg,LU,LU,49.612311,6.130613,P360_T150,false,2025-06-14,2026-12-09,2026-10-13,true
 "in:meeplemonastery@49.815,6.417",indie,C0008864,,Meeple Monastery,ECHTERNACH,EC,LU,49.815229,6.417079,BSF,false,2025-08-07,2026-11-11,,false
 "in:spielbarsarl@49.601,6.134",indie,C0000688,,SPIELBAR SARL,LUXEMBOURG,LU,LU,49.601461,6.134388,,false,2025-06-14,2025-07-07,,false
@@ -7249,7 +7270,7 @@ gw:3731198701873547379,gw,3731198701873547379,1488,"Warhammer: Mansfield, TX",Ma
 "in:arcaneforge@52.348,4.905",indie,C0010048,,Arcane Forge,AMSTERDAM,NH,NL,52.347959,4.904904,P360_T150,false,2026-10-13,2026-12-09,2026-10-13,true
 "in:bmmgames@52.483,4.66",indie,C0001705,,BMM GAMES,BEVERWIJK,NH,NL,52.482943,4.65958,BSF,false,2025-06-14,2026-12-09,,true
 "in:brosbrielle@51.901,4.164",indie,C0010073,,BROs Brielle,BRIELLE,ZH,NL,51.900931,4.163613,P150_T150,false,2026-10-13,2026-12-09,2026-10-13,true
-"in:bedrukjeblokjenl@51.858,4.532",indie,C0010135,,Bedrukjeblokje.nl,BARENDRECHT,ZH,NL,51.858317,4.532175,BSF,false,2026-10-13,2026-11-11,,false
+"in:bedrukjeblokjenl@51.858,4.532",indie,C0010135,,Bedrukjeblokje.nl,BARENDRECHT,ZH,NL,51.858317,4.532175,BSF,false,2026-10-13,2026-12-09,,true
 "in:boshes@52.511,4.668",indie,C0001710,,Bos Hes,HEEMSKERK,NH,NL,52.511178,4.667788,P210,false,2025-06-14,2026-12-09,,true
 "in:brunameppel@52.696,6.191",indie,C0006412,,Bruna Meppel,Meppel,DR,NL,52.696383,6.190613,BSF,false,2025-06-14,2026-12-09,,true
 "in:brunasoest@52.185,5.299",indie,C0010483,,Bruna Soest,SOEST,UT,NL,52.184599,5.29852,BSF,false,2026-10-13,2026-11-11,,false
@@ -7280,7 +7301,8 @@ gw:3731198701873547379,gw,3731198701873547379,1488,"Warhammer: Mansfield, TX",Ma
 "in:halte13@51.814,4.667",indie,C0005871,,Halte 13,Dordrecht,ZH,NL,51.814322,4.667424,P360,false,2026-10-13,2026-12-09,,true
 "in:hesemans@51.586,4.777",indie,C0001808,,Hesemans,Breda,NB,NL,51.586365,4.776867,BSF,false,2025-06-14,2026-12-09,,true
 "in:hmkt@51.315,5.34",indie,C0005807,,Hmkt,Bergeijk,NB,NL,51.314793,5.339748,,false,2025-06-14,2025-07-07,,false
-"in:hobby4you2@52.397,5.175",indie,C0010909,,Hobby4you2,ALMERE,FL,NL,52.396685,5.175209,BSF,false,2026-12-08,2026-12-09,,true
+"in:hobby4you2@52.397,5.175",indie,C0010909,,Hobby4you2,ALMERE,FL,NL,52.396685,5.175209,BSF,false,2026-12-08,2026-12-09,,false
+"in:hobby4you2@52.365,5.211",indie,C0010909,,Hobby4you2,ALMERE,FL,NL,52.365446,5.211234,BSF,false,2026-12-09,2026-12-09,,true
 "in:homeofentertainmenthoe@52.558,5.917",indie,C0003080,,Home of Entertainment (HOE),Kampen,OV,NL,52.558331,5.917113,BSF,false,2025-06-14,2026-12-09,,true
 "in:intertoyslangendriessen@51.368,6.169",indie,C0001851,,INTERTOYS LANGEN DRIESSEN,Venlo,LI,NL,51.367723,6.16895,BSF,false,2025-06-14,2026-12-09,,true
 "in:inkmywholebodywaalwijk@51.693,5.087",indie,C0007540,,Ink my whole body Waalwijk,Waalwijk,NB,NL,51.693395,5.087076,,false,2025-06-14,2025-11-02,,false
@@ -7989,6 +8011,7 @@ gw:3731198701873547379,gw,3731198701873547379,1488,"Warhammer: Mansfield, TX",Ma
 "in:centrumlekhobbybokstaven@60.884,15.119",indie,C0001723,,Centrum Lek & Hobby Bokstaven,Rattvik,W,SE,60.883774,15.118803,BSF,false,2025-06-14,2026-12-09,,true
 "in:colorama@62.878,17.866",indie,C0006630,,Colorama,Lunde,Y,SE,62.877658,17.865697,P150,false,2025-06-14,2026-10-13,,false
 "in:cria@58.433,15.597",indie,C0008319,,Cria,Linkoping,E,SE,58.43261,15.596832,,false,2025-06-14,2025-07-07,,false
+"in:cursedcollectibles@60.499,15.395",indie,C0010944,,Cursed Collectibles,BORLANGE,W,SE,60.49947,15.394806,P150,false,2026-12-09,2026-12-09,,true
 "in:datadoktorn@57.665,14.972",indie,C0003470,,DataDoktorn,EKSJO,F,SE,57.665232,14.971892,P210_T150,false,2025-06-14,2026-12-09,2026-10-13,true
 "in:datorkollen@63.29,18.716",indie,C0009740,,Datorkollen,ORNSKOLDSVIK,Y,SE,63.289665,18.716119,P150_T150,false,2026-04-05,2026-12-09,2026-10-13,true
 "in:direktendanielasspeltobaksbutik@55.874,12.832",indie,C0010509,,Direkten Danielas Spel & Tobaksbutik,LANDSKRONA,M,SE,55.874246,12.831711,BSF,false,2026-10-13,2026-11-11,,false
@@ -8024,6 +8047,7 @@ gw:3731198701873547379,gw,3731198701873547379,1488,"Warhammer: Mansfield, TX",Ma
 "in:jimsspelhorna@65.583,22.159",indie,C0004954,,Jims Spelhorna,Lulea,BD,SE,65.582807,22.15856,BSF,false,2025-06-14,2026-12-09,,true
 "in:kbrchobbymaskinab@60.601,15.575",indie,C0002843,,KB RC-Hobby & Maskin AB,Falun,W,SE,60.601284,15.575139,BSF,false,2025-06-14,2026-12-09,,true
 "in:klackenbergsbokerochpapper@59.362,17.875",indie,C0008650,,KLACKENBERGS BOKER OCH PAPPER,STOCKHOLM,AB,SE,59.362418,17.874571,P210,false,2025-06-14,2026-12-09,,true
+"in:knektensotium@59.372,16.513",indie,C0010822,,KNEKTENS OTIUM,ESKILSTUNA,D,SE,59.371807,16.512973,BSF,false,2026-12-09,2026-12-09,,true
 "in:kamikoab@56.031,14.157",indie,C0006443,,Kamiko AB,Kristianstad,M,SE,56.031385,14.157143,P150,false,2025-08-07,2026-12-09,,true
 "in:kellerglennmalerifargbutik@55.554,14.355",indie,C0008471,,Keller & Glenn Maleri & Fargbutik,Simrishamn,M,SE,55.55426,14.355028,BSF,false,2025-06-14,2026-12-09,,true
 "in:kortlabbet@56.901,14.556",indie,C0010590,,Kortlabbet,ALVESTA,G,SE,56.900825,14.55633,BSF,false,2026-10-13,2026-12-09,,true

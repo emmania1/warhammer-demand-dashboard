@@ -296,27 +296,27 @@ iso_week,store_id,country,brand,paints,reads,opening,received,gone,sell_through
 2026-W46,the_outpost,GB,Vallejo,281,3,1057.0,0.0,10.0,0.009
 2026-W46,titan_games,US,Vallejo,10,1,51.0,0.0,3.0,0.059
 2026-W50,beanie_games,GB,Army Painter,207,1,844.0,0.0,0.0,0.0
-2026-W50,element_games,GB,Army Painter,93,1,589.0,0.0,2.0,0.003
-2026-W50,firestorm_games,GB,Army Painter,302,1,3466.0,0.0,3.0,0.001
+2026-W50,element_games,GB,Army Painter,91,1,581.0,0.0,12.0,0.021
+2026-W50,firestorm_games,GB,Army Painter,302,1,3466.0,0.0,11.0,0.003
 2026-W50,loaded_dice,GB,Army Painter,167,1,693.0,0.0,0.0,0.0
 2026-W50,the_outpost,GB,Army Painter,210,1,575.0,0.0,2.0,0.003
 2026-W50,battle_city_games,GB,Citadel Base/Layer,1,1,88.0,0.0,0.0,0.0
 2026-W50,beanie_games,GB,Citadel Base/Layer,129,1,667.0,0.0,0.0,0.0
-2026-W50,element_games,GB,Citadel Base/Layer,10,1,58.0,0.0,1.0,0.017
-2026-W50,firestorm_games,GB,Citadel Base/Layer,146,1,1598.0,0.0,3.0,0.002
+2026-W50,element_games,GB,Citadel Base/Layer,10,1,58.0,0.0,3.0,0.052
+2026-W50,firestorm_games,GB,Citadel Base/Layer,146,1,1598.0,228.0,25.0,0.014
 2026-W50,games_a_plunder,US,Citadel Base/Layer,148,1,424.0,0.0,0.0,0.0
 2026-W50,jeux_az_games,CA,Citadel Base/Layer,147,1,288.0,0.0,0.0,0.0
-2026-W50,loaded_dice,GB,Citadel Base/Layer,111,1,980.0,6.0,2.0,0.002
-2026-W50,nutmeg_games,US,Citadel Base/Layer,146,1,564.0,0.0,0.0,0.0
-2026-W50,pastime_sports_games,CA,Citadel Base/Layer,148,1,2544.0,0.0,1.0,0.0
-2026-W50,the_outpost,GB,Citadel Base/Layer,147,1,354.0,0.0,0.0,0.0
-2026-W50,firestorm_games,GB,Tone Pro,150,1,1853.0,0.0,4.0,0.002
+2026-W50,loaded_dice,GB,Citadel Base/Layer,111,1,980.0,6.0,7.0,0.007
+2026-W50,nutmeg_games,US,Citadel Base/Layer,146,1,564.0,0.0,3.0,0.005
+2026-W50,pastime_sports_games,CA,Citadel Base/Layer,148,1,2544.0,16.0,2.0,0.001
+2026-W50,the_outpost,GB,Citadel Base/Layer,147,1,354.0,0.0,1.0,0.003
+2026-W50,firestorm_games,GB,Tone Pro,150,1,1853.0,285.0,9.0,0.004
 2026-W50,games_a_plunder,US,Tone Pro,150,1,889.0,0.0,0.0,0.0
 2026-W50,jeux_az_games,CA,Tone Pro,150,1,300.0,0.0,0.0,0.0
-2026-W50,loaded_dice,GB,Tone Pro,147,1,1220.0,0.0,0.0,0.0
+2026-W50,loaded_dice,GB,Tone Pro,147,1,1220.0,0.0,3.0,0.002
 2026-W50,nutmeg_games,US,Tone Pro,150,1,416.0,0.0,0.0,0.0
 2026-W50,the_outpost,GB,Tone Pro,129,1,816.0,0.0,1.0,0.001
 2026-W50,element_games,GB,Vallejo,5,1,27.0,0.0,0.0,0.0
-2026-W50,firestorm_games,GB,Vallejo,262,1,837.0,0.0,0.0,0.0
-2026-W50,loaded_dice,GB,Vallejo,290,1,1224.0,0.0,0.0,0.0
+2026-W50,firestorm_games,GB,Vallejo,262,1,837.0,1.0,5.0,0.006
+2026-W50,loaded_dice,GB,Vallejo,289,1,1222.0,0.0,3.0,0.002
 2026-W50,the_outpost,GB,Vallejo,273,1,983.0,0.0,0.0,0.0

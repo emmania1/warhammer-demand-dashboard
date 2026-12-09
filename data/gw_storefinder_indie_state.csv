@@ -828,17 +828,32 @@ key,name,city,country,lat,lng,stock_range,as_of
 "in:leadingedgeelectronics@-41.05,145.904",Leading Edge Electronics,BURNIE,AU,-41.049549,145.903747,,2026-12-09
 "in:dambracomputers@-34.729,138.677",D'Ambra Computers,ELIZABETH,AU,-34.728916,138.677497,,2026-12-09
 "in:maitlandtoyworld@-32.735,151.559",Maitland Toyworld,MAITLAND,AU,-32.73486,151.558696,,2026-12-09
+"in:umbralfriki@39.228,-0.52",Umbral Friki,LALCUDIA,ES,39.228081,-0.52021,BSF,2026-12-09
+"in:centralparkeleclercespacecultureltours@47.429,0.671",Central Park E.Leclerc Espace Culturel Tours,SAINT CYR SUR LOIRE,FR,47.429079,0.671288,BSF,2026-12-09
+"in:wildcoastgaming@51.802,-4.969",Wild Coast Gaming,HAVERFORDWEST,GB,51.801854,-4.969115,BSF,2026-12-09
+"in:biancaskiosk@49.796,9.936",Bianca's Kiosk,WUERZBURG,DE,49.795546,9.936404,BSF,2026-12-09
+"in:geekaboo@55.859,-4.252",GEEK-ABOO,GLASGOW,GB,55.859337,-4.251974,BSF,2026-12-09
+"in:christiansittlergeschenkemehr@48.107,10.486",Christian Sittler Geschenke & mehr,HAUSEN-ERBSHAUSEN,DE,48.107285,10.485764,BSF,2026-12-09
+"in:espiral@39.69,2.843",Espiral,BINISSALEM,ES,39.689535,2.842833,BSF,2026-12-09
+"in:thecrafterscollectivecic@51.292,-0.757",The Crafters Collective CIC,FARNBOROUGH,GB,51.292103,-0.757315,BSF,2026-12-09
+"in:lottobosch@48.288,10.078",Lotto Bosch,VOEHRINGEN,DE,48.28785,10.078,BSF,2026-12-09
+"in:pickyourquest@43.23,13.176",Pick Your Quest,SAN SEVERINO MARCHE,IT,43.229813,13.175747,BSF,2026-12-09
+"in:turtlecards@50.81,-4.353",Turtle Cards,HOLSWORTHY,GB,50.810177,-4.352929,BSF,2026-12-09
 "in:queensgarden@48.896,2.091",Queen's Garden,SAINT GERMAIN EN LAYE,FR,48.89587,2.09133,BSF,2026-12-09
 "in:librairiepapeteriefantasio@45.768,4.88",Librairie Papeterie Fantasio,VILLEURBANNE,FR,45.767525,4.879729,BSF,2026-12-09
+"in:cursedcollectibles@60.499,15.395",Cursed Collectibles,BORLANGE,SE,60.49947,15.394806,P150,2026-12-09
 "in:secretcardtcg@59.341,18.033",Secret Card TCG,STOCKHOLM,SE,59.341085,18.033142,BSF,2026-12-09
 "in:atlantisgamingrealm@52.753,0.398",Atlantis Gaming Realm,KINGS LYNN,GB,52.75316,0.398307,BSF,2026-12-09
+"in:tcgcollectiblesplay@51.338,12.402",TCG Collectibles & Play,LEIPZIG,DE,51.338253,12.401676,BSF,2026-12-09
 "in:tattootomstudio@59.984,11.239",Tattoo Tom Studio,SORUMSAND,NO,59.984086,11.238557,BSF,2026-12-09
 "in:ollaklimited@51.997,-0.721",OLLAK LIMITED,MILTON KEYNES,GB,51.996541,-0.720724,BSF,2026-12-09
 "in:ceolmundsdungeon@52.48,-1.739",Ceolmunds Dungeon,SOLIHULL,GB,52.479656,-1.739447,BSF,2026-12-09
+"in:bastellaedchentintenklecks@51.125,13.577",Bastellaedchen & Tintenklecks,COSWIG,DE,51.12547,13.577326,BSF,2026-12-09
 "in:topriparazionecentrocommercialetiziano@45.677,12.337",Top Riparazione Centro Commerciale Tiziano,OLMI,IT,45.677203,12.337393,BSF,2026-12-09
 "in:gajah@48.837,-1.601",Gajah,GRANVILLE,FR,48.83725,-1.600623,BSF,2026-12-09
 "in:ludiheaven@50.568,3.217",Ludi Heaven,CYSOING,FR,50.567681,3.217301,BSF,2026-12-09
 "in:apleinrves@47.215,-1.553",A Plein R�ves,NANTES,FR,47.214744,-1.552563,BSF,2026-12-09
+"in:thetoyshop@54.664,-3.366",The Toy Shop,COCKERMOUTH,GB,54.663936,-3.366115,BSF,2026-12-09
 "in:guyajeuxmarmande@44.5,0.167",Guyajeux Marmande,MARMANDE,FR,44.50005,0.16653,BSF,2026-12-09
 "in:primeriparazione@45.561,12.234",Prime riparazione,MOGLIANO VENETO,IT,45.561112,12.233707,BSF,2026-12-09
 "in:randomnerd@58.59,16.187",Random Nerd,NORRKOPING,SE,58.590488,16.187369,BSF,2026-12-09
@@ -846,6 +861,7 @@ key,name,city,country,lat,lng,stock_range,as_of
 "in:bugbearbooks@53.483,-2.236",Bugbear Books,MANCHESTER,GB,53.482518,-2.236197,BSF,2026-12-09
 "in:cartesetdonjons@45.564,5.444",Cartes et donjons,LA TOUR-DU-PIN,FR,45.564389,5.444388,BSF,2026-12-09
 "in:starshopnovara@45.447,8.615",Star Shop Novara,NOVARA,IT,45.44678,8.61524,BSF,2026-12-09
+"in:philipjonescomputers@53.273,-3.221",PHILIP JONES COMPUTERS,HOLYWELL,GB,53.273029,-3.221443,BSF,2026-12-09
 "in:starshoporbassano@45.007,7.539",Star Shop Orbassano,ORBASSANO,IT,45.007329,7.538784,BSF,2026-12-09
 "in:lacavernedufarfadet@48.774,5.16",La Caverne du Farfadet,BAR LE DUC,FR,48.774419,5.16014,BSF,2026-12-09
 "in:frostymodelsskegness@53.141,0.326",Frosty Models Skegness,SKEGNESS,GB,53.141375,0.325699,BSF,2026-12-09
@@ -854,7 +870,7 @@ key,name,city,country,lat,lng,stock_range,as_of
 "in:craftedgalore@50.867,-0.984",Crafted Galore,HAVANT,GB,50.866721,-0.983868,BSF,2026-12-09
 "in:geekfactory@48.833,2.387",Geek Factory,PARIS,FR,48.833489,2.387197,BSF,2026-12-09
 "in:markthuisfriesland@52.711,5.76",Markthuis Friesland,EMMELOORD,NL,52.711071,5.760187,BSF,2026-12-09
-"in:hobby4you2@52.397,5.175",Hobby4you2,ALMERE,NL,52.396685,5.175209,BSF,2026-12-09
+"in:hobby4you2@52.365,5.211",Hobby4you2,ALMERE,NL,52.365446,5.211234,BSF,2026-12-09
 "in:themodelpainter@52.627,-1.686",The Model Painter,TAMWORTH,GB,52.627287,-1.685957,BSF,2026-12-09
 "in:playlotno@60.484,5.297",Playlot.no,NYBORG,NO,60.483934,5.29698,BSF,2026-12-09
 "in:espaceculturelleclerclasouterraine@46.234,1.482",Espace Culturel Leclerc La souterraine,LA SOUTERRAINE,FR,46.233992,1.482105,BSF,2026-12-09
@@ -868,6 +884,7 @@ key,name,city,country,lat,lng,stock_range,as_of
 "in:beatomikstudio@39.837,-0.467",Beatomik Studio,GELDO,ES,39.83658,-0.467303,BSF,2026-12-09
 "in:auxjeuxdelhibours@43.005,-0.101",Aux Jeux de l'Hibours,ARGELES GAZOST,FR,43.005355,-0.100722,BSF,2026-12-09
 "in:85microinformatique@46.648,-1.434",85 Micro Informatique,LA ROCHE-SUR-YON,FR,46.648263,-1.434141,BSF,2026-12-09
+"in:jbftoysandtrains@49.584,6.136",JBF Toys and Trains,HOWALD,LU,49.584377,6.136084,P150,2026-12-09
 "in:laboutiquefantastik@47.44,-1.499",La Boutique FantastiK,NORT-SUR-ERDRE,FR,47.439825,-1.49882,BSF,2026-12-09
 "in:pelimiesvaasa@63.096,21.614",Pelimies Vaasa,VAASA,FI,63.095525,21.614053,BSF,2026-12-09
 "in:aquitaz@57.184,14.04",Aquitaz,VARNAMO,SE,57.184388,14.039969,BSF,2026-12-09
@@ -876,6 +893,7 @@ key,name,city,country,lat,lng,stock_range,as_of
 "in:vintagame@52.626,4.767",Vintagame,ALKMAAR,NL,52.626005,4.766523,BSF,2026-12-09
 "in:solotechpromadrid@40.193,-3.68",SoloTechPro Madrid,VALDEMORO,ES,40.193055,-3.679739,BSF,2026-12-09
 "in:nuestraguarida@28.119,-15.525",Nuestra Guarida,ARUCAS,ES,28.11913,-15.52521,BSF,2026-12-09
+"in:manavault@49.768,17.073",ManaVault,PLZEN,CZ,49.767736,17.073145,BSF,2026-12-09
 "in:millinformatique@46.632,1.065",Mill'Informatique,LE BLANC,FR,46.63235,1.06474,BSF,2026-12-09
 "in:jeuxtuils@47.359,-1.017",Jeux Tu Ils,SAINT-FLORENT-LE-VIEIL,FR,47.358548,-1.016765,BSF,2026-12-09
 "in:pokekelt@53.496,-2.512",Poke Kelt,LEIGH,GB,53.495603,-2.512087,BSF,2026-12-09
@@ -896,7 +914,7 @@ key,name,city,country,lat,lng,stock_range,as_of
 "in:lestuiles@43.753,-1.328",LES TUILES,SOUSTONS,FR,43.753095,-1.328383,BSF,2026-12-09
 "in:3ddiel@52.574,13.879",3D-Diel,STRAUSBERG,DE,52.57407,13.878942,BSF,2026-12-09
 "in:lubelka@38.345,-0.491",Lubelka,ALICANTE,ES,38.345068,-0.49131,P210,2026-12-09
-"in:orcshead@51.699,-0.19",Orc's Head,POTTERS BAR,GB,51.699276,-0.19048,BSF,2026-12-09
+"in:orcshead@51.698,-0.191",Orc's Head,Potters Bar,GB,51.698017,-0.190805,BSF,2026-12-09
 "in:epitcgcollection@44.903,8.605",E.P.I. TCG COLLECTION,ALESSANDRIA,IT,44.90292,8.604587,BSF,2026-12-09
 "in:latabaldicola@45.82,12.535",LA TABALDICOLA,MANSUE,IT,45.81974,12.5347,BSF,2026-12-09
 "in:zulutacticalairsoft@52.989,-2.136",Zulu Tactical Airsoft,STOKE-ON-TRENT,GB,52.988574,-2.135588,BSF,2026-12-09
@@ -909,6 +927,7 @@ key,name,city,country,lat,lng,stock_range,as_of
 "in:tsunamicomics@45.039,7.523",TSUNAMI COMICS,RIVALTA DI TORINO,IT,45.038591,7.52294,BSF,2026-12-09
 "in:lacavernedesnains@49.06,2.06",LA CAVERNE DES NAINS,OSNY,FR,49.06039,2.060055,BSF,2026-12-09
 "in:cartolerialangoloperlufficio@44.692,7.855",CARTOLERIA L'ANGOLO PER L'UFFICIO,BRA,IT,44.692445,7.854728,BSF,2026-12-09
+"in:knektensotium@59.372,16.513",KNEKTENS OTIUM,ESKILSTUNA,SE,59.371807,16.512973,BSF,2026-12-09
 "in:kuromastore@38.683,-6.408",Kuroma Store,ALMENDRALEJO,ES,38.682905,-6.408381,BSF,2026-12-09
 "in:thedicejail@53.079,-0.956",THE DICE JAIL,SOUTHWELL,GB,53.078622,-0.955798,P150,2026-12-09
 "in:premiercubbingtonsuperstore@52.31,-1.511",PREMIER CUBBINGTON SUPERSTORE,LEAMINGTON SPA,GB,52.31009,-1.511208,BSF,2026-12-09
@@ -993,7 +1012,7 @@ key,name,city,country,lat,lng,stock_range,as_of
 "in:dungeonfreakminis@52.661,6.741",Dungeon Freak Minis,COEVORDEN,NL,52.660705,6.740596,BSF,2026-12-09
 "in:affairslyon@45.75,4.93",AFFAIR'S Lyon,Vaulx-en-Velin,FR,45.749563,4.929691,,2026-12-09
 "in:cafeink@49.492,0.106",Cafe Ink,Le Havre,FR,49.492455,0.105892,,2026-12-09
-"in:centreeleclercquimperle@47.87,-3.567",CENTRE E.LECLERC QUIMPERLE,QUIMPERLE,FR,47.87013,-3.567354,,2026-12-09
+"in:centreeleclercquimperle@47.986,-4.084",CENTRE E.LECLERC QUIMPERLE,QUIMPERLE,FR,47.985758,-4.083992,,2026-12-09
 "in:somethingoldsomethingnew@54.825,-1.448",Something old something new,Houghton le Spring,GB,54.825218,-1.44829,,2026-12-09
 "in:espacecultureleleclercpaimpol@48.779,-3.053",Espace Culturel E.Leclerc Paimpol,Paimpol,FR,48.778969,-3.053239,,2026-12-09
 "in:espacecultureleleclercstetiennedurouvray@49.388,1.071",Espace Culturel E.Leclerc St Etienne du Rouvray,Saint-Étienne-du-Rouvray,FR,49.388424,1.071273,,2026-12-09
@@ -1155,7 +1174,6 @@ key,name,city,country,lat,lng,stock_range,as_of
 "in:turklovern@55.373,13.159",Turklovern,TRELLEBORG,SE,55.372807,13.159305,BSF,2026-12-09
 "in:holocroncardlounge@51.128,-3.004",Holocron Card Lounge,BRIDGWATER,GB,51.128296,-3.00421,P150_T150,2026-12-09
 "in:unicards@55.862,9.849",Unicards,HORSENS,DK,55.862038,9.849176,BSF,2026-12-09
-"in:bowbooks@52.046,-0.023",Bow Books,ROYSTON,GB,52.046456,-0.022516,BSF,2026-12-09
 "in:wboyescoltdlongton@52.988,-2.135",W Boyes & Co.Ltd Longton,Stoke On Trent,GB,52.988083,-2.135345,,2026-12-09
 "in:kelz0rhillerod@55.932,12.299",Kelz0r Hillerod,HILLEROD,DK,55.93237,12.298935,P360_T150,2026-12-09
 "in:jamatrolla@53.34,15.031",Jama Trolla,STARGARD,PL,53.3396,15.0315,BSF,2026-12-09
@@ -1192,7 +1210,6 @@ key,name,city,country,lat,lng,stock_range,as_of
 "in:ucase@37.957,23.855",U-Case,PEANIA,GR,37.957049,23.855227,BSF,2026-12-09
 "in:sendixretroraiders@48.689,5.323",Sendix Retro Raiders,LIGNY EN BARROIS,FR,48.688549,5.322901,BSF,2026-12-09
 "in:distritozerovitoria@42.843,-2.685",DISTRITO ZERO VITORIA,VITORIA,ES,42.842625,-2.685274,BSF,2026-12-09
-"in:oconnellsvariety@51.872,0.363",O Connells Variety,GREAT DUNMOW,GB,51.872003,0.362725,BSF,2026-12-09
 "in:krakengiochifumetti@44.704,10.634",Kraken Giochi & Fumetti,REGGIO EMILIA,IT,44.704145,10.6343,BSF,2026-12-09
 "in:toyplanetmaliano@43.427,-3.839",Toy Planet Maliano,MALIANO,ES,43.427146,-3.838645,BSF,2026-12-09
 "in:sidequest@52.514,-3.313",Side Quest,NEWTOWN,GB,52.514416,-3.313168,P360_T150,2026-12-09
@@ -1231,7 +1248,6 @@ key,name,city,country,lat,lng,stock_range,as_of
 "in:everythingpopculture@50.387,-4.163",Everything Pop Culture,PLYMOUTH,GB,50.387083,-4.163349,BSF,2026-12-09
 "in:booksonthebridge@52.9,-1.275",Books on the Bridge,LONG EATON,GB,52.900284,-1.274579,P150_T150,2026-12-09
 "in:levelup@51.76,18.086",Level Up,KALISZ,PL,51.75958,18.085575,BSF,2026-12-09
-"in:area7276@45.383,12.073",Area 72 76,CAMPONOGARA,IT,45.382811,12.072775,BSF,2026-12-09
 "in:sharkgamesvault@36.702,-4.443",SHARK GAMES VAULT,MALAGA,ES,36.70225,-4.4431,BSF,2026-12-09
 "in:appinformaticagetafenorte@40.313,-3.715",APP informatica Getafe Norte,GETAFE,ES,40.313146,-3.715118,BSF,2026-12-09
 "in:dmreptiles@50.406,-4.187",DM Reptiles,PLYMOUTH,GB,50.405691,-4.186575,BSF,2026-12-09
@@ -1290,6 +1306,7 @@ key,name,city,country,lat,lng,stock_range,as_of
 "in:tabletopgamingcafe@51.916,-0.66",Tabletop Gaming Cafe,LEIGHTON BUZZARD,GB,51.916153,-0.660005,P150_T150,2026-12-09
 "in:computerundsmartphoneservicecomeye@47.841,12.983",Computer und Smartphone Service Comeye,FREILASSING,DE,47.840656,12.983153,BSF,2026-12-09
 "in:denglademeeple@57.045,9.922",Den glade meeple,AALBORG,DK,57.045378,9.922423,BSF,2026-12-09
+"in:libreriamondolibro@45.354,11.761",Libreria Mondolibro,ABANO TERME,IT,45.3539,11.7613,BSF,2026-12-09
 "in:ladsndadstcg@53.833,-1.777",Lads N Dads TCG,Shipley,GB,53.833301,-1.776688,,2026-12-09
 "in:sucesoresdenemesioangel@35.272,-2.944",SUCESORES DE NEMESIO ANGEL,MELILLA,ES,35.272078,-2.943644,BSF,2026-12-09
 "in:stylecreep@51.473,-0.338",Stylecreep,ISLEWORTH,GB,51.473335,-0.33789,BSF,2026-12-09
@@ -1297,6 +1314,7 @@ key,name,city,country,lat,lng,stock_range,as_of
 "in:thenookandhobby@52.843,-8.986",The Nook and Hobby,ENNIS,IE,52.842597,-8.986209,P150_T150,2026-12-09
 "in:simonimus@48.246,10.36",Simonimus,KRUMBACH,DE,48.24581,10.3604,BSF,2026-12-09
 "in:ready4gameone@53.469,7.484",Ready4GameOne,AURICH,DE,53.469405,7.484281,P150,2026-12-09
+"in:schwabylon@48.162,11.575",Schwabylon,MUENCHEN,DE,48.162023,11.574513,BSF,2026-12-09
 "in:happyroomtattoo@38.926,-6.351",Happy Room Tattoo,MERIDA,ES,38.926182,-6.350882,BSF,2026-12-09
 "in:essemmemultimedia@45.054,12.065",Essemme Multimedia,ADRIA,IT,45.05351,12.0647,BSF,2026-12-09
 "in:tantesoeren@52.831,13.808",Tante-Soeren,EBERSWALDE,DE,52.830954,13.808281,BSF,2026-12-09
@@ -1307,6 +1325,7 @@ key,name,city,country,lat,lng,stock_range,as_of
 "in:gamesalley@44.278,9.745",GAMES ALLEY,CEPARANA (SP),IT,44.277556,9.745076,BSF,2026-12-09
 "in:thebull@40.179,18.037",The Bull,NARDO,IT,40.178798,18.037393,P150,2026-12-09
 "in:mythic@41.615,2.662",Mythic,CALELLA,ES,41.615335,2.661935,P210_T150,2026-12-09
+"in:bedrukjeblokjenl@51.858,4.532",Bedrukjeblokje.nl,BARENDRECHT,NL,51.858317,4.532175,BSF,2026-12-09
 "in:playoteketjonkoping@57.783,14.172",Playoteket Jonkoping,JONKOPING,SE,57.782596,14.17183,P210_T150,2026-12-09
 "in:indesix@42.704,9.452",Inde'Six,BASTIA,FR,42.704003,9.452152,BSF,2026-12-09
 "in:draklunden@60.345,17.517",Draklunden,TIERP,SE,60.344856,17.517419,BSF,2026-12-09
@@ -1469,6 +1488,7 @@ key,name,city,country,lat,lng,stock_range,as_of
 "in:anaislibros@43.384,-3.221",Anais Libros,CASTRO URDIALES,ES,43.384164,-3.220579,BSF,2026-12-09
 "in:madbros@49.474,10.989",Mad Bro`s,FUERTH,DE,49.473524,10.988757,BSF,2026-12-09
 "in:hemelwargamers@51.749,-0.472",HEMEL WARGAMERS,HEMEL HEMPSTEAD,GB,51.749454,-0.472401,P150,2026-12-09
+"in:vault1b@48.41,15.603",Vault1B,KREMS AN DER DONAU,AT,48.410406,15.603269,BSF,2026-12-09
 "in:gamescape@37.94,23.739",Gamescape,AGIOS DIMITRIOS,GR,37.939951,23.739334,BSF,2026-12-09
 "in:outlandaalesund@62.466,6.35",OUTLAND AALESUND,AALESUND,NO,62.466368,6.350283,P210,2026-12-09
 "in:manticore@50.843,3.82",Manticore,ZOTTEGEM,BE,50.842612,3.820347,BSF,2026-12-09
@@ -2021,6 +2041,7 @@ key,name,city,country,lat,lng,stock_range,as_of
 "in:hereticgames@52.633,-1.692",HERETIC GAMES,TAMWORTH,GB,52.633422,-1.691551,P360_T150,2026-12-09
 "in:digitalrepublic@42.63,23.382",Digital Republic,SOFIA,BG,42.630455,23.382176,BSF,2026-12-09
 "in:beerpretzelgaming@54.325,-2.747",Beer & Pretzel Gaming,Kendal,GB,54.325277,-2.747379,P150_T150,2026-12-09
+"in:cardcosmos@54.497,9.614",Cardcosmos,FLENSBURG-ALTSTADT,DE,54.49744,9.613689,BSF,2026-12-09
 "in:sofiahobbystore@42.671,23.325",Sofia Hobby Store,Sofia,BG,42.671063,23.325224,P150_T150,2026-12-09
 "in:thearena@51.575,-2.967",THE ARENA,NEWPORT,GB,51.574704,-2.96682,P210_T150,2026-12-09
 "in:passionjeux@49.838,3.303",Passion jeux,Saint-Quentin,FR,49.83804,3.302575,BSF,2026-12-09
@@ -2190,7 +2211,6 @@ key,name,city,country,lat,lng,stock_range,as_of
 "in:fantaversolereditdieoliel@42.477,14.197",FANTAVERSO L�eredit� di Eoliel,Pescara,IT,42.477433,14.197325,P150,2026-12-09
 "in:themodelshopportsmouth@50.808,-1.078",The Model Shop Portsmouth,Portsmouth,GB,50.808468,-1.077547,P150_T150,2026-12-09
 "in:mythicvault@39.362,22.945",Mythic Vault,Volos,GR,39.362395,22.944717,BSF,2026-12-09
-"in:llibrerialestel@41.618,2.671",Llibreria L'Estel,Pineda de Mar,ES,41.618142,2.671122,BSF,2026-12-09
 "in:worldgame@41.222,1.535",WorldGame,El Vendrell,ES,41.221799,1.535181,BSF,2026-12-09
 "in:pedia@39.365,21.924",Pedia,Karditsa,GR,39.365122,21.924323,BSF,2026-12-09
 "in:wboyescoltdwirral@53.381,-3.101",W BOYES & CO LTD WIRRAL,UPTON BYPASS,GB,53.380994,-3.101041,P210,2026-12-09
@@ -2872,6 +2892,7 @@ key,name,city,country,lat,lng,stock_range,as_of
 "in:dadiemattoncinisenigallia@43.714,13.22",Dadi e Mattoncini - Senigallia,Senigallia,IT,43.714292,13.219723,BSF,2026-12-09
 "in:thestripspecialist@51.59,4.782",The Strip Specialist,Breda,NL,51.590387,4.782498,BSF,2026-12-09
 "in:cuttingedgecrafts@53.169,0.348",CUTTING EDGE CRAFTS,SKEGNESS,GB,53.168998,0.347751,P210_T150,2026-12-09
+"in:wargameseure@49.023,1.175",Wargames Eure,EVREUX,FR,49.02288,1.17466,BSF,2026-12-09
 "in:alfainformatica@41.884,12.458",Alfa Informatica,Roma,IT,41.883607,12.458434,BSF,2026-12-09
 "in:yardsgames@56.559,-2.581",YARD'S GAMES,ARBROATH,GB,56.558829,-2.581392,P210_T150,2026-12-09
 "in:lscomputers@41.869,12.625",LS Computers,Roma,IT,41.86892,12.625014,BSF,2026-12-09
@@ -2918,7 +2939,6 @@ key,name,city,country,lat,lng,stock_range,as_of
 "in:reperegeek@45.78,4.841",REPERE GEEK,CALUIRE ET CUIRE,FR,45.779949,4.841031,BSF,2026-12-09
 "in:oupi@45.935,6.633",OUPI,SALLANCHES,FR,45.935029,6.633199,P360_T150,2026-12-09
 "in:bienjouets@50.947,1.849",Bien jouets !,Calais,FR,50.947005,1.848921,P210_T150,2026-12-09
-"in:hobbyplanetkantza@37.989,23.858",Hobbyplanet Kantza,"KANTZA, PALLINI",GR,37.988865,23.857673,BSF,2026-12-09
 "in:p3spiele@47.816,13.043",P3 SPIELE,SALZBURG,AT,47.816116,13.043045,P150_T150,2026-12-09
 "in:lesjeuxdutroll@47.621,6.156",LES JEUX DU TROLL,VESOUL,FR,47.620558,6.155704,BSF,2026-12-09
 "in:d20@46.466,-0.807",D20,FONTENAY LE COMTE,FR,46.46633,-0.80712,BSF,2026-12-09
@@ -3620,6 +3640,7 @@ key,name,city,country,lat,lng,stock_range,as_of
 "in:themissinggeek@51.434,-0.514",THE MISSING GEEK,Staines,GB,51.433739,-0.514096,P210,2026-12-09
 "in:mtgameslimited@51.348,-2.978",M T GAMES LIMITED,Weston Super Mare,GB,51.348142,-2.977556,P210_T150,2026-12-09
 "in:darksphere@51.503,-0.219",DARK SPHERE,London,GB,51.503462,-0.218562,P360_T150,2026-12-09
+"in:managaming@50.768,0.288",MANA GAMING,EASTBOURNE,GB,50.767743,0.288325,P150,2026-12-09
 "in:marqueemodels@51.769,0.094",MARQUEE MODELS,Harlow,GB,51.769137,0.094089,P360_T150,2026-12-09
 "in:anticsmodelshop@50.373,-4.144",ANTICS MODEL SHOP,Plymouth,GB,50.372527,-4.144404,P360_T150,2026-12-09
 "in:antics@51.745,-2.215",ANTICS,Stroud,GB,51.745217,-2.215402,P360_T150,2026-12-09

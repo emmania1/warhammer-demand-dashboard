@@ -1652,8 +1652,72 @@ date,prev_date,gap_days,store_id,country,paint,line,prev_qty,qty,received,type,s
 2026-12-08,2026-10-14,55,the_outpost,GB,Tone Pro: Bloodtoof Red 5,Tone Pro,0.0,9,9.0,reorder,panel
 2026-12-08,2026-10-15,54,the_outpost,GB,Tone Pro: Hawkshroud Yellow 3,Tone Pro,0.0,10,10.0,reorder,panel
 2026-12-08,2026-10-23,46,the_outpost,GB,Tone Pro: Hawkshroud Yellow 4,Tone Pro,1.0,10,9.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Base: Abaddon Black,Base,19.0,25,6.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Base: Barak-Nar Burgundy,Base,4.0,12,8.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Base: Celestra Grey,Base,14.0,20,6.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Base: Gal Vorbak Red,Base,9.0,15,6.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Base: Incubi Darkness,Base,3.0,9,6.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Base: Kantor Blue,Base,7.0,13,6.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Base: Khorne Red,Base,10.0,22,12.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Base: Mournfang Brown,Base,13.0,23,10.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Base: Night Lords Blue,Base,6.0,12,6.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Base: Phoenician Purple,Base,1.0,13,12.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Base: Retributor Armour,Base,13.0,17,4.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Base: Screamer Pink,Base,14.0,20,6.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Base: The Fang,Base,1.0,16,15.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Layer: Altdorf Guard Blue,Layer,4.0,10,6.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Layer: Baharroth Blue,Layer,10.0,16,6.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Layer: Balor Brown,Layer,1.0,13,12.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Layer: Castellax Bronze,Layer,6.0,12,6.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Layer: Dark Reaper,Layer,10.0,16,6.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Layer: Dorn Yellow,Layer,1.0,14,13.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Layer: Kislev Flesh,Layer,14.0,20,6.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Layer: Lothern Blue,Layer,2.0,8,6.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Layer: Pallid Wych Flesh,Layer,12.0,17,5.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Layer: Screaming Skull,Layer,15.0,21,6.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Layer: Sons of Horus Green,Layer,6.0,12,6.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Layer: Temple Guard Blue,Layer,0.0,12,12.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Layer: Thunderhawk Blue,Layer,1.0,19,18.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Layer: Ungor Flesh,Layer,5.0,11,6.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Layer: Xereus Purple,Layer,0.0,11,11.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Tone Pro: Blackstone Void 1,Tone Pro,6.0,23,17.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Tone Pro: Blackstone Void 5,Tone Pro,3.0,21,18.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Tone Pro: Bloodtoof Red 3,Tone Pro,5.0,16,11.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Tone Pro: Blue Gorkshroom 5,Tone Pro,7.0,19,12.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Tone Pro: Celestine Skin 3,Tone Pro,7.0,18,11.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Tone Pro: Enrapturess Dusk 1,Tone Pro,7.0,19,12.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Tone Pro: Enrapturess Dusk 2,Tone Pro,7.0,19,12.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Tone Pro: Enrapturess Dusk 4,Tone Pro,7.0,19,12.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Tone Pro: Eye of Terror 1,Tone Pro,6.0,18,12.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Tone Pro: Green Morkshroom 1,Tone Pro,6.0,18,12.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Tone Pro: Green Morkshroom 2,Tone Pro,7.0,19,12.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Tone Pro: Green Morkshroom 3,Tone Pro,6.0,18,12.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Tone Pro: Green Morkshroom 5,Tone Pro,6.0,18,12.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Tone Pro: Hierotek Green 5,Tone Pro,7.0,19,12.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Tone Pro: Lustria Green 1,Tone Pro,5.0,17,12.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Tone Pro: Lustria Green 2,Tone Pro,7.0,19,12.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Tone Pro: Lustria Green 3,Tone Pro,6.0,18,12.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Tone Pro: Lustria Green 5,Tone Pro,4.0,16,12.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Tone Pro: Necrolith Bone 1,Tone Pro,5.0,17,12.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Tone Pro: Necrolith Bone 5,Tone Pro,6.0,18,12.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Tone Pro: Scinari Blue 2,Tone Pro,6.0,18,12.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Tone Pro: Seraphon Blue 4,Tone Pro,6.0,18,12.0,reorder,panel
+2026-12-09,2026-12-08,1,firestorm_games,GB,Tone Pro: Ta'unar Ochre 4,Tone Pro,7.0,19,12.0,reorder,panel
 2026-12-09,2026-10-28,42,gamers_grove,US,Base: Macragge Blue,Base,1.0,6,5.0,reorder,page
 2026-12-09,2026-10-28,42,gamers_grove,US,Base: Mephiston Red,Base,2.0,5,3.0,reorder,page
 2026-12-09,2026-10-28,42,gamers_grove,US,Base: Retributor Armour,Base,3.0,4,1.0,reorder,page
 2026-12-09,2026-12-08,1,loaded_dice,GB,Layer: Skullcrusher Brass,Layer,2.0,8,6.0,reorder,panel
 2026-12-09,2026-10-28,42,obsidian_games,CA,Layer: Administratum Grey,Layer,0.0,6,6.0,reorder,page
+2026-12-09,2026-12-08,1,pastime_sports_games,CA,Base: Bugman's Glow,Base,6.0,7,1.0,reorder,panel
+2026-12-09,2026-12-08,1,pastime_sports_games,CA,Base: Hobgrot Hide,Base,22.0,25,3.0,reorder,panel
+2026-12-09,2026-12-08,1,pastime_sports_games,CA,Base: Stegadon Scale Green,Base,12.0,13,1.0,reorder,panel
+2026-12-09,2026-12-08,1,pastime_sports_games,CA,Layer: Brass Scorpion,Layer,7.0,8,1.0,reorder,panel
+2026-12-09,2026-12-08,1,pastime_sports_games,CA,Layer: Kakophoni Purple,Layer,4.0,7,3.0,reorder,panel
+2026-12-09,2026-12-08,1,pastime_sports_games,CA,Layer: Knight-Questor Flesh,Layer,11.0,14,3.0,reorder,panel
+2026-12-09,2026-12-08,1,pastime_sports_games,CA,Layer: Troll Slayer Orange,Layer,13.0,17,4.0,reorder,panel
+2026-12-09,2026-12-08,1,the_outpost,GB,Base: Leadbelcher,Base,0.0,6,6.0,reorder,panel
+2026-12-09,2026-12-08,1,the_outpost,GB,Tone Pro: Blackstone Void 1,Tone Pro,1.0,7,6.0,reorder,panel
+2026-12-09,2026-12-08,1,the_outpost,GB,Tone Pro: Chotec Orange 2,Tone Pro,0.0,6,6.0,reorder,panel
+2026-12-09,2026-12-08,1,the_outpost,GB,Tone Pro: Craventhrone Cloak 1,Tone Pro,0.0,6,6.0,reorder,panel
+2026-12-09,2026-12-08,1,the_outpost,GB,Tone Pro: Dataslate Grey 3,Tone Pro,0.0,6,6.0,reorder,panel
+2026-12-09,2026-12-08,1,the_outpost,GB,Tone Pro: Seraphon Blue 5,Tone Pro,0.0,6,6.0,reorder,panel
