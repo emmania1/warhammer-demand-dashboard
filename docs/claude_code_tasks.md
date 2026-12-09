@@ -374,3 +374,15 @@ On Dec 2 the store finder lost 144 independents (20 of them tagged Full Pro rang
       another city; 238 not back. Per-day check Dec 3-7 not possible (snapshots lost).
 - [x] Facts only. No new scraping needed.
       **Result:** no new scraping; from saved snapshots, the change log and the recovered run-log totals.
+
+## Task 16: Make sure daily data can't be lost silently again (added 9 Dec by Claude chat)
+
+Task 15 found the daily store-finder snapshots for Nov 12 - Dec 7 were lost (100 MB push failure). Emma wants no more silent losses.
+- [ ] Confirm what caused it and that it's fixed: which file(s) hit GitHub's 100 MB limit, and how they're handled now
+      (split, compress, rotate, or keep big raw files out of git and save them elsewhere, e.g. gzip + a dated archive folder
+      on Emma's Mac). Check every daily/weekly output, not just the store finder.
+- [ ] Add a guard step at the end of daily_stock.yml: fail the run (so GitHub emails Emma) if the push fails, if any
+      expected output file wasn't updated today, or if any file is over 90 MB.
+- [ ] Recover what you can for Nov 12 - Dec 7 from anything still around (run artifacts, caches, logs) and list what's
+      gone for good.
+- [ ] Report back in 3-4 lines.
