@@ -30,10 +30,13 @@ def sid(name: str) -> str:
 
 
 def main():
-    if not CAND.exists():
+    files = sorted(CAND.parent.glob("indie_count_candidates*.csv"))      # main run + resumed parallel run
+    if not files:
         print("no candidates yet"); return
-    c = pd.read_csv(CAND, dtype=str, keep_default_na=False)
-    c = c[c.get("shows_counts", "").str.lower() == "true"]
+    c = pd.concat([pd.read_csv(f, dtype=str, keep_default_na=False) for f in files], ignore_index=True)
+    if "shows_counts" not in c.columns:
+        print("no confirmed stores yet"); return
+    c = c[c["shows_counts"].str.lower() == "true"].drop_duplicates("domain")
     raw = open(CFG, newline="").read()
     crlf = "\r\n" in raw
     cfg = pd.read_csv(CFG, dtype=str, keep_default_na=False)

@@ -1,0 +1,5 @@
+view,line,stores,units_gone,paint_days,avg_stock_per_paint,first,last,units_gone_per_paint_per_week,pct_of_stock_per_week,store_list
+"1: original 5 stores, 24 Oct on",Citadel Base/Layer,5,1425,8233.0,8.75,2026-10-24,2026-12-09,1.212,13.8,"draco_gaming, firestorm_games, loaded_dice, the_outpost, travelling_man_uk"
+"1: original 5 stores, 24 Oct on",Tone Pro,5,1434,7944.0,7.8,2026-10-24,2026-12-09,1.264,16.2,"draco_gaming, firestorm_games, loaded_dice, the_outpost, travelling_man_uk"
+"2: all moving-count stores (both lines, ≥5 paints), from each store's start",Citadel Base/Layer,6,2098,13112.0,8.84,2026-10-13,2026-12-09,1.12,12.7,"armada_games, draco_gaming, firestorm_games, loaded_dice, the_outpost, travelling_man_uk"
+"2: all moving-count stores (both lines, ≥5 paints), from each store's start",Tone Pro,6,1567,10711.0,7.18,2026-10-13,2026-12-09,1.024,14.3,"armada_games, draco_gaming, firestorm_games, loaded_dice, the_outpost, travelling_man_uk"

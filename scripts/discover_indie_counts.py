@@ -14,7 +14,7 @@ Requests use a generic User-Agent for this one-off scan.
 Output: data/indie_count_candidates.csv (every Shopify shop with GW paints, and whether it shows counts)
   python scripts/discover_indie_counts.py
 """
-import re, sys, argparse, concurrent.futures as cf, importlib.util
+import re, sys, json, argparse, threading, concurrent.futures as cf, importlib.util
 from pathlib import Path
 import pandas as pd
 
@@ -33,6 +33,7 @@ D.TLDS.update({"AU": [".com.au", ".com"], "DE": [".de", ".com"]})
 D.WIDE = True
 EXTRA = {"tytongames.com": "US", "gamerealm.com": "US", "cardrade.com": "US"}
 OUT = ROOT / "data" / "indie_count_candidates.csv"
+KEEP = ROOT / "data" / "private" / "indie_count_keep.json"   # step-1 result, so a restart resumes at step 2
 PROBE = ["Base: Abaddon Black", "Base: Mephiston Red", "Layer: Evil Sunz Scarlet", "Base: Macragge Blue",
          "Layer: Ushabti Bone", "Base: Leadbelcher"]
 
@@ -67,7 +68,11 @@ def count_check(host, handles, canon):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--countries", default="US,GB,CA,AU,DE")
+    ap.add_argument("--out", default=str(OUT))
+    ap.add_argument("--skip-done", default="", help="CSV(s) of shops already checked, comma-separated")
+    ap.add_argument("--workers", type=int, default=6, help="shops checked at once (each shop: one request at a time, 3 s apart)")
     args = ap.parse_args()
+    out = Path(args.out)
     countries = args.countries.split(",")
     r = pd.read_csv(ROOT / "data" / "gw_storefinder_roster.csv", dtype=str, keep_default_na=False)
     pool = r[(r["kind"] == "indie") & (r["present"] == "true") & r["country"].isin(countries) & r["stock_range"].str.endswith("_T150")]
@@ -95,27 +100,42 @@ def main():
     print(f"{len(pool)} Pro-range stockists ({','.join(countries)}) → {len(guesses)} candidate domains", flush=True)
 
     keep = {}
-    with cf.ThreadPoolExecutor(6) as ex:
-        for i, (host, hs) in enumerate(zip(guesses, ex.map(D.shopify_gw_collections, guesses)), 1):
+    if KEEP.exists():
+        keep = json.loads(KEEP.read_text())
+        print(f"resuming: {len(keep)} Shopify shops from step 1 ({KEEP.relative_to(ROOT)})", flush=True)
+    with cf.ThreadPoolExecutor(12) as ex:   # step 1: ≤2 requests per host, never two at once to the same host
+        for i, (host, hs) in enumerate(zip(guesses, ex.map(D.shopify_gw_collections, [] if keep else guesses)), 1):
             if hs and not isinstance(hs, tuple):
                 keep[host] = hs
             if i % 250 == 0:
                 print(f"  scanned {i}/{len(guesses)} · {len(keep)} Shopify shops with GW collections", flush=True)
-    print(f"{len(keep)} Shopify shops with GW collections; checking for real stock numbers…", flush=True)
+    KEEP.parent.mkdir(parents=True, exist_ok=True); KEEP.write_text(json.dumps(keep))
+    done = set()
+    for f in filter(None, args.skip_done.split(",")):
+        if Path(f).exists():
+            done |= set(pd.read_csv(f, dtype=str)["domain"])
+    todo = [h for h in keep if h not in done]
+    print(f"{len(keep)} Shopify shops with GW collections ({len(done & set(keep))} already checked); "
+          f"checking {len(todo)} for real stock numbers, {args.workers} shops at a time…", flush=True)
 
     D.panel.DELAY_S, D.panel.MAX_PAGES = 3.0, 3
     canon = D.panel.load_canon()
-    rows = []
-    for host, hs in keep.items():
-        sf = guesses[host]
-        rec = count_check(host, hs, canon)
+    rows, lock = [], threading.Lock()
+
+    def one(host):
+        sf = guesses.get(host, {"name": host, "city": "", "countryCode": ""})
+        rec = count_check(host, keep[host], canon)
         rec.update(finder_name=sf["name"], finder_city=sf["city"], country=sf["countryCode"])
-        rows.append(rec)
-        pd.DataFrame(rows).to_csv(OUT, index=False)
+        with lock:
+            rows.append(rec)
+            pd.DataFrame(rows).to_csv(out, index=False)
         print(f"  {host:34} {rec.get('status', ''):8} listed={rec.get('paints_listed', 0):3} "
               f"counts={rec.get('counts', 0)}/{rec.get('probed', 0)} {rec.get('values', '')} → {rec.get('shows_counts')}", flush=True)
+
+    with cf.ThreadPoolExecutor(args.workers) as ex:
+        list(ex.map(one, todo))
     d = pd.DataFrame(rows)
-    print(f"\n✓ {int(d.get('shows_counts', pd.Series(dtype=bool)).fillna(False).sum())} of {len(d)} shops show real counts → {OUT.relative_to(ROOT)}")
+    print(f"\n✓ {int(d.get('shows_counts', pd.Series(dtype=bool)).fillna(False).sum())} of {len(d)} shops show real counts → {out}")
 
 
 if __name__ == "__main__":
