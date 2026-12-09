@@ -378,11 +378,28 @@ On Dec 2 the store finder lost 144 independents (20 of them tagged Full Pro rang
 ## Task 16: Make sure daily data can't be lost silently again (added 9 Dec by Claude chat)
 
 Task 15 found the daily store-finder snapshots for Nov 12 - Dec 7 were lost (100 MB push failure). Emma wants no more silent losses.
-- [ ] Confirm what caused it and that it's fixed: which file(s) hit GitHub's 100 MB limit, and how they're handled now
+- [x] Confirm what caused it and that it's fixed: which file(s) hit GitHub's 100 MB limit, and how they're handled now
       (split, compress, rotate, or keep big raw files out of git and save them elsewhere, e.g. gzip + a dated archive folder
       on Emma's Mac). Check every daily/weekly output, not just the store finder.
-- [ ] Add a guard step at the end of daily_stock.yml: fail the run (so GitHub emails Emma) if the push fails, if any
+      **Result:** cause: data/indie_paint_panel_daily.csv (one file, every day appended) passed 100 MB on 12 Nov, so
+      GitHub rejected every push 12 Nov-7 Dec and each day's data was thrown away. Runs were red, but nobody saw the emails. Fixed 8 Dec:
+      the panel is now one gzip file per day (data/indie_paint_panel_daily/YYYY-MM/, 12 MB for 32 days) and the
+      rival file is gzipped; the old 97 MB CSV is git-ignored on Emma's Mac (every date also in the gzip files).
+      Checked all tracked files: largest now gw_stock_daily.csv 6.2 MB (~2 years of headroom at current growth).
+- [x] Add a guard step at the end of daily_stock.yml: fail the run (so GitHub emails Emma) if the push fails, if any
       expected output file wasn't updated today, or if any file is over 90 MB.
-- [ ] Recover what you can for Nov 12 - Dec 7 from anything still around (run artifacts, caches, logs) and list what's
+      **Result:** new `verify` job (scripts/check_daily_outputs.py) runs after both jobs on a fresh checkout of
+      main: red if any expected output (GW stock, paint SKUs, warehouses, store finder, Element, indie panel file,
+      rival, Kill Team, product pages when due, Amazon top 100, weekly marker on Mondays) has no row dated today on
+      GitHub, or a tracked file is over 90 MB. Push failures already turn the run red (3 tries then exit 1); the
+      90 MB pre-check and Slack DM (tested 8 Dec, delivered) were added 8 Dec; the alert now also covers `verify`.
+- [x] Recover what you can for Nov 12 - Dec 7 from anything still around (run artifacts, caches, logs) and list what's
       gone for good.
-- [ ] Report back in 3-4 lines.
+      **Result:** recovered (from run logs, still kept by GitHub): daily totals for store finder, GW paint lines,
+      Pro warehouse stock, Pro out-of-stock names (24 Nov on), paints listed per indie store → data/jan12/recovered_*.
+      Amazon Armageddon daily is complete (Keepa history). No run artifacts or caches from the window (only Pages
+      deploys from 8 Dec); Wayback has no store-finder capture after 5 Apr 2026. Gone for good (12 Nov-7 Dec):
+      per-store store-finder lists, indie panel units on hand, rival paint counts, GW.com per-product stock,
+      Element Games, Kill Team Armageddon daily, product-page counts (step also off 2 Nov-7 Dec).
+- [x] Report back in 3-4 lines.
+      **Result:** see the three lines above; the reply to Emma has the 3-4 line summary.

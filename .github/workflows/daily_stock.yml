@@ -191,7 +191,10 @@ jobs:
       (needs.snapshot.result == 'success' || (needs.snapshot.result == 'skipped' && github.event.inputs.top100_only == 'true')) &&
       (github.event_name == 'schedule' || github.event.inputs.amazon_top100 == 'true' || github.event.inputs.top100_only == 'true')
     runs-on: ubuntu-latest
-    timeout-minutes: 210   # Mondays: ~170 Keepa tokens at 1/min after the first 60 ≈ 2 h of waiting
+    timeout-minutes: 210
+    outputs:
+      monday: ${{ steps.day.outputs.monday }}
+      top100: ${{ steps.day.outputs.top100 }}   # Mondays: ~170 Keepa tokens at 1/min after the first 60 ≈ 2 h of waiting
     steps:
       - uses: actions/checkout@v4
       - id: day
@@ -275,10 +278,30 @@ jobs:
           done
           exit 1
 
+  verify:
+    # Task 16: did today's data actually land on GitHub? Fresh checkout of main after both jobs pushed; fails if an
+    # expected output has no row dated today or a tracked file is over 90 MB. A red run = GitHub email + Slack DM.
+    needs: [check, snapshot, weekly]
+    if: ${{ !cancelled() && needs.check.result == 'success' && github.event.inputs.test_alert != 'true' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Check today's outputs are on main (and no file over 90 MB)
+        env:
+          PANEL_ENABLED: ${{ vars.PANEL_ENABLED == 'true' || github.event.inputs.panel == 'true' }}
+          RIVAL_ENABLED: ${{ vars.RIVAL_ENABLED }}
+          KILLTEAM_ENABLED: ${{ vars.KILLTEAM_ENABLED }}
+          PAGE_QTY_ENABLED: ${{ vars.PAGE_QTY_ENABLED }}
+          WEEKLY_DUE: ${{ needs.weekly.outputs.monday }}
+          TOP100_DUE: ${{ needs.weekly.outputs.top100 }}
+        run: python3 scripts/check_daily_outputs.py ${{ github.event.inputs.top100_only == 'true' && '--no-daily' || '' }}
+
   alert:
     # Same-day Slack DM when any job in this run fails: which step, and the error lines from its log.
     # Needs repo secret SLACK_WEBHOOK_URL (a Slack incoming webhook pointed at your own DM).
-    needs: [check, snapshot, weekly]
+    needs: [check, snapshot, weekly, verify]
     if: failure()
     runs-on: ubuntu-latest
     steps:
