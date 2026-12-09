@@ -172,3 +172,22 @@ report the cost of each run and stop if a run would go over $1.
       new player/beginner/kid 427 → 544 (13.9% → 16.5%); average stars 4.69 → 4.67.
       Gaps: keyword matching (EN + DE/FR/ES/IT/NL/JA terms, translations where Google gave them), not sentiment; reviewer
       names never kept.
+
+## Task 8: Keep everything tracked through Jan 12 (added 9 Dec by Claude chat)
+Goal: nothing we used in the Jan 12 doc stops updating, and nothing that can't be re-pulled later gets lost.
+Already automatic (leave as is): daily GW stock, paint stock, store finder, indie panel, rival paints, Kill Team daily,
+Element Games; Mondays: Amazon top-100, GW jobs, Google reviews, Meta ads.
+- [ ] Steam: steam_monthly_history.csv stopped on 4 Sep 2026 (dashboard "Monthly Avg Players" is stale). Add a monthly
+      step (1st of month) that refreshes it from SteamCharts and add Dawn of War 4 (app 2272360) as a fifth game.
+- [ ] Dawn of War 4 weekly: add a weekly step (Mondays) that appends this week's peak players, top-seller rank, review
+      count/positive % and Twitch peak to dow4_weekly.csv / dow4_twitch weekly, through week 8 (late Jan). Use the same
+      source as now (SteamDB via Wayback; if no capture exists that week, request one with web.archive.org/save/ first).
+      Don't get around bot checks.
+- [ ] Keepa Armageddon price/sellers/rank (keepa_jan12.py): run it weekly (Mondays) so armageddon_amazon_daily.csv keeps
+      going past 8 Dec. Keepa keeps history, so this is about keeping the file current, not about losing data.
+- [ ] eBay sold listings only go back ~90 days and can't be re-pulled later. No automated scraper (eBay blocks bots;
+      Apify would cost credit). Instead add a line to docs/claude_code_tasks.md and the README: "Emma re-exports eBay
+      sold listings (UK + US, main box + Kill Team) before 1 Feb 2027" so Sep-Dec is never lost.
+- [ ] Dashboard: add a "Jan 12" panel linking the data/jan12 tables is NOT needed now; just confirm the daily run
+      still regenerates index.html and nothing in data/jan12 is overwritten by the daily job.
+Report which steps you added, their cost (Keepa tokens / Apify $), and anything you couldn't automate.
