@@ -1,0 +1,106 @@
+source,store_id,country,platform,class,window,reads,paints,paints_with_count,first_read,last_read,share_capped,read_pairs,changes,falls,paints_falling,units_fallen,units_risen,reversals
+daily panel,element_games,GB,elementgames,capped,2026-10-17..2026-12-09 (28 days with data),28,301.0,283.0,2026-10-17,2026-12-09,0.95,,,,,,,
+daily panel,firestorm_games,GB,firestorm,moving,2026-10-17..2026-12-09 (28 days with data),28,299.0,299.0,2026-10-17,2026-12-09,0.0,6999.0,1568.0,1298.0,288.0,2786.0,2753.0,16.0
+daily panel,the_outpost,GB,outpost,moving,2026-10-17..2026-12-09 (28 days with data),27,300.0,296.0,2026-10-17,2026-12-09,0.0,7111.0,838.0,460.0,214.0,539.0,1222.0,7.0
+daily panel,discount_games_inc,US,lightspeed,broken,2026-10-17..2026-12-09 (28 days with data),0,,,,,,,,,,,,
+daily panel,tabletop_heaven,US,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,298.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,armada_games,US,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,300.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,mox_boarding_house,US,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,148.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,games_a_plunder,US,shopify,frozen,2026-10-17..2026-12-09 (28 days with data),28,301.0,301.0,2026-10-17,2026-12-09,0.0,5987.0,26.0,25.0,24.0,25.0,6.0,
+daily panel,gamers_grove,US,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,149.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,grognard_games,US,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,148.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,koros_wargames,US,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,300.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,retrofix_games,US,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,149.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,the_haunted_game_cafe,US,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,300.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,war_games_usa,US,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,147.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,not_just_gamin,US,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,147.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,nutmeg_games,US,shopify,moving,2026-10-17..2026-12-09 (28 days with data),28,297.0,297.0,2026-10-17,2026-12-09,0.0,5457.0,211.0,184.0,108.0,249.0,139.0,1.0
+daily panel,common_ground_games,US,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,148.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,riftgate,US,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,298.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,a_z_toy_hobby,US,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,148.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,cold_foil_heroes,US,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,145.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,darkwater_games,US,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,146.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,leapingpandahobbies,US,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,149.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,cosmic_games,US,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,297.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,travelling_man_uk,GB,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,301.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,loaded_dice,GB,shopify,moving,2026-10-17..2026-12-09 (28 days with data),28,301.0,291.0,2026-10-17,2026-12-09,0.0,6066.0,1185.0,860.0,281.0,2029.0,1909.0,13.0
+daily panel,total_cards,GB,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,148.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,jadlam_toys_models,GB,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,146.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,draco_gaming,GB,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,301.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,dice_saloon,GB,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,299.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,ashdown_gaming,GB,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,289.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,battle_city_games,GB,shopify,frozen,2026-10-17..2026-12-09 (28 days with data),28,149.0,99.0,2026-10-17,2026-12-09,0.0,2477.0,2.0,0.0,0.0,0.0,90.0,
+daily panel,a_list_games,GB,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,149.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,bulwark_games_hobby_gaming_s,GB,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,300.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,northumbrian_tin_soldier,GB,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,148.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,merlins_miniatures,GB,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,300.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,sundon_model_shop,GB,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,147.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,leodis_games,GB,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,147.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,beanie_games,GB,shopify,moving,2026-10-17..2026-12-09 (28 days with data),28,147.0,140.0,2026-10-17,2026-12-09,0.03,3570.0,198.0,159.0,96.0,185.0,179.0,0.0
+daily panel,da_boss_bunka,GB,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,147.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,401_games,CA,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,300.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,abyss,CA,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,301.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,bd_cosmos,CA,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,300.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,taps_games,CA,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,298.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,fantasy_forged,CA,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,296.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,boutique_fdb,CA,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,291.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,jeux_az_games,CA,shopify,moving,2026-10-17..2026-12-09 (28 days with data),28,300.0,298.0,2026-10-17,2026-12-09,0.0,7889.0,745.0,299.0,296.0,302.0,599.0,1.0
+daily panel,trinity_hobby,CA,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,151.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,pastime_sports_games,CA,shopify,moving,2026-10-17..2026-12-09 (28 days with data),28,149.0,149.0,2026-10-17,2026-12-09,0.0,4011.0,307.0,256.0,120.0,409.0,338.0,0.0
+daily panel,hfx_games,CA,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,300.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,tistaminis,CA,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,148.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,black_knight_games,CA,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,146.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,maple_airbrush_supplies,CA,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,145.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,always_games,CA,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,146.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,obsidian_games,CA,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,145.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,galactic_trading_post,CA,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,137.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,wandering_adventures,CA,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,141.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,tabletop_renaissance_games_h,CA,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,280.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,boutique_awesome,CA,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,118.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,toy_snowman,CA,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,298.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,brimstone_games,CA,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,300.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,event_horizon_hobbies_ca,CA,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,148.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,athena_games_ltd,GB,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,300.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,deals_n_dragons,US,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,297.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,yard_s_games_ltd,GB,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,295.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,gear_gaming_bham,US,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,145.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,undiscovered_realm,US,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,138.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,tyton_games,US,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,300.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,total_escape_games,US,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,139.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,galleon_games,GB,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,300.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,collector_store_llc,US,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,271.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,digital_heroes,US,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,267.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,gnome_games,US,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,299.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,manaforge_games,GB,shopify,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,260.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,kingslayer_games,US,lightspeed,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,88.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+daily panel,titan_games,US,lightspeed,in-stock only,2026-10-17..2026-12-09 (28 days with data),28,142.0,0.0,2026-10-17,2026-12-09,,,,,,,,
+weekly product pages,armada_games,US,shopify,moving,2026-10-14..2026-12-09,11,160.0,160.0,2026-10-19,2026-10-31,0.0,256.0,49.0,36.0,36.0,55.0,18.0,0.0
+weekly product pages,the_haunted_game_cafe,US,shopify,broken,2026-10-14..2026-12-09,12,160.0,0.0,2026-10-20,2026-12-08,,,,,,,,
+weekly product pages,gamers_grove,US,shopify,sparse,2026-10-14..2026-12-09,13,10.0,10.0,2026-10-14,2026-12-09,0.0,48.0,8.0,5.0,5.0,8.0,9.0,0.0
+weekly product pages,grognard_games,US,shopify,sparse,2026-10-14..2026-12-09,11,10.0,10.0,2026-10-16,2026-10-31,0.0,36.0,6.0,4.0,4.0,5.0,46.0,0.0
+weekly product pages,deals_n_dragons,US,shopify,frozen,2026-10-14..2026-12-09,11,40.0,40.0,2026-10-17,2026-10-31,0.0,139.0,1.0,1.0,1.0,1.0,0.0,
+weekly product pages,collector_store_llc,US,shopify,moving,2026-10-14..2026-12-09,12,40.0,40.0,2026-10-20,2026-12-08,0.0,148.0,25.0,13.0,9.0,20.0,70.0,0.0
+weekly product pages,titan_games,US,lightspeed,sparse,2026-10-14..2026-12-09,13,10.0,10.0,2026-10-14,2026-12-09,0.0,48.0,12.0,9.0,8.0,14.0,25.0,0.0
+weekly product pages,kingslayer_games,US,lightspeed,sparse,2026-10-14..2026-12-09,11,10.0,9.0,2026-10-15,2026-10-31,0.0,34.0,3.0,3.0,3.0,3.0,0.0,0.0
+weekly product pages,discount_games_inc,US,lightspeed,broken,2026-10-14..2026-12-09,0,,,,,,,,,,,,
+weekly product pages,travelling_man_uk,GB,shopify,moving,2026-10-14..2026-12-09,11,40.0,40.0,2026-10-17,2026-10-31,0.0,176.0,80.0,70.0,34.0,183.0,80.0,4.0
+weekly product pages,draco_gaming,GB,shopify,moving,2026-10-14..2026-12-09,12,40.0,40.0,2026-10-18,2026-11-01,0.0,182.0,26.0,23.0,15.0,26.0,18.0,0.0
+weekly product pages,athena_games_ltd,GB,shopify,broken,2026-10-14..2026-12-09,13,40.0,40.0,2026-10-14,2026-12-09,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+weekly product pages,401_games,CA,shopify,moving,2026-10-14..2026-12-09,11,40.0,40.0,2026-10-15,2026-10-31,0.0,176.0,13.0,11.0,7.0,28.0,48.0,0.0
+weekly product pages,taps_games,CA,shopify,moving,2026-10-14..2026-12-09,11,40.0,40.0,2026-10-16,2026-10-31,0.0,86.0,34.0,32.0,21.0,55.0,13.0,0.0
+weekly product pages,fantasy_forged,CA,shopify,sparse,2026-10-14..2026-12-09,11,40.0,4.0,2026-10-17,2026-10-31,0.0,9.0,1.0,1.0,1.0,1.0,0.0,0.0
+weekly product pages,boutique_fdb,CA,shopify,moving,2026-10-14..2026-12-09,12,39.0,39.0,2026-10-18,2026-11-01,0.0,165.0,10.0,10.0,9.0,10.0,0.0,0.0
+weekly product pages,tistaminis,CA,shopify,broken,2026-10-14..2026-12-09,12,10.0,10.0,2026-10-14,2026-10-31,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+weekly product pages,black_knight_games,CA,shopify,sparse,2026-10-14..2026-12-09,12,10.0,10.0,2026-10-20,2026-12-08,0.0,38.0,1.0,1.0,1.0,4.0,0.0,0.0
+weekly product pages,obsidian_games,CA,shopify,moving,2026-10-14..2026-12-09,13,10.0,10.0,2026-10-14,2026-12-09,0.0,48.0,18.0,13.0,9.0,21.0,36.0,0.0
+weekly product pages,bd_cosmos,CA,shopify,frozen,2026-10-14..2026-12-09,11,40.0,40.0,2026-10-16,2026-10-31,0.0,176.0,1.0,0.0,0.0,0.0,2.0,
+weekly product pages,wandering_adventures,CA,shopify,sparse,2026-10-14..2026-12-09,11,10.0,10.0,2026-10-17,2026-10-31,0.0,35.0,1.0,0.0,0.0,0.0,6.0,0.0
+weekly product pages,event_horizon_hobbies_ca,CA,shopify,frozen,2026-10-14..2026-12-09,11,10.0,10.0,2026-10-19,2026-10-31,0.0,28.0,0.0,0.0,0.0,0.0,0.0,
+weekly product pages,level_one_game_shop,US,shopify,sparse,2026-10-14..2026-12-09,11,8.0,8.0,2026-10-15,2026-10-31,0.0,32.0,1.0,1.0,1.0,1.0,0.0,0.0
+weekly product pages,lionheart_hobby,US,shopify,sparse,2026-10-14..2026-12-09,11,40.0,40.0,2026-10-18,2026-10-31,0.0,108.0,15.0,3.0,3.0,3.0,71.0,0.0
+weekly product pages,the_arcanum_sanctorum,US,shopify,frozen,2026-10-14..2026-12-09,11,10.0,10.0,2026-10-19,2026-10-31,0.0,28.0,0.0,0.0,0.0,0.0,0.0,
+weekly product pages,gaming_giant,US,shopify,sparse,2026-10-14..2026-12-09,12,8.0,8.0,2026-10-20,2026-12-08,0.0,34.0,4.0,4.0,4.0,4.0,0.0,0.0
+weekly product pages,accidentally_cool_games,US,shopify,sparse,2026-10-14..2026-12-09,11,5.0,5.0,2026-10-15,2026-10-31,0.0,18.0,1.0,0.0,0.0,0.0,6.0,0.0
+weekly product pages,hw_wargames,US,shopify,frozen,2026-10-14..2026-12-09,12,5.0,5.0,2026-10-18,2026-11-01,0.0,19.0,0.0,0.0,0.0,0.0,0.0,
+weekly product pages,highlander_games,GB,shopify,sparse,2026-10-14..2026-12-09,11,9.0,9.0,2026-10-19,2026-10-31,0.0,27.0,4.0,3.0,3.0,4.0,6.0,0.0
+weekly product pages,cosmic_collectables_uk,GB,shopify,sparse,2026-10-14..2026-12-09,12,10.0,10.0,2026-10-20,2026-12-08,0.0,38.0,5.0,4.0,4.0,11.0,6.0,0.0
