@@ -11,9 +11,10 @@ Keepa series used (csv index): 0 Amazon price · 1 lowest new 3rd-party offer ·
 category) · 11 number of new offers · 18 Buy Box price incl. shipping; buyBoxSellerIdHistory for the seller.
 Amazon is a small share of GW sales: read these as direction, not a revenue proxy.
 """
-import re, sys, json, time, datetime as dt
+import os, re, sys, json, time, datetime as dt
 from pathlib import Path
 import requests, pandas as pd
+sys.path.insert(0, str(Path(__file__).parent)); import net_retry  # noqa: E402,F401  (survive Wi-Fi drops)
 
 ROOT = Path(__file__).parent.parent
 OUT, CACHE = ROOT / "data" / "jan12", ROOT / "data" / "keepa_cache"
@@ -32,6 +33,8 @@ ARMAGEDDON = {   # asin: (product, listing, list price {domain: price})
 
 
 def key():
+    if os.environ.get("KEEPA_API_KEY"):                       # GitHub Actions secret
+        return os.environ["KEEPA_API_KEY"]
     return next(l.split("=", 1)[1].strip() for l in open(ROOT / ".env") if l.startswith("KEEPA_API_KEY"))
 
 

@@ -157,18 +157,20 @@ REDDIT_HISTORY_2324 = {
 
 # ── Steam constants ──────────────────────────────────────────────────────────
 # game_slug order: largest → smallest by typical avg players
-STEAM_ORDER = ["tw_wh3", "space_marine_2", "darktide", "vermintide_2"]
+STEAM_ORDER = ["tw_wh3", "space_marine_2", "darktide", "vermintide_2", "dawn_of_war_4"]
 STEAM_LABELS = {
     "tw_wh3":         "Total War: WH3",
     "space_marine_2": "Space Marine 2",
     "darktide":       "Darktide",
     "vermintide_2":   "Vermintide 2",
+    "dawn_of_war_4":  "Dawn of War IV",
 }
 STEAM_COLORS = {
     "tw_wh3":         "#2980b9",
     "space_marine_2": "#27ae60",
     "darktide":       "#c0392b",
     "vermintide_2":   "#e67e22",
+    "dawn_of_war_4":  "#8e44ad",
 }
 # Map game_slug → game column name in steam_players.csv (live CCU file)
 STEAM_LIVE_SLUG_MAP = {
@@ -176,6 +178,7 @@ STEAM_LIVE_SLUG_MAP = {
     "space_marine_2": "Space_Marine_2",
     "darktide":       "Darktide",
     "vermintide_2":   "Vermintide_2",
+    "dawn_of_war_4":  "Dawn_of_War_4",   # not in steam_players.csv (live CCU) — shows as no live data
 }
 
 # ── Steam historical snapshot data (SteamCharts) ─────────────────────────
@@ -203,6 +206,11 @@ STEAM_HISTORICAL_DATA = {
         "snapshots": {2023: 4240.1, 2024: 2612.2, 2025: 1709.2, 2026: 1861.7},
         "last_30d":  1861.7,
         "peak":      104134,
+    },
+    "dawn_of_war_4": {   # launched 30 Nov 2026 (early access); monthly history starts Dec 2026
+        "snapshots": {},
+        "last_30d":  None,
+        "peak":      None,
     },
 }
 

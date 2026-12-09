@@ -178,32 +178,55 @@ jobs:
           du -b data/*.gz | awk '{printf "  %-45s %.1f MB\n", $2, $1/1048576}'
 
   weekly:
-    # Weekly (Mondays). Amazon top 100 in UK Tabletop & Miniature Gaming and US Figure Kits, count of GW items.
+    # Weekly (Mondays, or the first run after a missed Monday). Amazon top 100 in UK Tabletop & Miniature Gaming and US Figure Kits, count of GW items.
     # Keepa /bestsellers = 50 tokens per chart (~100/week) + 1 token per new ASIN; brands cached in config/.
     # Runs after the daily snapshot has committed, so waiting for Keepa tokens never delays the daily data.
     needs: [check, snapshot]
     if: >-
       needs.check.outputs.skip != 'true' &&
-      ((github.event_name == 'schedule' && github.event.schedule == '15 7 * * *') || github.event.inputs.amazon_top100 == 'true')
+      (github.event_name == 'schedule' || github.event.inputs.amazon_top100 == 'true')
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
       - id: day
-        run: echo "monday=$([ "$(date -u +%u)" = 1 ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
+        run: |
+          # "monday" = weekly steps are due: it's Monday, or the last weekly snapshot is 7+ days old (GitHub drops or
+          # delays scheduled runs — 9 Dec 2026's 07:15 never ran — so a missed Monday is caught by the next run that fires)
+          last=$(cat data/weekly_last_run.txt 2>/dev/null)          # written by the Commit step below
+          age=$(( ( $(date -u +%s) - $(date -u -d "${last:-2000-01-01}" +%s) ) / 86400 ))
+          echo "Last weekly snapshot: ${last:-none} ($age days ago)"
+          due=$([ "$(date -u +%u)" = 1 ] || [ "$age" -ge 7 ] && echo true || echo false)
+          [ "$(date -u +%u)" = 1 ] && [ "$age" -lt 1 ] && due=false     # already done today (e.g. by a manual run)
+          echo "monday=$due" >> "$GITHUB_OUTPUT"
+          echo "first=$([ "$(date -u +%d)" = 01 ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-python@v5
-        if: steps.day.outputs.monday == 'true' || github.event.inputs.amazon_top100 == 'true'
+        if: steps.day.outputs.monday == 'true' || steps.day.outputs.first == 'true' || github.event.inputs.amazon_top100 == 'true'
         with:
           python-version: "3.12"
       - name: Install dependencies
-        if: steps.day.outputs.monday == 'true' || github.event.inputs.amazon_top100 == 'true'
+        if: steps.day.outputs.monday == 'true' || steps.day.outputs.first == 'true' || github.event.inputs.amazon_top100 == 'true'
         run: pip install requests pandas
+      - name: Steam monthly players, 5 games incl. Dawn of War IV (SteamCharts, 5 requests; 1st of month + Mondays as backup)
+        if: steps.day.outputs.monday == 'true' || steps.day.outputs.first == 'true' || github.event.inputs.amazon_top100 == 'true'
+        continue-on-error: true
+        run: python scripts/fetch_steam_monthly.py
       - name: Amazon top-100 snapshot (Keepa)
         if: steps.day.outputs.monday == 'true' || github.event.inputs.amazon_top100 == 'true'
         continue-on-error: true
         env:
           KEEPA_API_KEY: ${{ secrets.KEEPA_API_KEY }}
         run: python -u scripts/keepa_top100_weekly.py snapshot
+      - name: Keepa Armageddon price / sellers / rank (~26 tokens; keeps armageddon_amazon_*.csv current)
+        if: steps.day.outputs.monday == 'true' || github.event.inputs.amazon_top100 == 'true'
+        continue-on-error: true
+        env:
+          KEEPA_API_KEY: ${{ secrets.KEEPA_API_KEY }}
+        run: python -u scripts/keepa_jan12.py armageddon
+      - name: Dawn of War IV weekly (Wayback SteamDB captures + Steam top sellers/reviews; stops itself after week 8, late Jan 2027)
+        if: steps.day.outputs.monday == 'true' || github.event.inputs.amazon_top100 == 'true'
+        continue-on-error: true
+        run: python -u scripts/dow4_weekly_update.py
       - name: GW job postings (1 request; JOBS_ENABLED=true)
         if: (steps.day.outputs.monday == 'true' || github.event.inputs.amazon_top100 == 'true') && vars.JOBS_ENABLED == 'true'
         continue-on-error: true
@@ -221,14 +244,17 @@ jobs:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
         run: python -u scripts/fetch_meta_ads.py
       - name: Commit
-        if: steps.day.outputs.monday == 'true' || github.event.inputs.amazon_top100 == 'true'
+        if: steps.day.outputs.monday == 'true' || steps.day.outputs.first == 'true' || github.event.inputs.amazon_top100 == 'true'
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898733+github-actions[bot]@users.noreply.github.com"
-          git add data/jan12/online_amazon_top100_snapshots.csv data/jan12/online_amazon_top100_weekly.csv config/keepa_asin_brands.csv
-          for f in data/jan12/gw_jobs_weekly.csv data/jan12/gw_jobs_changes.csv data/jan12/google_reviews_* data/jan12/meta_ads_warhammer*.csv; do [ -f "$f" ] && git add "$f"; done
+          [ "${{ steps.day.outputs.monday }}" = true ] && date -u +%Y-%m-%d > data/weekly_last_run.txt
+          for f in data/weekly_last_run.txt data/jan12/online_amazon_top100_snapshots.csv data/jan12/online_amazon_top100_weekly.csv config/keepa_asin_brands.csv \
+                   data/steam_monthly_history.csv data/jan12/armageddon_amazon_daily.csv data/jan12/armageddon_amazon_weekly.csv \
+                   data/jan12/dow4_snapshots.csv data/jan12/dow4_weekly.csv data/jan12/dow4_twitch_weekly.csv \
+                   data/jan12/gw_jobs_weekly.csv data/jan12/gw_jobs_changes.csv data/jan12/google_reviews_* data/jan12/meta_ads_warhammer*.csv; do [ -f "$f" ] && git add "$f"; done
           git diff --cached --quiet && exit 0
-          git commit -m "Weekly snapshot $(date -u +%Y-%m-%d) (Amazon top 100, jobs, Google reviews)"
+          git commit -m "Weekly snapshot $(date -u +%Y-%m-%d) (Amazon top 100 + Armageddon, Steam, DoW4, jobs, Google reviews, Meta ads)"
           for i in 1 2 3; do
             git pull --rebase -X theirs origin main && git push origin HEAD:main && exit 0
             git rebase --abort 2>/dev/null || true; sleep 10
