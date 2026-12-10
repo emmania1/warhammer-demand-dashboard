@@ -36,7 +36,8 @@ def main():
     if daily:
         expect += [("data/gw_stock_summary.csv", "GW.com stock"), ("data/gw_paint_stock_summary.csv", "paint SKUs"),
                    ("data/gw_paint_stock_regions_summary.csv", "paint SKUs by warehouse"),
-                   ("data/gw_storefinder_summary.csv", "store finder"), ("data/element_games_stock_daily.csv", "Element Games")]
+                   ("data/gw_storefinder_summary.csv", "store finder"), ("data/element_games_stock_daily.csv", "Element Games"),
+                   ("data/jan12/app_rank_daily.csv", "Warhammer 40k app rank / ratings")]
         if on("PANEL_ENABLED"):
             expect.append((f"data/indie_paint_panel_daily/{TODAY[:7]}/{TODAY}.csv.gz", "indie panel (file for today)"))
         if on("RIVAL_ENABLED"):

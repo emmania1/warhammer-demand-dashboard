@@ -422,15 +422,34 @@ Task 15 found the daily store-finder snapshots for Nov 12 - Dec 7 were lost (100
 Oleg asks for the Warhammer 40,000 app's store rank weekly since June: if people shifted from warhammer.com to the
 app, that changes the read on falling website traffic. Free sources only; no logins, no bot-check workarounds.
 
-- [ ] Find the app's IDs: App Store (iOS) and Google Play (package name). Also note "Warhammer: The App"/companion apps
+- [x] Find the app's IDs: App Store (iOS) and Google Play (package name). Also note "Warhammer: The App"/companion apps
       if GW has more than one.
-- [ ] History, Jun 2025 to today: use Wayback Machine captures of the app's App Store and Google Play pages (US and UK
+      **Result:** Warhammer 40,000: The App = iOS id6443503982 (Lifestyle, Jun 2023), Android com.gamesworkshop.w40k
+      (500K+ downloads). GW also has: (OLD) 40k app id1207779766 / com.gamesworkshop.warhammer40k, Age of Sigmar
+      id6467856784 / com.gamesworkshop.aos4, Kill Team id6479447973 / com.gamesworkshop.kt3, Warhammer TV, Paint
+      Warhammer, Black Library. No separate "Warhammer: The App" found.
+- [x] History, Jun 2025 to today: use Wayback Machine captures of the app's App Store and Google Play pages (US and UK
       storefronts) and record any chart position shown (e.g. "#45 in Reference"), rating count and rating, per capture
       date. Also check Wayback captures of Apple's top-chart pages for the app's category. Save to
       data/jan12/app_rank_history.csv (date, store, country, category, rank, ratings_count, rating, source_url).
-- [ ] Going forward: add a daily step that reads Apple's public top-chart feed (top free, the app's category, US and UK)
+      **Result:** data/jan12/app_rank_history.csv: App Store US 35 dated captures (Sep 2024 → 4 Dec 2026), UK 1,
+      Google Play 25 (Jan 2024 → 16 Jun 2026, storefront country unknown); Apple Lifestyle chart pages 70 captures (US
+      Jun-Nov 2025, UK Jun-Aug 2025). No capture shows a chart position: the app pages carry no "#N in Lifestyle"
+      badge and the chart pages (top ~6-12 free) never list it. So no rank history exists; ratings counts do.
+- [x] Going forward: add a daily step that reads Apple's public top-chart feed (top free, the app's category, US and UK)
       and records the app's position if listed (blank if not). Same for Google Play only if a public, no-login source exists.
       Save to data/jan12/app_rank_daily.csv.
-- [ ] Rating counts over time are a usable stand-in for installs if ranks are sparse: report both.
-- [ ] Report: what history exists (how many dated points per store), June-to-now direction, and same months last year where
+      **Result:** scripts/fetch_app_rank_daily.py, daily step in daily_stock.yml (also checked by the verify job):
+      Apple top-free RSS, all apps and Lifestyle, US + GB (Apple serves the top 100 only), Google Play Lifestyle
+      top-charts page US + GB (public page shows the first ~60 only, so position is approximate), plus ratings
+      counts from Apple's Lookup API and the Play page → data/jan12/app_rank_daily.csv. First read 10 Dec: not in
+      any of those charts.
+- [x] Rating counts over time are a usable stand-in for installs if ranks are sparse: report both.
+      **Result:** both kept. Play's rating differs by storefront, but its reviews count is worldwide, so the count is
+      comparable across captures; the Play rating in Wayback captures is not (unknown storefront).
+- [x] Report: what history exists (how many dated points per store), June-to-now direction, and same months last year where
       available. Facts only.
+      **Result:** App Store US ratings +61/month Jun-Dec 2026 (1,266 → 1,650) vs +23/month same months 2025
+      (1,019 → 1,166); Google Play reviews (worldwide) +214/month (6,046 → 7,341) vs +119/month in 2025 (4,897 →
+      5,414, May-Sep). The 2026 rise is front-loaded: +181 US ratings 18 Jun → 5 Jul, ~55/month Jul-Oct, flat since
+      27 Oct (1,652 → 1,650). Play downloads band moved 100K+ → 500K+ between 24 Dec 2024 and 14 Jan 2025.
