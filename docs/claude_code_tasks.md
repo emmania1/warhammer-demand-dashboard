@@ -416,3 +416,21 @@ Task 15 found the daily store-finder snapshots for Nov 12 - Dec 7 were lost (100
       Element Games, Kill Team Armageddon daily, product-page counts (step also off 2 Nov-7 Dec).
 - [x] Report back in 3-4 lines.
       **Result:** see the three lines above; the reply to Emma has the 3-4 line summary.
+
+## Task 17: Warhammer 40,000 app rank, App Store and Google Play (added 9 Dec by Claude chat)
+
+Oleg asks for the Warhammer 40,000 app's store rank weekly since June: if people shifted from warhammer.com to the
+app, that changes the read on falling website traffic. Free sources only; no logins, no bot-check workarounds.
+
+- [ ] Find the app's IDs: App Store (iOS) and Google Play (package name). Also note "Warhammer: The App"/companion apps
+      if GW has more than one.
+- [ ] History, Jun 2025 to today: use Wayback Machine captures of the app's App Store and Google Play pages (US and UK
+      storefronts) and record any chart position shown (e.g. "#45 in Reference"), rating count and rating, per capture
+      date. Also check Wayback captures of Apple's top-chart pages for the app's category. Save to
+      data/jan12/app_rank_history.csv (date, store, country, category, rank, ratings_count, rating, source_url).
+- [ ] Going forward: add a daily step that reads Apple's public top-chart feed (top free, the app's category, US and UK)
+      and records the app's position if listed (blank if not). Same for Google Play only if a public, no-login source exists.
+      Save to data/jan12/app_rank_daily.csv.
+- [ ] Rating counts over time are a usable stand-in for installs if ranks are sparse: report both.
+- [ ] Report: what history exists (how many dated points per store), June-to-now direction, and same months last year where
+      available. Facts only.
