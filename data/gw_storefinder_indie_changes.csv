@@ -1346,3 +1346,6 @@ date,change,country,name,city,from_range,to_range
 2026-12-09,dropped_stockist,GR,Hobbyplanet Kantza,"KANTZA, PALLINI",BSF,
 2026-12-09,dropped_stockist,ES,Llibreria L'Estel,Pineda de Mar,BSF,
 2026-12-09,dropped_stockist,GB,O Connells Variety,GREAT DUNMOW,BSF,
+2026-12-11,relisted,AT,Vault1B,KREMS AN DER DONAU,BSF,BSF
+2026-12-11,new_stockist,AU,The Training Room Bundaberg,Bundaberg,,BSF
+2026-12-11,dropped_stockist,AU,The Training Room Bundaberg,Bundaberg,BSF,

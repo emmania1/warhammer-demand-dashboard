@@ -1757,3 +1757,76 @@ date,prev_date,gap_days,store_id,country,paint,line,prev_qty,qty,received,type,s
 2026-12-10,2026-10-31,40,401_games,CA,Tone Pro: Ultramar Blue 3,Tone Pro,0.0,11,11.0,reorder,page
 2026-12-10,2026-10-31,40,kingslayer_games,US,Base: Abaddon Black,Base,1.0,4,3.0,reorder,page
 2026-12-10,2026-10-29,42,kingslayer_games,US,Base: Mephiston Red,Base,2.0,6,4.0,reorder,page
+2026-12-11,2026-11-11,30,beanie_games,GB,Base: Death Guard Green,Base,3.0,6,3.0,reorder,panel
+2026-12-11,2026-12-10,1,beanie_games,GB,Base: Orruk Flesh,Base,2.0,8,6.0,reorder,panel
+2026-12-11,2026-12-10,1,beanie_games,GB,Base: Phoenician Purple,Base,1.0,7,6.0,reorder,panel
+2026-12-11,2026-12-10,1,beanie_games,GB,Base: Stegadon Scale Green,Base,2.0,8,6.0,reorder,panel
+2026-12-11,2026-12-10,1,beanie_games,GB,Base: The Fang,Base,2.0,8,6.0,reorder,panel
+2026-12-11,2026-12-10,1,beanie_games,GB,Layer: Flayed One Flesh,Layer,2.0,8,6.0,reorder,panel
+2026-12-11,2026-12-10,1,beanie_games,GB,Layer: Gehenna's Gold,Layer,2.0,8,6.0,reorder,panel
+2026-12-11,2026-11-11,30,beanie_games,GB,Layer: Squig Orange,Layer,1.0,6,5.0,reorder,panel
+2026-12-11,2026-12-10,1,firestorm_games,GB,Base: Death Guard Green,Base,15.0,27,12.0,reorder,panel
+2026-12-11,2026-12-10,1,firestorm_games,GB,Base: Retributor Armour,Base,17.0,18,1.0,reorder,panel
+2026-12-11,2026-12-10,1,firestorm_games,GB,Base: Screaming Bell,Base,8.0,9,1.0,reorder,panel
+2026-12-11,2026-12-10,1,firestorm_games,GB,Base: The Fang,Base,16.0,28,12.0,reorder,panel
+2026-12-11,2026-12-10,1,firestorm_games,GB,Base: Warplock Bronze,Base,16.0,21,5.0,reorder,panel
+2026-12-11,2026-12-10,1,firestorm_games,GB,Layer: Ahriman Blue,Layer,9.0,20,11.0,reorder,panel
+2026-12-11,2026-12-10,1,firestorm_games,GB,Layer: Emperor's Children,Layer,11.0,12,1.0,reorder,panel
+2026-12-11,2026-12-10,1,firestorm_games,GB,Layer: Gehenna's Gold,Layer,8.0,20,12.0,reorder,panel
+2026-12-11,2026-10-30,42,grognard_games,US,Base: Leadbelcher,Base,1.0,42,41.0,reorder,page
+2026-12-11,2026-10-30,42,grognard_games,US,Base: Macragge Blue,Base,1.0,28,27.0,reorder,page
+2026-12-11,2026-10-30,42,grognard_games,US,Base: Mephiston Red,Base,1.0,47,46.0,reorder,page
+2026-12-11,2026-10-30,42,grognard_games,US,Layer: Administratum Grey,Layer,9.0,21,12.0,reorder,page
+2026-12-11,2026-10-31,41,grognard_games,US,Layer: Evil Sunz Scarlet,Layer,31.0,39,8.0,reorder,page
+2026-12-11,2026-10-30,42,grognard_games,US,Layer: Stormhost Silver,Layer,28.0,35,7.0,reorder,page
+2026-12-11,2026-10-30,42,grognard_games,US,Layer: Ushabti Bone,Layer,7.0,27,20.0,reorder,page
+2026-12-11,2026-10-30,42,grognard_games,US,Layer: Wild Rider Red,Layer,8.0,18,10.0,reorder,page
+2026-12-11,2026-12-10,1,jeux_az_games,CA,Layer: White Scar,Layer,0.0,2,2.0,reorder,panel
+2026-12-11,2026-10-31,41,taps_games,CA,Base: Abaddon Black,Base,3.0,20,17.0,reorder,page
+2026-12-11,2026-10-30,42,taps_games,CA,Base: Leadbelcher,Base,9.0,18,9.0,reorder,page
+2026-12-11,2026-10-30,42,taps_games,CA,Base: Mephiston Red,Base,3.0,5,2.0,reorder,page
+2026-12-11,2026-10-30,42,taps_games,CA,Base: Retributor Armour,Base,-3.0,19,22.0,reorder,page
+2026-12-11,2026-10-30,42,taps_games,CA,Layer: Administratum Grey,Layer,6.0,13,7.0,reorder,page
+2026-12-11,2026-10-31,41,taps_games,CA,Layer: Evil Sunz Scarlet,Layer,5.0,15,10.0,reorder,page
+2026-12-11,2026-10-30,42,taps_games,CA,Layer: Stormhost Silver,Layer,9.0,16,7.0,reorder,page
+2026-12-11,2026-10-30,42,taps_games,CA,Layer: Ushabti Bone,Layer,9.0,17,8.0,reorder,page
+2026-12-11,2026-10-30,42,taps_games,CA,Layer: Wild Rider Red,Layer,5.0,13,8.0,reorder,page
+2026-12-11,2026-10-24,48,taps_games,CA,Tone Pro: Blackstone Void 3,Tone Pro,0.0,7,7.0,reorder,page
+2026-12-11,2026-10-24,48,taps_games,CA,Tone Pro: Bloodtoof Red 3,Tone Pro,0.0,18,18.0,reorder,page
+2026-12-11,2026-10-23,49,taps_games,CA,Tone Pro: Blue Gorkshroom 3,Tone Pro,0.0,11,11.0,reorder,page
+2026-12-11,2026-10-24,48,taps_games,CA,Tone Pro: Carmine Blades 3,Tone Pro,0.0,18,18.0,reorder,page
+2026-12-11,2026-10-23,49,taps_games,CA,Tone Pro: Carthalos Skin 3,Tone Pro,1.0,8,7.0,reorder,page
+2026-12-11,2026-10-23,49,taps_games,CA,Tone Pro: Celestine Skin 3,Tone Pro,0.0,12,12.0,reorder,page
+2026-12-11,2026-10-23,49,taps_games,CA,Tone Pro: Chotec Orange 3,Tone Pro,1.0,11,10.0,reorder,page
+2026-12-11,2026-10-23,49,taps_games,CA,Tone Pro: Craventhrone Cloak 3,Tone Pro,0.0,12,12.0,reorder,page
+2026-12-11,2026-10-23,49,taps_games,CA,Tone Pro: Dataslate Grey 3,Tone Pro,0.0,9,9.0,reorder,page
+2026-12-11,2026-10-23,49,taps_games,CA,Tone Pro: Enrapturess Dusk 3,Tone Pro,1.0,15,14.0,reorder,page
+2026-12-11,2026-10-24,48,taps_games,CA,Tone Pro: Eye of Terror 3,Tone Pro,1.0,13,12.0,reorder,page
+2026-12-11,2026-10-23,49,taps_games,CA,Tone Pro: Gnarlwood 3,Tone Pro,0.0,8,8.0,reorder,page
+2026-12-11,2026-10-23,49,taps_games,CA,Tone Pro: Green Morkshroom 3,Tone Pro,0.0,14,14.0,reorder,page
+2026-12-11,2026-10-23,49,taps_games,CA,Tone Pro: Hawkshroud Yellow 3,Tone Pro,0.0,15,15.0,reorder,page
+2026-12-11,2026-10-23,49,taps_games,CA,Tone Pro: Hierotek Green 3,Tone Pro,1.0,10,9.0,reorder,page
+2026-12-11,2026-10-23,49,taps_games,CA,Tone Pro: Hive Fleet Purple 3,Tone Pro,0.0,7,7.0,reorder,page
+2026-12-11,2026-10-23,49,taps_games,CA,Tone Pro: Kasrkin Green 3,Tone Pro,0.0,11,11.0,reorder,page
+2026-12-11,2026-10-24,48,taps_games,CA,Tone Pro: Khemri Sands 3,Tone Pro,0.0,14,14.0,reorder,page
+2026-12-11,2026-10-23,49,taps_games,CA,Tone Pro: Kruleboyz Green 3,Tone Pro,0.0,10,10.0,reorder,page
+2026-12-11,2026-10-24,48,taps_games,CA,Tone Pro: Lustria Green 3,Tone Pro,0.0,9,9.0,reorder,page
+2026-12-11,2026-10-23,49,taps_games,CA,Tone Pro: Magnus the Red 3,Tone Pro,0.0,10,10.0,reorder,page
+2026-12-11,2026-10-24,48,taps_games,CA,Tone Pro: Megaboss Yellow 3,Tone Pro,0.0,12,12.0,reorder,page
+2026-12-11,2026-10-24,48,taps_games,CA,Tone Pro: Necrolith Bone 3,Tone Pro,0.0,14,14.0,reorder,page
+2026-12-11,2026-10-23,49,taps_games,CA,Tone Pro: Plague Toad Venom 3,Tone Pro,0.0,20,20.0,reorder,page
+2026-12-11,2026-10-23,49,taps_games,CA,Tone Pro: Scinari Blue 3,Tone Pro,0.0,12,12.0,reorder,page
+2026-12-11,2026-10-23,49,taps_games,CA,Tone Pro: Seraphon Blue 3,Tone Pro,0.0,11,11.0,reorder,page
+2026-12-11,2026-10-24,48,taps_games,CA,Tone Pro: Shalaxi Violet 3,Tone Pro,1.0,10,9.0,reorder,page
+2026-12-11,2026-10-23,49,taps_games,CA,Tone Pro: Stormwolf Blue 3,Tone Pro,0.0,18,18.0,reorder,page
+2026-12-11,2026-10-23,49,taps_games,CA,Tone Pro: Ta'unar Ochre 3,Tone Pro,2.0,17,15.0,reorder,page
+2026-12-11,2026-10-24,48,taps_games,CA,Tone Pro: Ultramar Blue 3,Tone Pro,0.0,17,17.0,reorder,page
+2026-12-11,2026-12-10,1,the_outpost,GB,Base: Caliban Green,Base,0.0,6,6.0,reorder,panel
+2026-12-11,2026-12-10,1,the_outpost,GB,Base: Corax White,Base,0.0,6,6.0,reorder,panel
+2026-12-11,2026-12-10,1,the_outpost,GB,Base: Iron Hands Steel,Base,0.0,5,5.0,reorder,panel
+2026-12-11,2026-12-10,1,the_outpost,GB,Base: Iron Warriors,Base,0.0,5,5.0,reorder,panel
+2026-12-11,2026-12-10,1,the_outpost,GB,Base: Kantor Blue,Base,0.0,6,6.0,reorder,panel
+2026-12-11,2026-12-10,1,the_outpost,GB,Base: Retributor Armour,Base,0.0,5,5.0,reorder,panel
+2026-12-11,2026-12-10,1,the_outpost,GB,Base: Runelord Brass,Base,0.0,5,5.0,reorder,panel
+2026-12-11,2026-12-10,1,the_outpost,GB,Base: Screamer Pink,Base,0.0,6,6.0,reorder,panel
+2026-12-11,2026-12-10,1,the_outpost,GB,Base: Wraithbone,Base,0.0,6,6.0,reorder,panel
