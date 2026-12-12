@@ -1116,8 +1116,8 @@ date,warehouse,line,skus,in_stock,oos,preorder,selling_fast,last_chance,oos_pct
 2026-12-12,ingleburn,Technical Texture,4,3,1,0,0,0,25.0
 2026-12-12,ingleburn,Tone Pro,150,149,1,0,0,0,0.7
 2026-12-12,lenton,Air,44,2,42,0,0,0,95.5
-2026-12-12,lenton,Base,57,52,5,0,0,0,8.8
-2026-12-12,lenton,Contrast,58,50,8,0,0,0,13.8
+2026-12-12,lenton,Base,57,51,6,0,0,0,10.5
+2026-12-12,lenton,Contrast,58,49,9,0,0,0,15.5
 2026-12-12,lenton,Dry,25,8,17,0,0,0,68.0
 2026-12-12,lenton,Layer,92,74,18,0,0,0,19.6
 2026-12-12,lenton,Shade,19,18,1,0,0,0,5.3
@@ -1135,7 +1135,7 @@ date,warehouse,line,skus,in_stock,oos,preorder,selling_fast,last_chance,oos_pct
 2026-12-12,memphis,Shade,16,14,2,0,0,0,12.5
 2026-12-12,memphis,Spray,11,11,0,0,0,0,0.0
 2026-12-12,memphis,Tech Pro,2,2,0,0,0,0,0.0
-2026-12-12,memphis,Technical,11,11,0,0,0,0,0.0
+2026-12-12,memphis,Technical,11,10,1,0,0,0,9.1
 2026-12-12,memphis,Technical Crackle,5,3,2,0,0,0,40.0
 2026-12-12,memphis,Technical Texture,4,4,0,0,0,0,0.0
 2026-12-12,memphis,Tone Pro,150,149,1,0,0,0,0.7

@@ -1845,7 +1845,7 @@ date,prev_date,gap_days,store_id,country,paint,line,prev_qty,qty,received,type,s
 2026-12-12,2026-12-11,1,nutmeg_games,US,Tone Pro: Blackstone Void 2,Tone Pro,0.0,6,6.0,reorder,panel
 2026-12-12,2026-12-11,1,nutmeg_games,US,Tone Pro: Blackstone Void 3,Tone Pro,0.0,6,6.0,reorder,panel
 2026-12-12,2026-12-11,1,nutmeg_games,US,Tone Pro: Blackstone Void 4,Tone Pro,0.0,6,6.0,reorder,panel
-2026-12-12,2026-12-11,1,nutmeg_games,US,Tone Pro: Blackstone Void 5,Tone Pro,0.0,6,6.0,reorder,panel
+2026-12-12,2026-12-11,1,nutmeg_games,US,Tone Pro: Blackstone Void 5,Tone Pro,0.0,5,5.0,reorder,panel
 2026-12-12,2026-12-11,1,nutmeg_games,US,Tone Pro: Dataslate Grey 1,Tone Pro,0.0,6,6.0,reorder,panel
 2026-12-12,2026-12-11,1,nutmeg_games,US,Tone Pro: Dataslate Grey 2,Tone Pro,0.0,6,6.0,reorder,panel
 2026-12-12,2026-12-11,1,nutmeg_games,US,Tone Pro: Dataslate Grey 3,Tone Pro,0.0,6,6.0,reorder,panel
@@ -1914,8 +1914,8 @@ date,prev_date,gap_days,store_id,country,paint,line,prev_qty,qty,received,type,s
 2026-12-12,2026-10-31,42,travelling_man_uk,GB,Tone Pro: Blackstone Void 3,Tone Pro,9.0,13,4.0,reorder,page
 2026-12-12,2026-10-31,42,travelling_man_uk,GB,Tone Pro: Bloodtoof Red 3,Tone Pro,0.0,16,16.0,reorder,page
 2026-12-12,2026-10-31,42,travelling_man_uk,GB,Tone Pro: Carthalos Skin 3,Tone Pro,4.0,17,13.0,reorder,page
-2026-12-12,2026-10-31,42,travelling_man_uk,GB,Tone Pro: Celestine Skin 3,Tone Pro,7.0,14,7.0,reorder,page
+2026-12-12,2026-10-31,42,travelling_man_uk,GB,Tone Pro: Celestine Skin 3,Tone Pro,7.0,13,6.0,reorder,page
 2026-12-12,2026-10-31,42,travelling_man_uk,GB,Tone Pro: Hawkshroud Yellow 3,Tone Pro,2.0,7,5.0,reorder,page
 2026-12-12,2026-10-31,42,travelling_man_uk,GB,Tone Pro: Necrolith Bone 3,Tone Pro,4.0,9,5.0,reorder,page
-2026-12-12,2026-12-11,1,vault_games,AU,Base: Abaddon Black,Base,15.0,21,6.0,reorder,page
+2026-12-12,2026-12-11,1,vault_games,AU,Base: Abaddon Black,Base,15.0,20,5.0,reorder,page
 2026-12-12,2026-12-11,1,vault_games,AU,Tone Pro: Bloodtoof Red 3,Tone Pro,5.0,11,6.0,reorder,page

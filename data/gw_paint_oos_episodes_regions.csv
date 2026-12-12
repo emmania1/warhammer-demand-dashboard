@@ -141,6 +141,7 @@ lenton,Base: Death Korps Drab,Base: Death Korps Drab,Base,2026-10-14,2026-10-28,
 lenton,Base: Deathworld Forest,Base: Deathworld Forest,Base,2026-12-08,2026-12-12,,5,5,true,false
 lenton,Base: Dryad Bark,Base: Dryad Bark,Base,2026-11-06,2026-11-11,2026-12-08,6,6,false,false
 lenton,Base: Gal Vorbak Red,Base: Gal Vorbak Red,Base,2026-10-14,2026-10-28,2026-10-29,15,15,false,true
+lenton,Base: Gal Vorbak Red,Base: Gal Vorbak Red,Base,2026-12-12,2026-12-12,,1,1,true,false
 lenton,Base: Grey Knights Steel,Base: Grey Knights Steel,Base,2026-11-09,2026-11-11,2026-12-08,3,3,false,false
 lenton,Base: Grey Seer,Base: Grey Seer,Base,2026-12-08,2026-12-12,,5,5,true,false
 lenton,Base: Hobgrot Hide,Base: Hobgrot Hide,Base,2026-10-14,2026-11-11,2026-12-08,29,29,false,true
@@ -207,6 +208,7 @@ lenton,Contrast: Snakebite Leather,Contrast: Snakebite Leather,Contrast,2026-10-
 lenton,Contrast: Space Wolves Grey,Contrast: Space Wolves Grey,Contrast,2026-10-14,2026-11-11,2026-12-08,29,29,false,true
 lenton,Contrast: Stormfiend,Contrast: Stormfiend,Contrast,2026-10-14,2026-11-02,2026-11-03,20,20,false,true
 lenton,Contrast: Striking Scorpion Green,Contrast: Striking Scorpion Green,Contrast,2026-10-14,2026-11-11,2026-12-08,29,29,false,true
+lenton,Contrast: Terradon Turquoise,Contrast: Terradon Turquoise,Contrast,2026-12-12,2026-12-12,,1,1,true,false
 lenton,Contrast: Ultramarines Blue,Contrast: Ultramarines Blue,Contrast,2026-10-16,2026-10-27,2026-10-28,12,12,false,false
 lenton,Contrast: Wyldwood,Contrast: Wyldwood,Contrast,2026-10-14,2026-11-11,2026-12-08,29,29,false,true
 lenton,Dawnstone,Dawnstone,Dry,2026-10-21,2026-12-12,,27,53,true,false
@@ -543,7 +545,7 @@ memphis,Technical: Martian Ironearth,Technical: Martian Ironearth,Technical,2026
 memphis,Technical: Mordant Earth,Technical: Mordant Earth,Technical,2026-10-14,2026-10-27,2026-10-28,14,14,false,true
 memphis,Technical: Nihilakh Oxide,Technical: Nihilakh Oxide,Technical,2026-10-22,2026-11-11,2026-12-08,21,21,false,false
 memphis,Technical: Nurgle's Rot,Technical: Nurgle's Rot,Technical,2026-10-14,2026-12-08,2026-12-09,30,56,false,true
-memphis,Technical: Nurgle's Rot,Technical: Nurgle's Rot,Technical,2026-12-10,2026-12-11,2026-12-12,2,2,false,false
+memphis,Technical: Nurgle's Rot,Technical: Nurgle's Rot,Technical,2026-12-10,2026-12-12,,3,3,true,false
 memphis,Technical: Soulstone Blue,Technical: Soulstone Blue,Technical,2026-10-14,2026-10-15,2026-10-16,2,2,false,true
 memphis,Technical: Soulstone Blue,Technical: Soulstone Blue,Technical,2026-10-27,2026-12-11,2026-12-12,20,46,false,false
 memphis,Technical: Spiritstone Red,Technical: Spiritstone Red,Technical,2026-10-14,2026-10-15,2026-10-16,2,2,false,true
