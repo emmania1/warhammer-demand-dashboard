@@ -1,2 +1,4 @@
 store_id,country,source,last_read_before,flipped_on,prev_state,state
 fantasy_forged,CA,indie,2026-12-09,2026-12-10,sold out,available
+fantasy_forged,CA,indie,2026-12-11,2026-12-12,available,sold out
+taps_games,CA,indie,2026-12-11,2026-12-12,available,sold out

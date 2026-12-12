@@ -1349,3 +1349,44 @@ date,change,country,name,city,from_range,to_range
 2026-12-11,relisted,AT,Vault1B,KREMS AN DER DONAU,BSF,BSF
 2026-12-11,new_stockist,AU,The Training Room Bundaberg,Bundaberg,,BSF
 2026-12-11,dropped_stockist,AU,The Training Room Bundaberg,Bundaberg,BSF,
+2026-12-12,new_stockist,SG,Daybreaksg,Kreta Ayer,,BSF
+2026-12-12,new_stockist,ID,Gameopoly Board Game Cafe,Tangerang,,BSF
+2026-12-12,new_stockist,MN,Games Master,Ulaanbaatar,,P150
+2026-12-12,new_stockist,HK,Kaiju Games,North Point,,BSF
+2026-12-12,new_stockist,NC,L'AS DE TREFLE,NOUMEA,,BSF
+2026-12-12,new_stockist,BO,Miniwars,COCHABAMBA,,BSF
+2026-12-12,new_stockist,KW,Quest Board,Hawalli,,P150
+2026-12-12,new_stockist,IL,Sirolynia,Jerusalem,,BSF
+2026-12-12,new_stockist,IM,Southern Tech Repairs,Port Erin,,
+2026-12-12,new_stockist,IM,The Adventurers Tavern,Douglas,,
+2026-12-12,dropped_stockist,MY,A BOARDGAME CAFE,Johor Darul Ta'zim,BSF,
+2026-12-12,dropped_stockist,HK,Anime Pro - Sham Shui Po,Hong Kong,P210,
+2026-12-12,dropped_stockist,CL,Araucanía Gaming,Pucón,BSF,
+2026-12-12,dropped_stockist,AU,Aussie Hobbies,Pimpama,,
+2026-12-12,dropped_stockist,AL,Blue Moon Collectibles,Tirane,BSF,
+2026-12-12,dropped_stockist,ZA,D20 BATTLEGROUND,Alberton,P150,
+2026-12-12,dropped_stockist,SG,Dek TCG Shop,Singapore,BSF,
+2026-12-12,dropped_stockist,CR,Fenix - Tienda de Entretenimiento,San Jose,BSF,
+2026-12-12,dropped_stockist,CL,Feryta,La Serena,BSF,
+2026-12-12,dropped_stockist,EC,Glitch City,Guayaquil,BSF,
+2026-12-12,dropped_stockist,AU,Good Games Tweed,Bilambi Heights,,
+2026-12-12,dropped_stockist,AR,Hadouken,Córdoba,BSF,
+2026-12-12,dropped_stockist,CL,IMPORTADORA Y COMERCIALIZADORA 3LP SPA,SANTIAGO,BSF,
+2026-12-12,dropped_stockist,ZA,IWANT GADGETS,CAPE TOWN,BSF,
+2026-12-12,dropped_stockist,CL,Magic 4 Ever,Santiago,P210_T150,
+2026-12-12,dropped_stockist,CL,Mundo Cartas,Arica,BSF,
+2026-12-12,dropped_stockist,SG,Otterkizz,Singapore,BSF,
+2026-12-12,dropped_stockist,HK,OZTET AMIGO CARD,"LAI CHI KOK, KOWLOON",BSF,
+2026-12-12,dropped_stockist,HK,Painkiller Boardgame,Kowloon,BSF,
+2026-12-12,dropped_stockist,CL,Piedrabruja,Santiago de Chile,BSF,
+2026-12-12,dropped_stockist,ZA,Squirrel Games,DURBANVILLE,BSF,
+2026-12-12,dropped_stockist,KW,Tams Hobbies,Kuwait City,P360_T150,
+2026-12-12,dropped_stockist,CL,TCG Family,Villa Alemana,BSF,
+2026-12-12,dropped_stockist,BB,The Anime Spot,ST MICHAEL,BSF,
+2026-12-12,dropped_stockist,AU,The Book Vault,Beaudesert,,
+2026-12-12,dropped_stockist,CR,The High Table Escazú,San José,P360,
+2026-12-12,dropped_stockist,IL,THE KINGDOM,HOD HASHARON,BSF,
+2026-12-12,dropped_stockist,CL,Top Games,Santiago de Chile,P210,
+2026-12-12,dropped_stockist,TR,ToysRUs*pending...,Istanbul,BSF,
+2026-12-12,dropped_stockist,MY,Wonder Hobby,Kota Kinabalu,BSF,
+2026-12-12,dropped_stockist,ZA,Wzrd TCG,Durban,BSF,
