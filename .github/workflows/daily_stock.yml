@@ -48,12 +48,14 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       skip: ${{ steps.guard.outputs.skip }}
+      run_date: ${{ steps.guard.outputs.run_date }}   # UTC date the run started; verify accepts this day through its own
     steps:
       - uses: actions/checkout@v4
       - id: guard
         name: Skip backup slot if today's data already exists
         run: |
           today=$(date -u +%Y-%m-%d)
+          echo "run_date=$today" >> "$GITHUB_OUTPUT"
           if [ "${{ github.event_name }}" = "schedule" ] && [ "${{ github.event.schedule }}" = "15 13 * * *" ] \
              && grep -q "^$today," data/gw_stock_summary.csv; then
             echo "Morning run already landed for $today — skipping."
@@ -295,6 +297,7 @@ jobs:
           ref: main
       - name: Check today's outputs are on main (and no file over 90 MB)
         env:
+          RUN_DATE: ${{ needs.check.outputs.run_date }}   # a delayed run can cross midnight UTC (false alert 13 Dec 2026)
           PANEL_ENABLED: ${{ vars.PANEL_ENABLED == 'true' || github.event.inputs.panel == 'true' }}
           RIVAL_ENABLED: ${{ vars.RIVAL_ENABLED }}
           KILLTEAM_ENABLED: ${{ vars.KILLTEAM_ENABLED }}

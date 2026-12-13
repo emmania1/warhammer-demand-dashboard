@@ -3,31 +3,37 @@
 Run on a FRESH checkout of main after both jobs have pushed, so it checks what is actually on GitHub, not what the
 runner wrote locally (12 Nov - 7 Dec 2026: every push was rejected at GitHub's 100 MB limit and the day's data lost).
 Fails (exit 1, one ::error:: line per problem) if:
-  - an expected daily/weekly output has no row dated today (UTC),
+  - an expected daily/weekly output has no row dated the run's day (UTC),
   - any tracked file is over 90 MB (GitHub rejects 100 MB).
+"The run's day" = any UTC date from RUN_DATE (when the run started; set by the workflow) to now. GitHub can delay a
+scheduled run by ~16 h, so a run that starts at 23:09 writes rows dated that day but reaches this check after midnight
+(13 Dec 2026: a false "no data" alert for every file).
 A failed run sends GitHub's failure email and the Slack DM (alert job).
 
   python scripts/check_daily_outputs.py            # daily + weekly checks
   python scripts/check_daily_outputs.py --no-daily  # manual top-100-only run: weekly checks only
-Env (from the workflow): PANEL_ENABLED, RIVAL_ENABLED, KILLTEAM_ENABLED, PAGE_QTY_ENABLED, WEEKLY_DUE, TOP100_DUE.
+Env (from the workflow): RUN_DATE, PANEL_ENABLED, RIVAL_ENABLED, KILLTEAM_ENABLED, PAGE_QTY_ENABLED, WEEKLY_DUE, TOP100_DUE.
 """
 import gzip, os, sys, subprocess
-from datetime import datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).parent.parent
 TODAY = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+START = os.environ.get("RUN_DATE") or TODAY
+DAYS = [str(date.fromisoformat(START) + timedelta(n)) for n in range((date.fromisoformat(TODAY) - date.fromisoformat(START)).days + 1)] or [TODAY]
+DAY_LABEL = " or ".join(DAYS)
 LIMIT_MB = 90
 on = lambda k: os.environ.get(k, "").lower() == "true"
 
 
 def has_today(path: Path) -> bool:
-    """True if any line of the file starts with today's date (CSV first column = date)."""
+    """True if any line of the file starts with one of the run's dates (CSV first column = date)."""
     if not path.exists():
         return False
     op = gzip.open if path.suffix == ".gz" else open
     with op(path, "rt", encoding="utf-8", errors="replace") as f:
-        return any(line.startswith(TODAY) for line in f)
+        return any(line.startswith(tuple(DAYS)) for line in f)
 
 
 def main():
@@ -39,16 +45,17 @@ def main():
                    ("data/gw_storefinder_summary.csv", "store finder"), ("data/element_games_stock_daily.csv", "Element Games"),
                    ("data/jan12/app_rank_daily.csv", "Warhammer 40k app rank / ratings")]
         if on("PANEL_ENABLED"):
-            expect.append((f"data/indie_paint_panel_daily/{TODAY[:7]}/{TODAY}.csv.gz", "indie panel (file for today)"))
+            panel = [f"data/indie_paint_panel_daily/{d[:7]}/{d}.csv.gz" for d in DAYS]
+            expect.append((next((f for f in panel if (ROOT / f).exists()), panel[0]), "indie panel (file for the run's day)"))
         if on("RIVAL_ENABLED"):
             expect.append(("data/rival_paint_qty.csv.gz", "rival paint counts"))
         if on("KILLTEAM_ENABLED"):
             expect.append(("data/jan12/armageddon_killteam_daily.csv", "Kill Team Armageddon"))
         if on("PAGE_QTY_ENABLED"):
-            wd = str(datetime.now(timezone.utc).weekday())
+            wds = {str(date.fromisoformat(d).weekday()) for d in DAYS}
             cfg = (ROOT / "config/page_qty_stores.csv").read_text(encoding="utf-8").splitlines()
             hdr = cfg[0].split(",")
-            due = [l for l in cfg[1:] if l.split(",")[hdr.index("weekday")] == wd and l.split(",")[hdr.index("active")].lower() == "true"]
+            due = [l for l in cfg[1:] if l.split(",")[hdr.index("weekday")] in wds and l.split(",")[hdr.index("active")].lower() == "true"]
             if due:
                 expect.append(("data/page_qty_weekly.csv", f"product-page counts ({len(due)} store(s) due today)"))
     if on("TOP100_DUE"):
@@ -60,7 +67,7 @@ def main():
     for f, why in expect:
         p = ROOT / f
         if not has_today(p):
-            problems.append(f"{f} has no {TODAY} data on main ({why}) — the step failed or the push didn't land")
+            problems.append(f"{f} has no {DAY_LABEL} data on main ({why}) — the step failed or the push didn't land")
         else:
             print(f"  ok  {f}")
     tracked = subprocess.run(["git", "ls-files", "-z"], cwd=ROOT, capture_output=True, text=True).stdout.split("\0")
@@ -74,7 +81,7 @@ def main():
         print(f"::error::{msg}")
     if problems:
         sys.exit(1)
-    print(f"✓ all {len(expect)} expected outputs have {TODAY} data on main; no tracked file over {LIMIT_MB} MB")
+    print(f"✓ all {len(expect)} expected outputs have {DAY_LABEL} data on main; no tracked file over {LIMIT_MB} MB")
 
 
 if __name__ == "__main__":
