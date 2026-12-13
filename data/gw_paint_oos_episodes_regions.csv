@@ -33,7 +33,7 @@ ingleburn,Contrast: Dark Angels Green,Contrast: Dark Angels Green,Contrast,2026-
 ingleburn,Contrast: Dark Angels Green,Contrast: Dark Angels Green,Contrast,2026-11-05,2026-12-13,,13,39,true,false
 ingleburn,Contrast: Dreadful Visage,Contrast: Dreadful Visage,Contrast,2026-10-14,2026-10-14,2026-10-15,1,1,false,true
 ingleburn,Contrast: Dreadful Visage,Contrast: Dreadful Visage,Contrast,2026-12-08,2026-12-13,,6,6,true,false
-ingleburn,Contrast: Garaghak's Sewer,Contrast: Garaghak's Sewer,Contrast,2026-12-08,2026-12-13,,6,6,true,false
+ingleburn,Contrast: Garaghak's Sewer,Contrast: Garaghak's Sewer,Contrast,2026-12-08,2026-12-12,2026-12-13,5,5,false,false
 ingleburn,Contrast: Gore-Grunta Fur,Contrast: Gore-Grunta Fur,Contrast,2026-10-15,2026-11-03,2026-11-04,20,20,false,false
 ingleburn,Contrast: Gore-Grunta Fur,Contrast: Gore-Grunta Fur,Contrast,2026-11-05,2026-12-13,,13,39,true,false
 ingleburn,Contrast: Hexwraith Flame,Contrast: Hexwraith Flame,Contrast,2026-10-14,2026-10-27,2026-10-28,14,14,false,true
@@ -72,14 +72,14 @@ ingleburn,Shade: Biel-Tan Green,Shade: Biel-Tan Green,Shade,2026-10-14,2026-10-1
 ingleburn,Shade: Biel-Tan Green,Shade: Biel-Tan Green,Shade,2026-12-08,2026-12-13,,6,6,true,false
 ingleburn,Shade: Casandora Yellow,Shade: Casandora Yellow,Shade,2026-11-02,2026-12-13,,16,42,true,false
 ingleburn,Shade: Coelia Greenshade,Shade: Coelia Greenshade,Shade,2026-11-04,2026-12-13,,14,40,true,false
-ingleburn,Shade: Druchii Violet,Shade: Druchii Violet,Shade,2026-12-08,2026-12-13,,6,6,true,false
+ingleburn,Shade: Druchii Violet,Shade: Druchii Violet,Shade,2026-12-08,2026-12-12,2026-12-13,5,5,false,false
 ingleburn,Shade: Seraphim Sepia,Shade: Seraphim Sepia,Shade,2026-10-21,2026-11-11,2026-12-08,22,22,false,false
 ingleburn,Shade: Soulblight Grey,Shade: Soulblight Grey,Shade,2026-12-08,2026-12-13,,6,6,true,false
 ingleburn,Technical Crackle: Agrellan Badland,Technical Crackle: Agrellan Badland,Technical Crackle,2026-10-28,2026-11-01,2026-11-02,5,5,false,false
 ingleburn,Technical Crackle: Agrellan Badland,Technical Crackle: Agrellan Badland,Technical Crackle,2026-12-08,2026-12-13,,6,6,true,false
 ingleburn,Technical Crackle: Agrellan Earth,Technical Crackle: Agrellan Earth,Technical Crackle,2026-10-28,2026-12-13,,21,47,true,false
 ingleburn,Technical Crackle: Martian Ironcrust,Technical Crackle: Martian Ironcrust,Technical Crackle,2026-12-08,2026-12-13,,6,6,true,false
-ingleburn,Technical Texture: Armageddon Dust,Technical Texture: Armageddon Dust,Technical Texture,2026-12-09,2026-12-13,,5,5,true,false
+ingleburn,Technical Texture: Armageddon Dust,Technical Texture: Armageddon Dust,Technical Texture,2026-12-09,2026-12-12,2026-12-13,4,4,false,false
 ingleburn,Technical: Agrellan Badland,Technical: Agrellan Badland,Technical,2026-10-14,2026-10-27,2026-10-28,14,14,false,true
 ingleburn,Technical: Agrellan Earth,Technical: Agrellan Earth,Technical,2026-10-27,2026-10-27,2026-10-28,1,1,false,false
 ingleburn,Technical: Ardcoat Gloss Varnish,Technical: Ardcoat Gloss Varnish,Technical,2026-12-08,2026-12-13,,6,6,true,false
@@ -169,7 +169,7 @@ lenton,Contrast: Akhelian Green,Contrast: Akhelian Green,Contrast,2026-10-14,202
 lenton,Contrast: Apothecary White,Contrast: Apothecary White,Contrast,2026-10-14,2026-10-15,2026-10-16,2,2,false,true
 lenton,Contrast: Asurmen Blue,Contrast: Asurmen Blue,Contrast,2026-10-14,2026-10-31,2026-11-01,18,18,false,true
 lenton,Contrast: Baal Red,Contrast: Baal Red,Contrast,2026-10-15,2026-10-26,2026-10-27,12,12,false,false
-lenton,Contrast: Baal Red,Contrast: Baal Red,Contrast,2026-12-08,2026-12-13,,6,6,true,false
+lenton,Contrast: Baal Red,Contrast: Baal Red,Contrast,2026-12-08,2026-12-12,2026-12-13,5,5,false,false
 lenton,Contrast: Bad Moon Yellow,Contrast: Bad Moon Yellow,Contrast,2026-10-14,2026-10-27,2026-10-28,14,14,false,true
 lenton,Contrast: Black Templar,Contrast: Black Templar,Contrast,2026-10-14,2026-11-11,2026-12-08,29,29,false,true
 lenton,Contrast: Blood Angels Red,Contrast: Blood Angels Red,Contrast,2026-10-14,2026-10-27,2026-10-28,14,14,false,true
@@ -226,7 +226,7 @@ lenton,Layer: Balor Brown,Layer: Balor Brown,Layer,2026-10-14,2026-11-11,2026-12
 lenton,Layer: Baneblade Brown,Layer: Baneblade Brown,Layer,2026-10-14,2026-12-09,2026-12-10,31,57,false,true
 lenton,Layer: Bestigor Flesh,Layer: Bestigor Flesh,Layer,2026-10-30,2026-11-11,2026-12-08,13,13,false,false
 lenton,Layer: Bloodreaver Flesh,Layer: Bloodreaver Flesh,Layer,2026-10-14,2026-12-11,2026-12-12,33,59,false,true
-lenton,Layer: Blue Horror,Layer: Blue Horror,Layer,2026-10-14,2026-12-13,,35,61,true,true
+lenton,Layer: Blue Horror,Layer: Blue Horror,Layer,2026-10-14,2026-12-12,2026-12-13,34,60,false,true
 lenton,Layer: Brass Scorpion,Layer: Brass Scorpion,Layer,2026-10-14,2026-12-11,2026-12-12,33,59,false,true
 lenton,Layer: Cadian Fleshtone,Layer: Cadian Fleshtone,Layer,2026-10-14,2026-10-21,2026-10-22,8,8,false,true
 lenton,Layer: Cadian Fleshtone,Layer: Cadian Fleshtone,Layer,2026-12-08,2026-12-13,,6,6,true,false
@@ -250,23 +250,24 @@ lenton,Layer: Flayed One Flesh,Layer: Flayed One Flesh,Layer,2026-11-09,2026-11-
 lenton,Layer: Fulgrim Pink,Layer: Fulgrim Pink,Layer,2026-10-14,2026-12-11,2026-12-12,33,59,false,true
 lenton,Layer: Gauss Blaster Green,Layer: Gauss Blaster Green,Layer,2026-10-14,2026-12-13,,35,61,true,true
 lenton,Layer: Gehenna's Gold,Layer: Gehenna's Gold,Layer,2026-10-14,2026-11-11,2026-12-08,29,29,false,true
-lenton,Layer: Gorthor Brown,Layer: Gorthor Brown,Layer,2026-10-14,2026-12-13,,35,61,true,true
+lenton,Layer: Gorthor Brown,Layer: Gorthor Brown,Layer,2026-10-14,2026-12-12,2026-12-13,34,60,false,true
 lenton,Layer: Hashut Copper,Layer: Hashut Copper,Layer,2026-10-20,2026-12-11,2026-12-12,27,53,false,false
-lenton,Layer: Hoeth Blue,Layer: Hoeth Blue,Layer,2026-10-14,2026-12-13,,35,61,true,true
+lenton,Layer: Hoeth Blue,Layer: Hoeth Blue,Layer,2026-10-14,2026-12-12,2026-12-13,34,60,false,true
 lenton,Layer: Kabalite Green,Layer: Kabalite Green,Layer,2026-11-06,2026-11-11,2026-12-08,6,6,false,false
 lenton,Layer: Karak Stone,Layer: Karak Stone,Layer,2026-10-14,2026-12-09,2026-12-10,31,57,false,true
 lenton,Layer: Liberator Gold,Layer: Liberator Gold,Layer,2026-10-27,2026-11-06,2026-11-07,11,11,false,false
-lenton,Layer: Lothern Blue,Layer: Lothern Blue,Layer,2026-10-14,2026-12-13,,35,61,true,true
+lenton,Layer: Lothern Blue,Layer: Lothern Blue,Layer,2026-10-14,2026-12-12,2026-12-13,34,60,false,true
 lenton,Layer: Lugganath Orange,Layer: Lugganath Orange,Layer,2026-11-11,2026-12-13,,7,33,true,false
-lenton,Layer: Nurgling Green,Layer: Nurgling Green,Layer,2026-10-14,2026-12-13,,35,61,true,true
+lenton,Layer: Nurgling Green,Layer: Nurgling Green,Layer,2026-10-14,2026-12-12,2026-12-13,34,60,false,true
 lenton,Layer: Ogryn Camo,Layer: Ogryn Camo,Layer,2026-10-14,2026-12-09,2026-12-10,31,57,false,true
 lenton,Layer: Pallid Wych Flesh,Layer: Pallid Wych Flesh,Layer,2026-10-27,2026-11-04,2026-11-05,9,9,false,false
 lenton,Layer: Phalanx Yellow,Layer: Phalanx Yellow,Layer,2026-10-14,2026-10-28,2026-10-29,15,15,false,true
-lenton,Layer: Pink Horror,Layer: Pink Horror,Layer,2026-10-14,2026-12-13,,35,61,true,true
+lenton,Layer: Pink Horror,Layer: Pink Horror,Layer,2026-10-14,2026-12-12,2026-12-13,34,60,false,true
 lenton,Layer: Russ Grey,Layer: Russ Grey,Layer,2026-10-14,2026-12-11,2026-12-12,33,59,false,true
+lenton,Layer: Russ Grey,Layer: Russ Grey,Layer,2026-12-13,2026-12-13,,1,1,true,false
 lenton,Layer: Skarsnik Green,Layer: Skarsnik Green,Layer,2026-10-14,2026-12-09,2026-12-10,31,57,false,true
-lenton,Layer: Skavenblight Dinge,Layer: Skavenblight Dinge,Layer,2026-10-14,2026-12-13,,35,61,true,true
-lenton,Layer: Skrag Brown,Layer: Skrag Brown,Layer,2026-10-14,2026-12-13,,35,61,true,true
+lenton,Layer: Skavenblight Dinge,Layer: Skavenblight Dinge,Layer,2026-10-14,2026-12-12,2026-12-13,34,60,false,true
+lenton,Layer: Skrag Brown,Layer: Skrag Brown,Layer,2026-10-14,2026-12-12,2026-12-13,34,60,false,true
 lenton,Layer: Skullcrusher Brass,Layer: Skullcrusher Brass,Layer,2026-10-23,2026-12-09,2026-12-10,22,48,false,false
 lenton,Layer: Sotek Green,Layer: Sotek Green,Layer,2026-10-14,2026-11-11,2026-12-08,29,29,false,true
 lenton,Layer: Squig Orange,Layer: Squig Orange,Layer,2026-10-14,2026-10-14,2026-10-15,1,1,false,true

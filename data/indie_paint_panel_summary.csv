@@ -7466,8 +7466,8 @@ date,store_id,country,line,listed,available,in_stock_shelf,preorder,oos,qty_repo
 2026-12-13,ashdown_gaming,GB,Layer,85,79,0,0,6,0,0,0
 2026-12-13,ashdown_gaming,GB,Tech Pro,2,2,0,0,0,0,0,0
 2026-12-13,ashdown_gaming,GB,Tone Pro,150,150,0,0,0,0,0,0
-2026-12-13,athena_games_ltd,GB,Base,55,55,0,0,0,0,0,0
-2026-12-13,athena_games_ltd,GB,Layer,92,68,0,0,24,0,0,0
+2026-12-13,athena_games_ltd,GB,Base,55,54,0,0,1,0,0,0
+2026-12-13,athena_games_ltd,GB,Layer,92,67,0,0,25,0,0,0
 2026-12-13,athena_games_ltd,GB,Tech Pro,2,2,0,0,0,0,0,0
 2026-12-13,athena_games_ltd,GB,Tone Pro,150,150,0,0,0,0,0,0
 2026-12-13,battle_city_games,GB,Base,56,40,0,0,16,0,0,0
@@ -7505,7 +7505,7 @@ date,store_id,country,line,listed,available,in_stock_shelf,preorder,oos,qty_repo
 2026-12-13,cosmic_games,US,Base,47,47,0,0,0,0,0,0
 2026-12-13,cosmic_games,US,Layer,85,85,0,0,0,0,0,0
 2026-12-13,cosmic_games,US,Tech Pro,1,1,0,0,0,0,0,0
-2026-12-13,cosmic_games,US,Tone Pro,149,149,0,0,0,0,0,0
+2026-12-13,cosmic_games,US,Tone Pro,148,148,0,0,0,0,0,0
 2026-12-13,da_boss_bunka,GB,Base,55,55,0,0,0,0,0,0
 2026-12-13,da_boss_bunka,GB,Layer,92,84,0,0,8,0,0,0
 2026-12-13,darkwater_games,US,Base,55,55,0,0,0,0,0,0
@@ -7526,8 +7526,8 @@ date,store_id,country,line,listed,available,in_stock_shelf,preorder,oos,qty_repo
 2026-12-13,draco_gaming,GB,Layer,92,92,0,0,0,0,0,0
 2026-12-13,draco_gaming,GB,Tech Pro,2,2,0,0,0,0,0,0
 2026-12-13,draco_gaming,GB,Tone Pro,150,150,0,0,0,0,0,0
-2026-12-13,element_games,GB,Base,51,48,48,3,0,48,458,0
-2026-12-13,element_games,GB,Layer,91,58,58,33,0,58,558,0
+2026-12-13,element_games,GB,Base,51,48,48,3,0,48,456,0
+2026-12-13,element_games,GB,Layer,91,58,58,33,0,58,556,0
 2026-12-13,element_games,GB,Tech Pro,2,2,2,0,0,2,20,0
 2026-12-13,element_games,GB,Tone Pro,150,150,150,0,0,150,1500,0
 2026-12-13,event_horizon_hobbies_ca,CA,Base,54,54,0,0,0,0,0,0
@@ -7536,10 +7536,10 @@ date,store_id,country,line,listed,available,in_stock_shelf,preorder,oos,qty_repo
 2026-12-13,fantasy_forged,CA,Layer,90,82,0,0,8,0,0,0
 2026-12-13,fantasy_forged,CA,Tech Pro,2,2,0,0,0,0,0,0
 2026-12-13,fantasy_forged,CA,Tone Pro,150,150,0,0,0,0,0,0
-2026-12-13,firestorm_games,GB,Base,55,55,55,0,0,55,728,0
-2026-12-13,firestorm_games,GB,Layer,91,84,84,0,7,91,1055,0
+2026-12-13,firestorm_games,GB,Base,55,55,55,0,0,55,711,0
+2026-12-13,firestorm_games,GB,Layer,91,84,84,0,7,91,1041,0
 2026-12-13,firestorm_games,GB,Tech Pro,2,2,2,0,0,2,36,0
-2026-12-13,firestorm_games,GB,Tone Pro,150,150,150,0,0,150,2152,0
+2026-12-13,firestorm_games,GB,Tone Pro,150,150,150,0,0,150,2136,0
 2026-12-13,galactic_trading_post,CA,Base,44,40,0,0,4,0,0,0
 2026-12-13,galactic_trading_post,CA,Layer,92,72,0,0,20,0,0,0
 2026-12-13,galleon_games,GB,Base,54,46,0,0,8,0,0,0
@@ -7547,7 +7547,7 @@ date,store_id,country,line,listed,available,in_stock_shelf,preorder,oos,qty_repo
 2026-12-13,galleon_games,GB,Tech Pro,2,1,0,0,1,0,0,0
 2026-12-13,galleon_games,GB,Tone Pro,150,150,0,0,0,0,0,0
 2026-12-13,gamers_grove,US,Base,56,55,0,0,1,0,0,0
-2026-12-13,gamers_grove,US,Layer,92,91,0,0,1,0,0,0
+2026-12-13,gamers_grove,US,Layer,92,90,0,0,2,0,0,0
 2026-12-13,games_a_plunder,US,Base,56,51,51,0,5,56,183,0
 2026-12-13,games_a_plunder,US,Layer,92,91,91,0,1,92,241,0
 2026-12-13,games_a_plunder,US,Tech Pro,2,2,2,0,0,2,10,0
@@ -7581,10 +7581,10 @@ date,store_id,country,line,listed,available,in_stock_shelf,preorder,oos,qty_repo
 2026-12-13,leapingpandahobbies,US,Layer,91,91,0,0,0,0,0,0
 2026-12-13,leodis_games,GB,Base,54,54,0,0,0,0,0,0
 2026-12-13,leodis_games,GB,Layer,92,78,0,0,14,0,0,0
-2026-12-13,loaded_dice,GB,Base,56,52,47,0,4,47,441,0
-2026-12-13,loaded_dice,GB,Layer,92,66,62,0,26,62,475,0
+2026-12-13,loaded_dice,GB,Base,56,52,47,0,4,47,433,0
+2026-12-13,loaded_dice,GB,Layer,92,66,62,0,26,62,470,0
 2026-12-13,loaded_dice,GB,Tech Pro,2,2,2,0,0,2,8,0
-2026-12-13,loaded_dice,GB,Tone Pro,150,147,147,0,3,147,1198,0
+2026-12-13,loaded_dice,GB,Tone Pro,150,147,147,0,3,147,1197,0
 2026-12-13,manaforge_games,GB,Base,40,40,0,0,0,0,0,0
 2026-12-13,manaforge_games,GB,Layer,70,69,0,0,1,0,0,0
 2026-12-13,manaforge_games,GB,Tone Pro,150,150,0,0,0,0,0,0
@@ -7605,8 +7605,8 @@ date,store_id,country,line,listed,available,in_stock_shelf,preorder,oos,qty_repo
 2026-12-13,nutmeg_games,US,Tone Pro,150,145,145,0,5,150,852,0
 2026-12-13,obsidian_games,CA,Base,54,50,0,0,4,0,0,0
 2026-12-13,obsidian_games,CA,Layer,90,88,0,0,2,0,0,0
-2026-12-13,pastime_sports_games,CA,Base,56,55,55,0,1,56,979,0
-2026-12-13,pastime_sports_games,CA,Layer,92,92,92,0,0,92,1570,0
+2026-12-13,pastime_sports_games,CA,Base,56,55,55,0,1,56,978,0
+2026-12-13,pastime_sports_games,CA,Layer,92,92,92,0,0,92,1568,0
 2026-12-13,retrofix_games,US,Base,56,56,0,0,0,0,0,0
 2026-12-13,retrofix_games,US,Layer,92,90,0,0,2,0,0,0
 2026-12-13,riftgate,US,Base,54,51,0,0,3,0,0,0
@@ -7618,11 +7618,11 @@ date,store_id,country,line,listed,available,in_stock_shelf,preorder,oos,qty_repo
 2026-12-13,tabletop_heaven,US,Base,54,53,0,0,1,0,0,0
 2026-12-13,tabletop_heaven,US,Layer,91,91,0,0,0,0,0,0
 2026-12-13,tabletop_heaven,US,Tech Pro,2,2,0,0,0,0,0,0
-2026-12-13,tabletop_heaven,US,Tone Pro,150,150,0,0,0,0,0,0
+2026-12-13,tabletop_heaven,US,Tone Pro,150,149,0,0,1,0,0,0
 2026-12-13,tabletop_renaissance_games_h,CA,Base,44,44,0,0,0,0,0,0
 2026-12-13,tabletop_renaissance_games_h,CA,Layer,79,79,0,0,0,0,0,0
 2026-12-13,tabletop_renaissance_games_h,CA,Tech Pro,2,2,0,0,0,0,0,0
-2026-12-13,tabletop_renaissance_games_h,CA,Tone Pro,150,148,0,0,2,0,0,0
+2026-12-13,tabletop_renaissance_games_h,CA,Tone Pro,150,147,0,0,3,0,0,0
 2026-12-13,taps_games,CA,Base,53,53,0,0,0,0,0,0
 2026-12-13,taps_games,CA,Layer,92,92,0,0,0,0,0,0
 2026-12-13,taps_games,CA,Tech Pro,2,2,0,0,0,0,0,0
@@ -7631,10 +7631,10 @@ date,store_id,country,line,listed,available,in_stock_shelf,preorder,oos,qty_repo
 2026-12-13,the_haunted_game_cafe,US,Layer,92,71,0,0,21,0,0,0
 2026-12-13,the_haunted_game_cafe,US,Tech Pro,2,2,0,0,0,0,0,0
 2026-12-13,the_haunted_game_cafe,US,Tone Pro,150,150,0,0,0,0,0,0
-2026-12-13,the_outpost,GB,Base,55,39,39,16,0,55,160,0
+2026-12-13,the_outpost,GB,Base,55,39,39,16,0,55,159,0
 2026-12-13,the_outpost,GB,Layer,92,53,53,39,0,92,189,0
 2026-12-13,the_outpost,GB,Tech Pro,2,2,2,0,0,0,0,0
-2026-12-13,the_outpost,GB,Tone Pro,150,148,148,0,2,129,811,0
+2026-12-13,the_outpost,GB,Tone Pro,150,148,148,0,2,129,810,0
 2026-12-13,tistaminis,CA,Base,55,48,0,0,7,0,0,0
 2026-12-13,tistaminis,CA,Layer,92,85,0,0,7,0,0,0
 2026-12-13,titan_games,US,Base,52,52,0,0,0,0,0,0
@@ -7661,7 +7661,7 @@ date,store_id,country,line,listed,available,in_stock_shelf,preorder,oos,qty_repo
 2026-12-13,tyton_games,US,Tone Pro,150,149,0,0,1,0,0,0
 2026-12-13,undiscovered_realm,US,Base,52,26,0,0,26,0,0,0
 2026-12-13,undiscovered_realm,US,Layer,85,45,0,0,40,0,0,0
-2026-12-13,wandering_adventures,CA,Base,47,47,0,0,0,0,0,0
+2026-12-13,wandering_adventures,CA,Base,46,46,0,0,0,0,0,0
 2026-12-13,wandering_adventures,CA,Layer,83,83,0,0,0,0,0,0
 2026-12-13,wandering_adventures,CA,Tech Pro,2,2,0,0,0,0,0,0
 2026-12-13,war_games_usa,US,Base,55,52,0,0,3,0,0,0

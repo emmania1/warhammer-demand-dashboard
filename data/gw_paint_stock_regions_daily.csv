@@ -49286,7 +49286,6 @@ date,warehouse,sku,name,line,price,status_code,in_stock,is_preorder,is_selling_f
 2026-12-13,lenton,prod4190187-99189956130,Technical Crackle: Martian Ironearth,Technical Crackle,4.9,A,true,false,false,false,9999
 2026-12-13,lenton,prod4190188-99189956095,Technical Crackle: Martian Ironcrust,Technical Crackle,4.9,A,true,false,false,false,9999
 2026-12-13,lenton,prod4190189-99189956096,Technical Texture: Stirland Mud,Technical Texture,4.9,A,true,false,false,false,9999
-2026-12-13,lenton,prod4190191-99189956098,Technical Texture: Armageddon Dust,Technical Texture,4.9,A,true,false,false,false,9999
 2026-12-13,lenton,prod4190193-99189956100,Technical Texture: Astrogranite,Technical Texture,4.9,A,true,false,false,false,9999
 2026-12-13,lenton,prod4190195-99189956102,Technical Texture: Valhallan Blizzard,Technical Texture,4.9,A,true,false,false,false,9999
 2026-12-13,lenton,prod4190196-99189956103,Technical: Lahmian Medium,Technical,4.9,A,true,false,false,false,9999
@@ -49391,7 +49390,6 @@ date,warehouse,sku,name,line,price,status_code,in_stock,is_preorder,is_selling_f
 2026-12-13,lenton,prod4210344-99189951329,Layer: Ogryn Camo,Layer,2.85,A,true,false,false,false,9999
 2026-12-13,lenton,prod4210345-99189951356,Layer: Pallid Wych Flesh,Layer,2.85,A,true,false,false,false,9999
 2026-12-13,lenton,prod4210347-99189951358,Layer: Runefang Steel,Layer,2.85,A,true,false,false,false,9999
-2026-12-13,lenton,prod4210349-99189951363,Layer: Russ Grey,Layer,2.85,A,true,false,false,false,9999
 2026-12-13,lenton,prod4210350-99189951331,Layer: Screaming Skull,Layer,2.85,A,true,false,false,false,9999
 2026-12-13,lenton,prod4210351-99189951324,Layer: Skarsnik Green,Layer,2.85,A,true,false,false,false,9999
 2026-12-13,lenton,prod4210354-99189951369,Layer: Skullcrusher Brass,Layer,3.8,A,true,false,false,false,9999
@@ -49455,9 +49453,7 @@ date,warehouse,sku,name,line,price,status_code,in_stock,is_preorder,is_selling_f
 2026-12-13,lenton,prod4960254-99189953086,Shade: Seraphim Sepia,Shade,4.9,A,true,false,false,false,9999
 2026-12-13,lenton,prod4960255-99189953088,Shade: Carroburg Crimson,Shade,4.9,A,true,false,false,false,9999
 2026-12-13,lenton,prod4960256-99189953087,Shade: Casandora Yellow,Shade,4.9,A,true,false,false,false,9999
-2026-12-13,lenton,prod4960257-99189953089,Shade: Druchii Violet,Shade,4.9,A,true,false,false,false,9999
 2026-12-13,lenton,prod4960258-99189953091,Shade: Coelia Greenshade,Shade,4.9,A,true,false,false,false,9999
-2026-12-13,lenton,prod4960260-99189960236,Contrast: Garaghak's Sewer,Contrast,4.9,A,true,false,false,false,9999
 2026-12-13,lenton,prod4960261-99189960237,Contrast: Black Legion,Contrast,4.9,A,true,false,false,false,9999
 2026-12-13,lenton,prod4960262-99189960238,Contrast: Ratling Grime,Contrast,4.9,A,true,false,false,false,9999
 2026-12-13,lenton,prod4960265-99189960241,Contrast: Gutrippa Flesh,Contrast,4.9,A,true,false,false,false,9999
@@ -49476,11 +49472,23 @@ date,warehouse,sku,name,line,price,status_code,in_stock,is_preorder,is_selling_f
 2026-12-13,lenton,prod4960280-99189960256,Contrast: Sigvald Burgundy,Contrast,4.9,A,true,false,false,false,9999
 2026-12-13,lenton,prod4960282-99189960258,Contrast: Doomfire Magenta,Contrast,4.9,A,true,false,false,false,9999
 2026-12-13,lenton,prod4960285-99189960261,Contrast: Hexwraith Flame,Contrast,4.9,A,true,false,false,false,9999
+2026-12-13,lenton,prod4190174-99189951380,Layer: Blue Horror,Layer,2.85,A,true,false,false,false,9999
+2026-12-13,lenton,prod4190191-99189956098,Technical Texture: Armageddon Dust,Technical Texture,4.9,A,true,false,false,false,9999
+2026-12-13,lenton,prod4210332-99189951345,Layer: Gorthor Brown,Layer,2.85,A,true,false,false,false,9999
+2026-12-13,lenton,prod4210334-99189951312,Layer: Hoeth Blue,Layer,2.85,A,true,false,false,false,9999
+2026-12-13,lenton,prod4210341-99189951316,Layer: Lothern Blue,Layer,2.85,A,true,false,false,false,9999
+2026-12-13,lenton,prod4210343-99189951327,Layer: Nurgling Green,Layer,2.85,A,true,false,false,false,9999
+2026-12-13,lenton,prod4210346-99189951365,Layer: Pink Horror,Layer,2.85,A,true,false,false,false,9999
+2026-12-13,lenton,prod4210352-99189951352,Layer: Skavenblight Dinge,Layer,2.85,A,true,false,false,false,9999
+2026-12-13,lenton,prod4210353-99189951338,Layer: Skrag Brown,Layer,2.85,A,true,false,false,false,9999
+2026-12-13,lenton,prod4960257-99189953089,Shade: Druchii Violet,Shade,4.9,A,true,false,false,false,9999
+2026-12-13,lenton,prod4960260-99189960236,Contrast: Garaghak's Sewer,Contrast,4.9,A,true,false,false,false,9999
+2026-12-13,lenton,prod4960283-99189960259,Contrast: Baal Red,Contrast,4.9,A,true,false,false,false,9999
+2026-12-13,lenton,prod4190154-99189950303,Base: Gal Vorbak Red,Base,2.85,A,false,false,false,false,9999
 2026-12-13,lenton,prod4190158-99189950127,Base: Lupercal Green,Base,2.75,O,false,false,false,false,9999
 2026-12-13,lenton,prod4190167-99189950317,Base: Grey Seer,Base,2.85,A,false,false,false,false,9999
 2026-12-13,lenton,prod4190168-99189951374,Layer: Gauss Blaster Green,Layer,2.85,A,false,false,false,false,9999
 2026-12-13,lenton,prod4190170-99189951376,Layer: Dorn Yellow,Layer,2.85,A,false,false,false,false,9999
-2026-12-13,lenton,prod4190174-99189951380,Layer: Blue Horror,Layer,2.85,A,false,false,false,false,9999
 2026-12-13,lenton,prod4190175-99189951381,Layer: Lugganath Orange,Layer,2.85,A,false,false,false,false,9999
 2026-12-13,lenton,prod4190185-99189956129,Technical Crackle: Agrellan Earth,Technical Crackle,4.9,A,false,false,false,false,9999
 2026-12-13,lenton,prod4190199-99189956082,Technical: Stormshield Satin Varnish,Technical,4.9,A,false,false,false,false,9999
@@ -49535,13 +49543,6 @@ date,warehouse,sku,name,line,price,status_code,in_stock,is_preorder,is_selling_f
 2026-12-13,lenton,prod4210314-99189951334,Layer: Cadian Fleshtone,Layer,2.85,A,false,false,false,false,9999
 2026-12-13,lenton,prod4210320-99189951343,Layer: Doombull Brown,Layer,2.85,A,false,false,false,false,9999
 2026-12-13,lenton,prod4210326-99189951302,Layer: Fire Dragon Bright,Layer,2.85,A,false,false,false,false,9999
-2026-12-13,lenton,prod4210332-99189951345,Layer: Gorthor Brown,Layer,2.85,A,false,false,false,false,9999
-2026-12-13,lenton,prod4210334-99189951312,Layer: Hoeth Blue,Layer,2.85,A,false,false,false,false,9999
-2026-12-13,lenton,prod4210341-99189951316,Layer: Lothern Blue,Layer,2.85,A,false,false,false,false,9999
-2026-12-13,lenton,prod4210343-99189951327,Layer: Nurgling Green,Layer,2.85,A,false,false,false,false,9999
-2026-12-13,lenton,prod4210346-99189951365,Layer: Pink Horror,Layer,2.85,A,false,false,false,false,9999
-2026-12-13,lenton,prod4210352-99189951352,Layer: Skavenblight Dinge,Layer,2.85,A,false,false,false,false,9999
-2026-12-13,lenton,prod4210353-99189951338,Layer: Skrag Brown,Layer,2.85,A,false,false,false,false,9999
 2026-12-13,lenton,prod4210359-99189951353,Layer: Stormvermin Fur,Layer,2.85,A,false,false,false,false,9999
 2026-12-13,lenton,prod4210369-99189951344,Layer: Tuskgor Fur,Layer,2.85,A,false,false,false,false,9999
 2026-12-13,lenton,prod4210376-99189951305,Layer: Wazdakka Red,Layer,2.85,A,false,false,false,false,9999
@@ -49568,9 +49569,8 @@ date,warehouse,sku,name,line,price,status_code,in_stock,is_preorder,is_selling_f
 2026-12-13,lenton,prod4960263-99189960239,Contrast: Mantis Warriors Green,Contrast,4.9,A,false,false,false,false,9999
 2026-12-13,lenton,prod4960264-99189960039,Contrast: Aeldari Emerald,Contrast,4.9,A,false,false,false,false,9999
 2026-12-13,lenton,prod4960281-99189960257,Contrast: Dreadful Visage,Contrast,4.9,A,false,false,false,false,9999
-2026-12-13,lenton,prod4960283-99189960259,Contrast: Baal Red,Contrast,4.9,A,false,false,false,false,9999
 2026-12-13,lenton,prod4960284-99189960260,Contrast: Magmadroth Flame,Contrast,4.9,A,false,false,false,false,9999
-2026-12-13,lenton,prod4190154-99189950303,Base: Gal Vorbak Red,Base,2.85,A,false,false,false,false,9999
+2026-12-13,lenton,prod4210349-99189951363,Layer: Russ Grey,Layer,2.85,A,false,false,false,false,9999
 2026-12-13,lenton,prod4540248-99209999090,Chaos Black,Dry,13.5,A,true,false,false,false,2
 2026-12-13,lenton,prod4540249-99209999099,Death Guard Green,Spray,15.5,A,true,false,false,false,2
 2026-12-13,lenton,prod4540250-99209999092,Grey Seer,Spray,15.5,A,true,false,false,false,2
@@ -49754,7 +49754,6 @@ date,warehouse,sku,name,line,price,status_code,in_stock,is_preorder,is_selling_f
 2026-12-13,ingleburn,prod4190171-99189951377,Layer: Fulgrim Pink,Layer,6.6,A,true,false,false,false,9999
 2026-12-13,ingleburn,prod4190172-99189951378,Layer: Dechala Lilac,Layer,6.6,A,true,false,false,false,9999
 2026-12-13,ingleburn,prod4190173-99189951379,Layer: Krieg Khaki,Layer,6.6,A,true,false,false,false,9999
-2026-12-13,ingleburn,prod4190174-99189951380,Layer: Blue Horror,Layer,6.6,A,true,false,false,false,9999
 2026-12-13,ingleburn,prod4190175-99189951381,Layer: Lugganath Orange,Layer,6.6,A,true,false,false,false,9999
 2026-12-13,ingleburn,prod4190176-99189951382,Layer: Kakophoni Purple,Layer,6.6,A,true,false,false,false,9999
 2026-12-13,ingleburn,prod4190177-99189951383,Layer: Sons of Horus Green,Layer,6.6,A,true,false,false,false,9999
@@ -49767,6 +49766,7 @@ date,warehouse,sku,name,line,price,status_code,in_stock,is_preorder,is_selling_f
 2026-12-13,ingleburn,prod4190184-99189956067,Technical Crackle: Mordant Earth,Technical Crackle,11.9,A,true,false,false,false,9999
 2026-12-13,ingleburn,prod4190187-99189956070,Technical Crackle: Martian Ironearth,Technical Crackle,11.9,A,true,false,false,false,9999
 2026-12-13,ingleburn,prod4190189-99189956096,Technical Texture: Stirland Mud,Technical Texture,11.9,A,true,false,false,false,9999
+2026-12-13,ingleburn,prod4190191-99189956074,Technical Texture: Armageddon Dust,Technical Texture,11.9,A,true,false,false,false,9999
 2026-12-13,ingleburn,prod4190193-99189956100,Technical Texture: Astrogranite,Technical Texture,11.9,A,true,false,false,false,9999
 2026-12-13,ingleburn,prod4190195-99189956078,Technical Texture: Valhallan Blizzard,Technical Texture,11.9,A,true,false,false,false,9999
 2026-12-13,ingleburn,prod4190196-99189956103,Technical: Lahmian Medium,Technical,11.9,A,true,false,false,false,9999
@@ -49895,26 +49895,18 @@ date,warehouse,sku,name,line,price,status_code,in_stock,is_preorder,is_selling_f
 2026-12-13,ingleburn,prod4210327-99189951300,Layer: Flash Gitz Yellow,Layer,6.6,A,true,false,false,false,9999
 2026-12-13,ingleburn,prod4210330-99189951359,Layer: Gehenna's Gold,Layer,6.6,A,true,false,false,false,9999
 2026-12-13,ingleburn,prod4210331-99189951308,Layer: Genestealer Purple,Layer,6.6,A,true,false,false,false,9999
-2026-12-13,ingleburn,prod4210332-99189951345,Layer: Gorthor Brown,Layer,6.6,A,true,false,false,false,9999
-2026-12-13,ingleburn,prod4210334-99189951312,Layer: Hoeth Blue,Layer,6.6,A,true,false,false,false,9999
 2026-12-13,ingleburn,prod4210335-99189951357,Layer: Ironbreaker,Layer,6.6,A,true,false,false,false,9999
 2026-12-13,ingleburn,prod4210336-99189951319,Layer: Kabalite Green,Layer,6.6,A,true,false,false,false,9999
 2026-12-13,ingleburn,prod4210337-99189951333,Layer: Karak Stone,Layer,6.6,A,true,false,false,false,9999
 2026-12-13,ingleburn,prod4210338-99189951335,Layer: Kislev Flesh,Layer,6.6,A,true,false,false,false,9999
 2026-12-13,ingleburn,prod4210339-99189951367,Layer: Liberator Gold,Layer,9.75,A,true,false,false,false,9999
 2026-12-13,ingleburn,prod4210340-99189951325,Layer: Loren Forest,Layer,6.6,A,true,false,false,false,9999
-2026-12-13,ingleburn,prod4210341-99189951316,Layer: Lothern Blue,Layer,6.6,A,true,false,false,false,9999
 2026-12-13,ingleburn,prod4210342-99189951322,Layer: Moot Green,Layer,6.6,A,true,false,false,false,9999
-2026-12-13,ingleburn,prod4210343-99189951327,Layer: Nurgling Green,Layer,6.6,A,true,false,false,false,9999
 2026-12-13,ingleburn,prod4210344-99189951329,Layer: Ogryn Camo,Layer,6.6,A,true,false,false,false,9999
 2026-12-13,ingleburn,prod4210345-99189951356,Layer: Pallid Wych Flesh,Layer,6.6,A,true,false,false,false,9999
-2026-12-13,ingleburn,prod4210346-99189951365,Layer: Pink Horror,Layer,6.6,A,true,false,false,false,9999
 2026-12-13,ingleburn,prod4210347-99189951358,Layer: Runefang Steel,Layer,6.6,A,true,false,false,false,9999
-2026-12-13,ingleburn,prod4210349-99189951363,Layer: Russ Grey,Layer,6.6,A,true,false,false,false,9999
 2026-12-13,ingleburn,prod4210350-99189951331,Layer: Screaming Skull,Layer,6.6,A,true,false,false,false,9999
 2026-12-13,ingleburn,prod4210351-99189951324,Layer: Skarsnik Green,Layer,6.6,A,true,false,false,false,9999
-2026-12-13,ingleburn,prod4210352-99189951352,Layer: Skavenblight Dinge,Layer,6.6,A,true,false,false,false,9999
-2026-12-13,ingleburn,prod4210353-99189951338,Layer: Skrag Brown,Layer,6.6,A,true,false,false,false,9999
 2026-12-13,ingleburn,prod4210354-99189951369,Layer: Skullcrusher Brass,Layer,9.75,A,true,false,false,false,9999
 2026-12-13,ingleburn,prod4210355-99189951310,Layer: Slaanesh Grey,Layer,6.6,A,true,false,false,false,9999
 2026-12-13,ingleburn,prod4210356-99189951317,Layer: Sotek Green,Layer,6.6,A,true,false,false,false,9999
@@ -49991,7 +49983,9 @@ date,warehouse,sku,name,line,price,status_code,in_stock,is_preorder,is_selling_f
 2026-12-13,ingleburn,prod4960253-99189953053,Shade: Drakenhof Nightshade,Shade,11.9,A,true,false,false,false,9999
 2026-12-13,ingleburn,prod4960254-99189953086,Shade: Seraphim Sepia,Shade,11.9,A,true,false,false,false,9999
 2026-12-13,ingleburn,prod4960255-99189953088,Shade: Carroburg Crimson,Shade,11.9,A,true,false,false,false,9999
+2026-12-13,ingleburn,prod4960257-99189953089,Shade: Druchii Violet,Shade,11.9,A,true,false,false,false,9999
 2026-12-13,ingleburn,prod4960259-99189953059,Shade: Fuegan Orange,Shade,11.9,A,true,false,false,false,9999
+2026-12-13,ingleburn,prod4960260-99189960035,Contrast: Garaghak's Sewer,Contrast,11.9,A,true,false,false,false,9999
 2026-12-13,ingleburn,prod4960261-99189960237,Contrast: Black Legion,Contrast,11.9,A,true,false,false,false,9999
 2026-12-13,ingleburn,prod4960262-99189960238,Contrast: Ratling Grime,Contrast,11.9,A,true,false,false,false,9999
 2026-12-13,ingleburn,prod4960263-99189960038,Contrast: Mantis Warriors Green,Contrast,11.9,A,true,false,false,false,9999
@@ -50006,16 +50000,24 @@ date,warehouse,sku,name,line,price,status_code,in_stock,is_preorder,is_selling_f
 2026-12-13,ingleburn,prod4960279-99189960255,Contrast: Luxion Purple,Contrast,11.9,A,true,false,false,false,9999
 2026-12-13,ingleburn,prod4960280-99189960055,Contrast: Sigvald Burgundy,Contrast,11.9,A,true,false,false,false,9999
 2026-12-13,ingleburn,prod4960282-99189960258,Contrast: Doomfire Magenta,Contrast,11.9,A,true,false,false,false,9999
-2026-12-13,ingleburn,prod4960283-99189960259,Contrast: Baal Red,Contrast,11.9,A,true,false,false,false,9999
 2026-12-13,ingleburn,prod4960284-99189960059,Contrast: Magmadroth Flame,Contrast,11.9,A,true,false,false,false,9999
 2026-12-13,ingleburn,prod4960285-99189960060,Contrast: Hexwraith Flame,Contrast,11.9,A,true,false,false,false,9999
 2026-12-13,ingleburn,prod4960286-99189960061,Contrast: Nighthaunt Gloom,Contrast,11.9,A,true,false,false,false,9999
+2026-12-13,ingleburn,prod4190174-99189951380,Layer: Blue Horror,Layer,6.6,A,true,false,false,false,9999
+2026-12-13,ingleburn,prod4210332-99189951345,Layer: Gorthor Brown,Layer,6.6,A,true,false,false,false,9999
+2026-12-13,ingleburn,prod4210334-99189951312,Layer: Hoeth Blue,Layer,6.6,A,true,false,false,false,9999
+2026-12-13,ingleburn,prod4210341-99189951316,Layer: Lothern Blue,Layer,6.6,A,true,false,false,false,9999
+2026-12-13,ingleburn,prod4210343-99189951327,Layer: Nurgling Green,Layer,6.6,A,true,false,false,false,9999
+2026-12-13,ingleburn,prod4210346-99189951365,Layer: Pink Horror,Layer,6.6,A,true,false,false,false,9999
+2026-12-13,ingleburn,prod4210349-99189951363,Layer: Russ Grey,Layer,6.6,A,true,false,false,false,9999
+2026-12-13,ingleburn,prod4210352-99189951352,Layer: Skavenblight Dinge,Layer,6.6,A,true,false,false,false,9999
+2026-12-13,ingleburn,prod4210353-99189951338,Layer: Skrag Brown,Layer,6.6,A,true,false,false,false,9999
+2026-12-13,ingleburn,prod4960283-99189960259,Contrast: Baal Red,Contrast,11.9,A,true,false,false,false,9999
 2026-12-13,ingleburn,prod4190156-99189950248,Base: Nocturne Green,Base,6.6,A,false,false,false,false,9999
 2026-12-13,ingleburn,prod4190168-99189951374,Layer: Gauss Blaster Green,Layer,6.6,A,false,false,false,false,9999
 2026-12-13,ingleburn,prod4190185-99189956068,Technical Crackle: Agrellan Earth,Technical Crackle,11.9,A,false,false,false,false,9999
 2026-12-13,ingleburn,prod4190186-99189956069,Technical Crackle: Agrellan Badland,Technical Crackle,11.9,A,false,false,false,false,9999
 2026-12-13,ingleburn,prod4190188-99189956071,Technical Crackle: Martian Ironcrust,Technical Crackle,11.9,A,false,false,false,false,9999
-2026-12-13,ingleburn,prod4190191-99189956074,Technical Texture: Armageddon Dust,Technical Texture,11.9,A,false,false,false,false,9999
 2026-12-13,ingleburn,prod4190199-99189956082,Technical: Stormshield Satin Varnish,Technical,11.9,A,false,false,false,false,9999
 2026-12-13,ingleburn,prod4190201-99189958132,Air: Mephiston Red,Air,11.9,A,false,false,false,false,9999
 2026-12-13,ingleburn,prod4190212-99189958144,Air: Mechanicus Standard Grey,Air,11.9,A,false,false,false,false,9999
@@ -50042,9 +50044,7 @@ date,warehouse,sku,name,line,price,status_code,in_stock,is_preorder,is_selling_f
 2026-12-13,ingleburn,prod4960251-99189953051,Shade: Biel-Tan Green,Shade,11.9,A,false,false,false,false,9999
 2026-12-13,ingleburn,prod4960252-99189953052,Shade: Athonian Camoshade,Shade,11.9,A,false,false,false,false,9999
 2026-12-13,ingleburn,prod4960256-99189953056,Shade: Casandora Yellow,Shade,11.9,A,false,false,false,false,9999
-2026-12-13,ingleburn,prod4960257-99189953089,Shade: Druchii Violet,Shade,11.9,A,false,false,false,false,9999
 2026-12-13,ingleburn,prod4960258-99189953058,Shade: Coelia Greenshade,Shade,11.9,A,false,false,false,false,9999
-2026-12-13,ingleburn,prod4960260-99189960035,Contrast: Garaghak's Sewer,Contrast,11.9,A,false,false,false,false,9999
 2026-12-13,ingleburn,prod4960266-99189960041,Contrast: Karandras Green,Contrast,11.9,A,false,false,false,false,9999
 2026-12-13,ingleburn,prod4960267-99189960042,Contrast: Striking Scorpion Green,Contrast,11.9,A,false,false,false,false,9999
 2026-12-13,ingleburn,prod4960268-99189960043,Contrast: Ironjawz Yellow,Contrast,11.9,A,false,false,false,false,9999

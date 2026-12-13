@@ -85,11 +85,11 @@ date,store,country,chart,app,rank,chart_size,ratings_count,rating,downloads,note
 2026-12-13,app_store,US,top free Lifestyle,Warhammer Age of Sigmar,,100,,,,
 2026-12-13,app_store,US,top free Lifestyle,Kill Team: The App,,100,,,,
 2026-12-13,app_store,US,top free Lifestyle,"(OLD) Warhammer 40,000: The App",,100,,,,
-2026-12-13,app_store,US,ratings,"Warhammer 40,000: The App",,,1712,3.032,,
-2026-12-13,google_play,US,ratings,"Warhammer 40,000: The App",,,7585,2.54,500K+,Play: rating is for this country; reviews count is worldwide (same on every storefront)
-2026-12-13,google_play,US,"Lifestyle top-charts page (first ~50, approx.)","Warhammer 40,000: The App",,78,,,,
-2026-12-13,google_play,US,"Lifestyle top-charts page (first ~50, approx.)",Warhammer Age of Sigmar,,78,,,,
-2026-12-13,google_play,US,"Lifestyle top-charts page (first ~50, approx.)",Kill Team: The App,,78,,,,
+2026-12-13,app_store,US,ratings,"Warhammer 40,000: The App",,,1713,3.03,,
+2026-12-13,google_play,US,ratings,"Warhammer 40,000: The App",,,7587,2.55,500K+,Play: rating is for this country; reviews count is worldwide (same on every storefront)
+2026-12-13,google_play,US,"Lifestyle top-charts page (first ~50, approx.)","Warhammer 40,000: The App",,74,,,,
+2026-12-13,google_play,US,"Lifestyle top-charts page (first ~50, approx.)",Warhammer Age of Sigmar,,74,,,,
+2026-12-13,google_play,US,"Lifestyle top-charts page (first ~50, approx.)",Kill Team: The App,,74,,,,
 2026-12-13,app_store,GB,top free (all apps),"Warhammer 40,000: The App",,100,,,,
 2026-12-13,app_store,GB,top free (all apps),Warhammer Age of Sigmar,,100,,,,
 2026-12-13,app_store,GB,top free (all apps),Kill Team: The App,,100,,,,
@@ -99,7 +99,7 @@ date,store,country,chart,app,rank,chart_size,ratings_count,rating,downloads,note
 2026-12-13,app_store,GB,top free Lifestyle,Kill Team: The App,,100,,,,
 2026-12-13,app_store,GB,top free Lifestyle,"(OLD) Warhammer 40,000: The App",,100,,,,
 2026-12-13,app_store,GB,ratings,"Warhammer 40,000: The App",,,555,3.423,,
-2026-12-13,google_play,GB,ratings,"Warhammer 40,000: The App",,,7585,3.61,500K+,Play: rating is for this country; reviews count is worldwide (same on every storefront)
-2026-12-13,google_play,GB,"Lifestyle top-charts page (first ~50, approx.)","Warhammer 40,000: The App",,48,,,,
-2026-12-13,google_play,GB,"Lifestyle top-charts page (first ~50, approx.)",Warhammer Age of Sigmar,,48,,,,
-2026-12-13,google_play,GB,"Lifestyle top-charts page (first ~50, approx.)",Kill Team: The App,,48,,,,
+2026-12-13,google_play,GB,ratings,"Warhammer 40,000: The App",,,7587,3.61,500K+,Play: rating is for this country; reviews count is worldwide (same on every storefront)
+2026-12-13,google_play,GB,"Lifestyle top-charts page (first ~50, approx.)","Warhammer 40,000: The App",,83,,,,
+2026-12-13,google_play,GB,"Lifestyle top-charts page (first ~50, approx.)",Warhammer Age of Sigmar,,83,,,,
+2026-12-13,google_play,GB,"Lifestyle top-charts page (first ~50, approx.)",Kill Team: The App,,83,,,,
