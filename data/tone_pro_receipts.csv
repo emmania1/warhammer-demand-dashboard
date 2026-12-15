@@ -1933,3 +1933,13 @@ date,prev_date,gap_days,store_id,country,paint,line,prev_qty,qty,received,type,s
 2026-12-14,2026-10-26,49,armada_games,US,Tone Pro: Kasrkin Green 3,Tone Pro,3.0,6,3.0,reorder,page
 2026-12-14,2026-10-26,49,event_horizon_hobbies_ca,CA,Base: Retributor Armour,Base,0.0,5,5.0,reorder,page
 2026-12-14,2026-10-26,49,highlander_games,GB,Base: Leadbelcher,Base,14.0,18,4.0,reorder,page
+2026-12-15,2026-10-19,57,element_games,GB,Layer: Sycorax Bronze,Layer,6.0,9,3.0,reorder,panel
+2026-12-15,2026-12-14,1,firestorm_games,GB,Base: Leadbelcher,Base,13.0,14,1.0,reorder,panel
+2026-12-15,2026-12-14,1,firestorm_games,GB,Tone Pro: Blackstone Void 4,Tone Pro,10.0,11,1.0,reorder,panel
+2026-12-15,2026-12-14,1,firestorm_games,GB,Tone Pro: Hierotek Green 1,Tone Pro,11.0,12,1.0,reorder,panel
+2026-12-15,2026-12-14,1,firestorm_games,GB,Tone Pro: Hierotek Green 2,Tone Pro,15.0,16,1.0,reorder,panel
+2026-12-15,2026-12-14,1,firestorm_games,GB,Tone Pro: Hierotek Green 3,Tone Pro,18.0,19,1.0,reorder,panel
+2026-12-15,2026-12-14,1,firestorm_games,GB,Tone Pro: Hierotek Green 4,Tone Pro,17.0,18,1.0,reorder,panel
+2026-12-15,2026-11-11,34,loaded_dice,GB,Base: Morghast Bone,Base,2.0,11,9.0,reorder,panel
+2026-12-15,2026-12-14,1,the_outpost,GB,Base: Dryad Bark,Base,0.0,5,5.0,reorder,panel
+2026-12-15,2026-12-14,1,the_outpost,GB,Layer: Sycorax Bronze,Layer,0.0,5,5.0,reorder,panel

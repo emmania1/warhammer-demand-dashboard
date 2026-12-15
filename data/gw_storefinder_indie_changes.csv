@@ -1390,3 +1390,5 @@ date,change,country,name,city,from_range,to_range
 2026-12-12,dropped_stockist,TR,ToysRUs*pending...,Istanbul,BSF,
 2026-12-12,dropped_stockist,MY,Wonder Hobby,Kota Kinabalu,BSF,
 2026-12-12,dropped_stockist,ZA,Wzrd TCG,Durban,BSF,
+2026-12-15,new_stockist,KR,펀포지 홍대점,서울특별시,,
+2026-12-15,new_stockist,KR,펀포지 가양점,서울,,
