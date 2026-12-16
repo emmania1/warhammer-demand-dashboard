@@ -1943,3 +1943,10 @@ date,prev_date,gap_days,store_id,country,paint,line,prev_qty,qty,received,type,s
 2026-12-15,2026-11-11,34,loaded_dice,GB,Base: Morghast Bone,Base,2.0,11,9.0,reorder,panel
 2026-12-15,2026-12-14,1,the_outpost,GB,Base: Dryad Bark,Base,0.0,5,5.0,reorder,panel
 2026-12-15,2026-12-14,1,the_outpost,GB,Layer: Sycorax Bronze,Layer,0.0,5,5.0,reorder,panel
+2026-12-16,2026-12-09,7,gamers_grove,US,Base: Abaddon Black,Base,-5.0,6,11.0,reorder,page
+2026-12-16,2026-12-09,7,gamers_grove,US,Base: Leadbelcher,Base,2.0,8,6.0,reorder,page
+2026-12-16,2026-12-15,1,games_a_plunder,US,Base: Retributor Armour,Base,0.0,7,7.0,reorder,panel
+2026-12-16,2026-12-15,1,games_a_plunder,US,Base: Runelord Brass,Base,0.0,7,7.0,reorder,panel
+2026-12-16,2026-12-09,7,games_portal,AU,Base: Mephiston Red,Base,2.0,14,12.0,reorder,page
+2026-12-16,2026-10-14,63,the_outpost,GB,Tone Pro: Bloodtoof Red 1,Tone Pro,0.0,10,10.0,reorder,panel
+2026-12-16,2026-10-24,53,the_outpost,GB,Tone Pro: Hawkshroud Yellow 2,Tone Pro,1.0,10,9.0,reorder,panel
