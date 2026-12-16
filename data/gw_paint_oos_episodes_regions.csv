@@ -43,7 +43,7 @@ ingleburn,Contrast: Karandras Green,Contrast: Karandras Green,Contrast,2026-10-1
 ingleburn,Contrast: Karandras Green,Contrast: Karandras Green,Contrast,2026-10-29,2026-12-16,,23,49,true,false
 ingleburn,Contrast: Kroxigor Scales,Contrast: Kroxigor Scales,Contrast,2026-10-14,2026-10-14,2026-10-15,1,1,false,true
 ingleburn,Contrast: Kroxigor Scales,Contrast: Kroxigor Scales,Contrast,2026-12-15,2026-12-16,,2,2,true,false
-ingleburn,Contrast: Leviadon Blue,Contrast: Leviadon Blue,Contrast,2026-10-14,2026-12-16,,38,64,true,true
+ingleburn,Contrast: Leviadon Blue,Contrast: Leviadon Blue,Contrast,2026-10-14,2026-12-15,2026-12-16,37,63,false,true
 ingleburn,Contrast: Magos Purple,Contrast: Magos Purple,Contrast,2026-10-25,2026-11-11,2026-12-08,18,18,false,false
 ingleburn,Contrast: Militarum Green,Contrast: Militarum Green,Contrast,2026-11-01,2026-11-02,2026-11-03,2,2,false,false
 ingleburn,Contrast: Militarum Green,Contrast: Militarum Green,Contrast,2026-12-08,2026-12-16,,9,9,true,false
@@ -52,7 +52,7 @@ ingleburn,Contrast: Plaguebearer Flesh,Contrast: Plaguebearer Flesh,Contrast,202
 ingleburn,Contrast: Ratling Grime,Contrast: Ratling Grime,Contrast,2026-10-14,2026-10-14,2026-10-15,1,1,false,true
 ingleburn,Contrast: Ratling Grime,Contrast: Ratling Grime,Contrast,2026-11-10,2026-11-11,2026-12-08,2,2,false,false
 ingleburn,Contrast: Skeleton Horde,Contrast: Skeleton Horde,Contrast,2026-10-14,2026-10-15,2026-10-16,2,2,false,true
-ingleburn,Contrast: Skeleton Horde,Contrast: Skeleton Horde,Contrast,2026-10-17,2026-12-16,,35,61,true,false
+ingleburn,Contrast: Skeleton Horde,Contrast: Skeleton Horde,Contrast,2026-10-17,2026-12-15,2026-12-16,34,60,false,false
 ingleburn,Contrast: Snakebite Leather,Contrast: Snakebite Leather,Contrast,2026-10-26,2026-11-11,2026-12-08,17,17,false,false
 ingleburn,Contrast: Stormfiend,Contrast: Stormfiend,Contrast,2026-11-10,2026-12-16,,11,37,true,false
 ingleburn,Contrast: Striking Scorpion Green,Contrast: Striking Scorpion Green,Contrast,2026-11-03,2026-12-16,,18,44,true,false
@@ -70,8 +70,8 @@ ingleburn,Shade: Athonian Camoshade,Shade: Athonian Camoshade,Shade,2026-10-16,2
 ingleburn,Shade: Athonian Camoshade,Shade: Athonian Camoshade,Shade,2026-11-05,2026-12-16,,16,42,true,false
 ingleburn,Shade: Berserker Bloodshade,Shade: Berserker Bloodshade,Shade,2026-10-14,2026-11-05,2026-11-06,23,23,false,true
 ingleburn,Shade: Biel-Tan Green,Shade: Biel-Tan Green,Shade,2026-10-14,2026-10-14,2026-10-15,1,1,false,true
-ingleburn,Shade: Biel-Tan Green,Shade: Biel-Tan Green,Shade,2026-12-08,2026-12-16,,9,9,true,false
-ingleburn,Shade: Casandora Yellow,Shade: Casandora Yellow,Shade,2026-11-02,2026-12-16,,19,45,true,false
+ingleburn,Shade: Biel-Tan Green,Shade: Biel-Tan Green,Shade,2026-12-08,2026-12-15,2026-12-16,8,8,false,false
+ingleburn,Shade: Casandora Yellow,Shade: Casandora Yellow,Shade,2026-11-02,2026-12-15,2026-12-16,18,44,false,false
 ingleburn,Shade: Coelia Greenshade,Shade: Coelia Greenshade,Shade,2026-11-04,2026-12-16,,17,43,true,false
 ingleburn,Shade: Druchii Violet,Shade: Druchii Violet,Shade,2026-12-08,2026-12-12,2026-12-13,5,5,false,false
 ingleburn,Shade: Druchii Violet,Shade: Druchii Violet,Shade,2026-12-16,2026-12-16,,1,1,true,false
@@ -85,7 +85,7 @@ ingleburn,Technical Texture: Armageddon Dust,Technical Texture: Armageddon Dust,
 ingleburn,Technical Texture: Armageddon Dust,Technical Texture: Armageddon Dust,Technical Texture,2026-12-15,2026-12-16,,2,2,true,false
 ingleburn,Technical: Agrellan Badland,Technical: Agrellan Badland,Technical,2026-10-14,2026-10-27,2026-10-28,14,14,false,true
 ingleburn,Technical: Agrellan Earth,Technical: Agrellan Earth,Technical,2026-10-27,2026-10-27,2026-10-28,1,1,false,false
-ingleburn,Technical: Ardcoat Gloss Varnish,Technical: Ardcoat Gloss Varnish,Technical,2026-12-08,2026-12-16,,9,9,true,false
+ingleburn,Technical: Ardcoat Gloss Varnish,Technical: Ardcoat Gloss Varnish,Technical,2026-12-08,2026-12-15,2026-12-16,8,8,false,false
 ingleburn,Technical: Blood For The Blood God,Technical: Blood For The Blood God,Technical,2026-11-03,2026-11-11,2026-12-08,9,9,false,false
 ingleburn,Technical: Contrast Medium,Technical: Contrast Medium,Technical,2026-10-28,2026-11-11,2026-12-08,15,15,false,false
 ingleburn,Technical: Stormshield Satin Varnish,Technical: Stormshield Satin Varnish,Technical,2026-12-08,2026-12-16,,9,9,true,false

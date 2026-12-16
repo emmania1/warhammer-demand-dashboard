@@ -3011,7 +3011,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,beanie_games,GB,Base,Base: Abaddon Black,in_stock,7,false,,0,,,0
 2026-12-14,2026-12-13,beanie_games,GB,Base,Base: Abaddon Black,in_stock,7,false,,0,,,0
 2026-12-15,2026-12-14,beanie_games,GB,Base,Base: Abaddon Black,in_stock,7,false,,0,,,0
-2026-12-16,2026-12-15,beanie_games,GB,Base,Base: Abaddon Black,in_stock,7,false,,0,,,0
+2026-12-16,2026-12-15,beanie_games,GB,Base,Base: Abaddon Black,in_stock,6,false,,-1,,,1
 2026-10-13,,beanie_games,GB,Base,Base: Averland Sunset,in_stock,8,false,,,,,
 2026-10-14,2026-10-13,beanie_games,GB,Base,Base: Averland Sunset,in_stock,8,false,,0,,,0
 2026-10-15,2026-10-14,beanie_games,GB,Base,Base: Averland Sunset,in_stock,8,false,,0,,,0
@@ -3284,7 +3284,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,beanie_games,GB,Base,Base: Castellan Green,in_stock,3,false,,0,,,0
 2026-12-14,2026-12-13,beanie_games,GB,Base,Base: Castellan Green,in_stock,3,false,,0,,,0
 2026-12-15,2026-12-14,beanie_games,GB,Base,Base: Castellan Green,in_stock,3,false,,0,,,0
-2026-12-16,2026-12-15,beanie_games,GB,Base,Base: Castellan Green,in_stock,3,false,,0,,,0
+2026-12-16,2026-12-15,beanie_games,GB,Base,Base: Castellan Green,in_stock,2,false,,-1,,,1
 2026-10-13,,beanie_games,GB,Base,Base: Celestra Grey,in_stock,3,false,,,,,
 2026-10-14,2026-10-13,beanie_games,GB,Base,Base: Celestra Grey,in_stock,3,false,,0,,,0
 2026-10-15,2026-10-14,beanie_games,GB,Base,Base: Celestra Grey,in_stock,3,false,,0,,,0
@@ -3323,7 +3323,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,beanie_games,GB,Base,Base: Celestra Grey,in_stock,3,false,,0,,,0
 2026-12-14,2026-12-13,beanie_games,GB,Base,Base: Celestra Grey,in_stock,3,false,,0,,,0
 2026-12-15,2026-12-14,beanie_games,GB,Base,Base: Celestra Grey,in_stock,3,false,,0,,,0
-2026-12-16,2026-12-15,beanie_games,GB,Base,Base: Celestra Grey,in_stock,3,false,,0,,,0
+2026-12-16,2026-12-15,beanie_games,GB,Base,Base: Celestra Grey,in_stock,1,false,,-2,,,2
 2026-10-13,,beanie_games,GB,Base,Base: Corax White,in_stock,3,false,,,,,
 2026-10-14,2026-10-13,beanie_games,GB,Base,Base: Corax White,in_stock,3,false,,0,,,0
 2026-10-15,2026-10-14,beanie_games,GB,Base,Base: Corax White,in_stock,2,false,,-1,,,1
@@ -3401,7 +3401,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,beanie_games,GB,Base,Base: Corvus Black,in_stock,5,false,,0,,,0
 2026-12-14,2026-12-13,beanie_games,GB,Base,Base: Corvus Black,in_stock,5,false,,0,,,0
 2026-12-15,2026-12-14,beanie_games,GB,Base,Base: Corvus Black,in_stock,5,false,,0,,,0
-2026-12-16,2026-12-15,beanie_games,GB,Base,Base: Corvus Black,in_stock,5,false,,0,,,0
+2026-12-16,2026-12-15,beanie_games,GB,Base,Base: Corvus Black,in_stock,4,false,,-1,,,1
 2026-10-13,,beanie_games,GB,Base,Base: Daemonette Hide,in_stock,3,false,,,,,
 2026-10-14,2026-10-13,beanie_games,GB,Base,Base: Daemonette Hide,in_stock,3,false,,0,,,0
 2026-10-15,2026-10-14,beanie_games,GB,Base,Base: Daemonette Hide,in_stock,3,false,,0,,,0
@@ -3554,7 +3554,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,beanie_games,GB,Base,Base: Dryad Bark,in_stock,5,false,,0,,,0
 2026-12-14,2026-12-13,beanie_games,GB,Base,Base: Dryad Bark,in_stock,5,false,,0,,,0
 2026-12-15,2026-12-14,beanie_games,GB,Base,Base: Dryad Bark,in_stock,5,false,,0,,,0
-2026-12-16,2026-12-15,beanie_games,GB,Base,Base: Dryad Bark,in_stock,5,false,,0,,,0
+2026-12-16,2026-12-15,beanie_games,GB,Base,Base: Dryad Bark,in_stock,4,false,,-1,,,1
 2026-11-05,,beanie_games,GB,Base,Base: Gal Vorbak Red,in_stock,6,false,,,,,
 2026-11-06,2026-11-05,beanie_games,GB,Base,Base: Gal Vorbak Red,in_stock,6,false,,0,,,0
 2026-11-07,2026-11-06,beanie_games,GB,Base,Base: Gal Vorbak Red,in_stock,6,false,,0,,,0
@@ -4183,7 +4183,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,beanie_games,GB,Base,Base: Mournfang Brown,in_stock,7,false,,0,,,0
 2026-12-14,2026-12-13,beanie_games,GB,Base,Base: Mournfang Brown,in_stock,7,false,,0,,,0
 2026-12-15,2026-12-14,beanie_games,GB,Base,Base: Mournfang Brown,in_stock,7,false,,0,,,0
-2026-12-16,2026-12-15,beanie_games,GB,Base,Base: Mournfang Brown,in_stock,7,false,,0,,,0
+2026-12-16,2026-12-15,beanie_games,GB,Base,Base: Mournfang Brown,in_stock,5,false,,-2,,,2
 2026-10-13,,beanie_games,GB,Base,Base: Naggaroth Night,in_stock,8,false,,,,,
 2026-10-14,2026-10-13,beanie_games,GB,Base,Base: Naggaroth Night,in_stock,8,false,,0,,,0
 2026-10-15,2026-10-14,beanie_games,GB,Base,Base: Naggaroth Night,in_stock,8,false,,0,,,0
@@ -4261,7 +4261,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,beanie_games,GB,Base,Base: Night Lords Blue,in_stock,5,false,,0,,,0
 2026-12-14,2026-12-13,beanie_games,GB,Base,Base: Night Lords Blue,in_stock,5,false,,0,,,0
 2026-12-15,2026-12-14,beanie_games,GB,Base,Base: Night Lords Blue,in_stock,5,false,,0,,,0
-2026-12-16,2026-12-15,beanie_games,GB,Base,Base: Night Lords Blue,in_stock,5,false,,0,,,0
+2026-12-16,2026-12-15,beanie_games,GB,Base,Base: Night Lords Blue,in_stock,4,false,,-1,,,1
 2026-10-13,,beanie_games,GB,Base,Base: Nocturne Green,in_stock,8,false,,,,,
 2026-10-14,2026-10-13,beanie_games,GB,Base,Base: Nocturne Green,in_stock,8,false,,0,,,0
 2026-10-15,2026-10-14,beanie_games,GB,Base,Base: Nocturne Green,in_stock,8,false,,0,,,0
@@ -4407,7 +4407,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,beanie_games,GB,Base,Base: Rakarth Flesh,in_stock,8,false,,0,,,0
 2026-12-14,2026-12-13,beanie_games,GB,Base,Base: Rakarth Flesh,in_stock,8,false,,0,,,0
 2026-12-15,2026-12-14,beanie_games,GB,Base,Base: Rakarth Flesh,in_stock,8,false,,0,,,0
-2026-12-16,2026-12-15,beanie_games,GB,Base,Base: Rakarth Flesh,in_stock,8,false,,0,,,0
+2026-12-16,2026-12-15,beanie_games,GB,Base,Base: Rakarth Flesh,in_stock,7,false,,-1,,,1
 2026-10-13,,beanie_games,GB,Base,Base: Ratskin Flesh,in_stock,8,false,,,,,
 2026-10-14,2026-10-13,beanie_games,GB,Base,Base: Ratskin Flesh,in_stock,8,false,,0,,,0
 2026-10-15,2026-10-14,beanie_games,GB,Base,Base: Ratskin Flesh,in_stock,8,false,,0,,,0
@@ -4485,7 +4485,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,beanie_games,GB,Base,Base: Retributor Armour,in_stock,6,false,,0,,,0
 2026-12-14,2026-12-13,beanie_games,GB,Base,Base: Retributor Armour,in_stock,6,false,,0,,,0
 2026-12-15,2026-12-14,beanie_games,GB,Base,Base: Retributor Armour,in_stock,6,false,,0,,,0
-2026-12-16,2026-12-15,beanie_games,GB,Base,Base: Retributor Armour,in_stock,6,false,,0,,,0
+2026-12-16,2026-12-15,beanie_games,GB,Base,Base: Retributor Armour,in_stock,5,false,,-1,,,1
 2026-10-13,,beanie_games,GB,Base,Base: Rhinox Hide,in_stock,4,false,,,,,
 2026-10-14,2026-10-13,beanie_games,GB,Base,Base: Rhinox Hide,in_stock,4,false,,0,,,0
 2026-10-15,2026-10-14,beanie_games,GB,Base,Base: Rhinox Hide,in_stock,4,false,,0,,,0
@@ -4781,7 +4781,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,beanie_games,GB,Base,Base: Thondia Brown,in_stock,5,false,,0,,,0
 2026-12-14,2026-12-13,beanie_games,GB,Base,Base: Thondia Brown,in_stock,5,false,,0,,,0
 2026-12-15,2026-12-14,beanie_games,GB,Base,Base: Thondia Brown,in_stock,5,false,,0,,,0
-2026-12-16,2026-12-15,beanie_games,GB,Base,Base: Thondia Brown,in_stock,5,false,,0,,,0
+2026-12-16,2026-12-15,beanie_games,GB,Base,Base: Thondia Brown,in_stock,4,false,,-1,,,1
 2026-10-13,,beanie_games,GB,Base,Base: Thousand Sons Blue,in_stock,2,false,,,,,
 2026-10-14,2026-10-13,beanie_games,GB,Base,Base: Thousand Sons Blue,in_stock,2,false,,0,,,0
 2026-10-15,2026-10-14,beanie_games,GB,Base,Base: Thousand Sons Blue,in_stock,8,false,,6,,,0
@@ -4937,7 +4937,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,beanie_games,GB,Base,Base: Wraithbone,in_stock,2,false,,0,,,0
 2026-12-14,2026-12-13,beanie_games,GB,Base,Base: Wraithbone,in_stock,2,false,,0,,,0
 2026-12-15,2026-12-14,beanie_games,GB,Base,Base: Wraithbone,in_stock,2,false,,0,,,0
-2026-12-16,2026-12-15,beanie_games,GB,Base,Base: Wraithbone,in_stock,2,false,,0,,,0
+2026-12-16,2026-12-15,beanie_games,GB,Base,Base: Wraithbone,in_stock,1,false,,-1,,,1
 2026-10-13,,beanie_games,GB,Base,Base: XV-88,in_stock,3,false,,,,,
 2026-10-14,2026-10-13,beanie_games,GB,Base,Base: XV-88,in_stock,3,false,,0,,,0
 2026-10-15,2026-10-14,beanie_games,GB,Base,Base: XV-88,in_stock,3,false,,0,,,0
@@ -4976,7 +4976,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,beanie_games,GB,Base,Base: XV-88,in_stock,3,false,,0,,,0
 2026-12-14,2026-12-13,beanie_games,GB,Base,Base: XV-88,in_stock,3,false,,0,,,0
 2026-12-15,2026-12-14,beanie_games,GB,Base,Base: XV-88,in_stock,3,false,,0,,,0
-2026-12-16,2026-12-15,beanie_games,GB,Base,Base: XV-88,in_stock,3,false,,0,,,0
+2026-12-16,2026-12-15,beanie_games,GB,Base,Base: XV-88,in_stock,2,false,,-1,,,1
 2026-10-13,,beanie_games,GB,Base,Base: Zandri Dust,in_stock,6,false,,,,,
 2026-10-14,2026-10-13,beanie_games,GB,Base,Base: Zandri Dust,in_stock,6,false,,0,,,0
 2026-10-15,2026-10-14,beanie_games,GB,Base,Base: Zandri Dust,in_stock,6,false,,0,,,0
@@ -5421,7 +5421,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,beanie_games,GB,Layer,Layer: Brass Scorpion,in_stock,6,false,,0,,,0
 2026-12-14,2026-12-13,beanie_games,GB,Layer,Layer: Brass Scorpion,in_stock,6,false,,0,,,0
 2026-12-15,2026-12-14,beanie_games,GB,Layer,Layer: Brass Scorpion,in_stock,6,false,,0,,,0
-2026-12-16,2026-12-15,beanie_games,GB,Layer,Layer: Brass Scorpion,in_stock,6,false,,0,,,0
+2026-12-16,2026-12-15,beanie_games,GB,Layer,Layer: Brass Scorpion,in_stock,5,false,,-1,,,1
 2026-10-13,,beanie_games,GB,Layer,Layer: Cadian Fleshtone,in_stock,3,false,,,,,
 2026-10-14,2026-10-13,beanie_games,GB,Layer,Layer: Cadian Fleshtone,in_stock,3,false,,0,,,0
 2026-10-15,2026-10-14,beanie_games,GB,Layer,Layer: Cadian Fleshtone,in_stock,3,false,,0,,,0
@@ -5811,7 +5811,6 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,beanie_games,GB,Layer,Layer: Doombull Brown,in_stock,1,false,,0,,,0
 2026-12-14,2026-12-13,beanie_games,GB,Layer,Layer: Doombull Brown,in_stock,1,false,,0,,,0
 2026-12-15,2026-12-14,beanie_games,GB,Layer,Layer: Doombull Brown,in_stock,1,false,,0,,,0
-2026-12-16,2026-12-15,beanie_games,GB,Layer,Layer: Doombull Brown,in_stock,1,false,,0,,,0
 2026-10-13,,beanie_games,GB,Layer,Layer: Dorn Yellow,in_stock,4,false,,,,,
 2026-10-14,2026-10-13,beanie_games,GB,Layer,Layer: Dorn Yellow,in_stock,4,false,,0,,,0
 2026-10-15,2026-10-14,beanie_games,GB,Layer,Layer: Dorn Yellow,in_stock,4,false,,0,,,0
@@ -7045,7 +7044,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,beanie_games,GB,Layer,Layer: Screaming Skull,in_stock,7,false,,0,,,0
 2026-12-14,2026-12-13,beanie_games,GB,Layer,Layer: Screaming Skull,in_stock,7,false,,0,,,0
 2026-12-15,2026-12-14,beanie_games,GB,Layer,Layer: Screaming Skull,in_stock,7,false,,0,,,0
-2026-12-16,2026-12-15,beanie_games,GB,Layer,Layer: Screaming Skull,in_stock,7,false,,0,,,0
+2026-12-16,2026-12-15,beanie_games,GB,Layer,Layer: Screaming Skull,in_stock,6,false,,-1,,,1
 2026-10-13,,beanie_games,GB,Layer,Layer: Skavenblight Dinge,in_stock,4,false,,,,,
 2026-10-14,2026-10-13,beanie_games,GB,Layer,Layer: Skavenblight Dinge,in_stock,4,false,,0,,,0
 2026-10-15,2026-10-14,beanie_games,GB,Layer,Layer: Skavenblight Dinge,in_stock,4,false,,0,,,0
@@ -8170,7 +8169,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,beanie_games,GB,Layer,Layer: Word Bearers Red,in_stock,7,false,,0,,,0
 2026-12-14,2026-12-13,beanie_games,GB,Layer,Layer: Word Bearers Red,in_stock,7,false,,0,,,0
 2026-12-15,2026-12-14,beanie_games,GB,Layer,Layer: Word Bearers Red,in_stock,6,false,,-1,,,1
-2026-12-16,2026-12-15,beanie_games,GB,Layer,Layer: Word Bearers Red,in_stock,6,false,,0,,,0
+2026-12-16,2026-12-15,beanie_games,GB,Layer,Layer: Word Bearers Red,in_stock,5,false,,-1,,,1
 2026-12-11,,beanie_games,GB,Layer,Layer: Xereus Purple,in_stock,6,false,,,,,
 2026-12-12,2026-12-11,beanie_games,GB,Layer,Layer: Xereus Purple,in_stock,6,false,,0,,,0
 2026-12-13,2026-12-12,beanie_games,GB,Layer,Layer: Xereus Purple,in_stock,6,false,,0,,,0
@@ -8379,6 +8378,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-10-17,2026-10-16,element_games,GB,Base,Base: Barak-Nar Burgundy,in_stock,2,false,,-1,,,1
 2026-10-18,2026-10-17,element_games,GB,Base,Base: Barak-Nar Burgundy,in_stock,2,false,,0,,,0
 2026-10-19,2026-10-18,element_games,GB,Base,Base: Barak-Nar Burgundy,in_stock,1,false,,-1,,,1
+2026-12-16,2026-10-19,element_games,GB,Base,Base: Barak-Nar Burgundy,in_stock,10,true,,,,,
 2026-10-13,,element_games,GB,Base,Base: Bugman's Glow,in_stock,10,true,,,,,
 2026-10-14,2026-10-13,element_games,GB,Base,Base: Bugman's Glow,in_stock,10,true,,,,,
 2026-10-15,2026-10-14,element_games,GB,Base,Base: Bugman's Glow,in_stock,10,true,,,,,
@@ -8535,6 +8535,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-14,2026-12-13,element_games,GB,Base,Base: Castellan Green,in_stock,10,true,,,,,
 2026-12-15,2026-12-14,element_games,GB,Base,Base: Castellan Green,in_stock,10,true,,,,,
 2026-12-16,2026-12-15,element_games,GB,Base,Base: Castellan Green,in_stock,10,true,,,,,
+2026-12-16,,element_games,GB,Base,Base: Catachan Flesh,in_stock,10,true,,,,,
 2026-10-13,,element_games,GB,Base,Base: Celestra Grey,in_stock,10,true,,,,,
 2026-10-14,2026-10-13,element_games,GB,Base,Base: Celestra Grey,in_stock,10,true,,,,,
 2026-10-15,2026-10-14,element_games,GB,Base,Base: Celestra Grey,in_stock,10,true,,,,,
@@ -9839,7 +9840,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,element_games,GB,Base,Base: Thondia Brown,in_stock,7,false,,0,,,0
 2026-12-14,2026-12-13,element_games,GB,Base,Base: Thondia Brown,in_stock,7,false,,0,,,0
 2026-12-15,2026-12-14,element_games,GB,Base,Base: Thondia Brown,in_stock,7,false,,0,,,0
-2026-12-16,2026-12-15,element_games,GB,Base,Base: Thondia Brown,in_stock,7,false,,0,,,0
+2026-12-16,2026-12-15,element_games,GB,Base,Base: Thondia Brown,in_stock,6,false,,-1,,,1
 2026-10-13,,element_games,GB,Base,Base: Thousand Sons Blue,in_stock,10,true,,,,,
 2026-10-14,2026-10-13,element_games,GB,Base,Base: Thousand Sons Blue,in_stock,10,true,,,,,
 2026-10-15,2026-10-14,element_games,GB,Base,Base: Thousand Sons Blue,in_stock,10,true,,,,,
@@ -10178,6 +10179,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-11-09,2026-11-08,element_games,GB,Layer,Layer: Altdorf Guard Blue,in_stock,9,false,,,,,
 2026-11-10,2026-11-09,element_games,GB,Layer,Layer: Altdorf Guard Blue,in_stock,9,false,,0,,,0
 2026-11-11,2026-11-10,element_games,GB,Layer,Layer: Altdorf Guard Blue,in_stock,9,false,,0,,,0
+2026-12-16,2026-11-11,element_games,GB,Layer,Layer: Altdorf Guard Blue,in_stock,10,true,,,,,
 2026-10-13,,element_games,GB,Layer,Layer: Auric Armour Gold,in_stock,10,true,,,,,
 2026-10-14,2026-10-13,element_games,GB,Layer,Layer: Auric Armour Gold,in_stock,10,true,,,,,
 2026-10-15,2026-10-14,element_games,GB,Layer,Layer: Auric Armour Gold,in_stock,10,true,,,,,
@@ -10247,6 +10249,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-11-09,2026-11-08,element_games,GB,Layer,Layer: Baharroth Blue,in_stock,10,true,,,,,
 2026-11-10,2026-11-09,element_games,GB,Layer,Layer: Baharroth Blue,in_stock,10,true,,,,,
 2026-11-11,2026-11-10,element_games,GB,Layer,Layer: Baharroth Blue,in_stock,10,true,,,,,
+2026-12-16,2026-11-11,element_games,GB,Layer,Layer: Baharroth Blue,in_stock,10,true,,,,,
 2026-10-13,,element_games,GB,Layer,Layer: Baneblade Brown,in_stock,10,true,,,,,
 2026-10-14,2026-10-13,element_games,GB,Layer,Layer: Baneblade Brown,in_stock,10,true,,,,,
 2026-10-15,2026-10-14,element_games,GB,Layer,Layer: Baneblade Brown,in_stock,10,true,,,,,
@@ -10985,7 +10988,6 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,element_games,GB,Layer,Layer: Fire Dragon Bright,in_stock,2,false,,-2,,,2
 2026-12-14,2026-12-13,element_games,GB,Layer,Layer: Fire Dragon Bright,in_stock,2,false,,0,,,0
 2026-12-15,2026-12-14,element_games,GB,Layer,Layer: Fire Dragon Bright,in_stock,1,false,,-1,,,1
-2026-12-16,2026-12-15,element_games,GB,Layer,Layer: Fire Dragon Bright,in_stock,1,false,,0,,,0
 2026-10-13,,element_games,GB,Layer,Layer: Flash Gitz Yellow,in_stock,10,true,,,,,
 2026-10-14,2026-10-13,element_games,GB,Layer,Layer: Flash Gitz Yellow,in_stock,10,true,,,,,
 2026-10-15,2026-10-14,element_games,GB,Layer,Layer: Flash Gitz Yellow,in_stock,10,true,,,,,
@@ -11103,6 +11105,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-14,2026-12-13,element_games,GB,Layer,Layer: Fulgurite Copper,in_stock,10,true,,,,,
 2026-12-15,2026-12-14,element_games,GB,Layer,Layer: Fulgurite Copper,in_stock,10,true,,,,,
 2026-12-16,2026-12-15,element_games,GB,Layer,Layer: Fulgurite Copper,in_stock,10,true,,,,,
+2026-12-16,,element_games,GB,Layer,Layer: Gehenna's Gold,in_stock,10,true,,,,,
 2026-10-13,,element_games,GB,Layer,Layer: Genestealer Purple,in_stock,10,true,,,,,
 2026-10-14,2026-10-13,element_games,GB,Layer,Layer: Genestealer Purple,in_stock,10,true,,,,,
 2026-10-15,2026-10-14,element_games,GB,Layer,Layer: Genestealer Purple,in_stock,10,true,,,,,
@@ -11968,7 +11971,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,element_games,GB,Layer,Layer: Sotek Green,in_stock,6,false,,0,,,0
 2026-12-14,2026-12-13,element_games,GB,Layer,Layer: Sotek Green,in_stock,6,false,,0,,,0
 2026-12-15,2026-12-14,element_games,GB,Layer,Layer: Sotek Green,in_stock,6,false,,0,,,0
-2026-12-16,2026-12-15,element_games,GB,Layer,Layer: Sotek Green,in_stock,5,false,,-1,,,1
+2026-12-16,2026-12-15,element_games,GB,Layer,Layer: Sotek Green,in_stock,10,true,,,,,
 2026-10-13,,element_games,GB,Layer,Layer: Squig Orange,in_stock,10,true,,,,,
 2026-10-14,2026-10-13,element_games,GB,Layer,Layer: Squig Orange,in_stock,10,true,,,,,
 2026-10-15,2026-10-14,element_games,GB,Layer,Layer: Squig Orange,in_stock,10,true,,,,,
@@ -12007,7 +12010,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,element_games,GB,Layer,Layer: Squig Orange,in_stock,10,true,,,,,
 2026-12-14,2026-12-13,element_games,GB,Layer,Layer: Squig Orange,in_stock,10,true,,,,,
 2026-12-15,2026-12-14,element_games,GB,Layer,Layer: Squig Orange,in_stock,9,false,,,,,
-2026-12-16,2026-12-15,element_games,GB,Layer,Layer: Squig Orange,in_stock,9,false,,0,,,0
+2026-12-16,2026-12-15,element_games,GB,Layer,Layer: Squig Orange,in_stock,10,true,,,,,
 2026-10-13,,element_games,GB,Layer,Layer: Stormhost Silver,in_stock,10,true,,,,,
 2026-10-14,2026-10-13,element_games,GB,Layer,Layer: Stormhost Silver,in_stock,10,true,,,,,
 2026-10-15,2026-10-14,element_games,GB,Layer,Layer: Stormhost Silver,in_stock,10,true,,,,,
@@ -12154,7 +12157,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,element_games,GB,Layer,Layer: Sybarite Green,in_stock,7,false,,0,,,0
 2026-12-14,2026-12-13,element_games,GB,Layer,Layer: Sybarite Green,in_stock,7,false,,0,,,0
 2026-12-15,2026-12-14,element_games,GB,Layer,Layer: Sybarite Green,in_stock,7,false,,0,,,0
-2026-12-16,2026-12-15,element_games,GB,Layer,Layer: Sybarite Green,in_stock,4,false,,-3,,,3
+2026-12-16,2026-12-15,element_games,GB,Layer,Layer: Sybarite Green,in_stock,3,false,,-4,,,4
 2026-10-13,,element_games,GB,Layer,Layer: Sycorax Bronze,in_stock,9,false,,,,,
 2026-10-14,2026-10-13,element_games,GB,Layer,Layer: Sycorax Bronze,in_stock,9,false,,0,,,0
 2026-10-15,2026-10-14,element_games,GB,Layer,Layer: Sycorax Bronze,in_stock,9,false,,0,,,0
@@ -12193,7 +12196,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,element_games,GB,Layer,Layer: Sycorax Bronze,in_stock,10,true,,,,,
 2026-12-14,2026-12-13,element_games,GB,Layer,Layer: Sycorax Bronze,in_stock,10,true,,,,,
 2026-12-15,2026-12-14,element_games,GB,Layer,Layer: Sycorax Bronze,in_stock,9,false,,,,,
-2026-12-16,2026-12-15,element_games,GB,Layer,Layer: Sycorax Bronze,in_stock,8,false,,-1,,,1
+2026-12-16,2026-12-15,element_games,GB,Layer,Layer: Sycorax Bronze,in_stock,7,false,,-2,,,2
 2026-10-13,,element_games,GB,Layer,Layer: Tallarn Sand,in_stock,10,true,,,,,
 2026-10-14,2026-10-13,element_games,GB,Layer,Layer: Tallarn Sand,in_stock,10,true,,,,,
 2026-10-15,2026-10-14,element_games,GB,Layer,Layer: Tallarn Sand,in_stock,10,true,,,,,
@@ -12296,6 +12299,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-11-03,2026-11-02,element_games,GB,Layer,Layer: Teclis Blue,in_stock,3,false,,0,,,0
 2026-11-04,2026-11-03,element_games,GB,Layer,Layer: Teclis Blue,in_stock,2,false,,-1,,,1
 2026-12-16,2026-11-04,element_games,GB,Layer,Layer: Teclis Blue,in_stock,10,true,,,,,
+2026-12-16,,element_games,GB,Layer,Layer: Temple Guard Blue,in_stock,10,true,,,,,
 2026-10-13,,element_games,GB,Layer,Layer: Thunderhawk Blue,in_stock,10,true,,,,,
 2026-10-14,2026-10-13,element_games,GB,Layer,Layer: Thunderhawk Blue,in_stock,10,true,,,,,
 2026-10-15,2026-10-14,element_games,GB,Layer,Layer: Thunderhawk Blue,in_stock,10,true,,,,,
@@ -17235,7 +17239,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Base,Base: Abaddon Black,in_stock,21,false,,-1,,,1
 2026-12-14,2026-12-13,firestorm_games,GB,Base,Base: Abaddon Black,in_stock,21,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Base,Base: Abaddon Black,in_stock,16,false,,-5,,,5
-2026-12-16,2026-12-15,firestorm_games,GB,Base,Base: Abaddon Black,in_stock,16,false,,0,,,0
+2026-12-16,2026-12-15,firestorm_games,GB,Base,Base: Abaddon Black,in_stock,28,false,,12,,,0
 2026-10-13,,firestorm_games,GB,Base,Base: Averland Sunset,in_stock,16,false,,,,,
 2026-10-14,2026-10-13,firestorm_games,GB,Base,Base: Averland Sunset,in_stock,16,false,,0,,,0
 2026-10-15,2026-10-14,firestorm_games,GB,Base,Base: Averland Sunset,in_stock,16,false,,0,,,0
@@ -17469,7 +17473,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Base,Base: Caliban Green,in_stock,14,false,,0,,,0
 2026-12-14,2026-12-13,firestorm_games,GB,Base,Base: Caliban Green,in_stock,14,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Base,Base: Caliban Green,in_stock,14,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Base,Base: Caliban Green,in_stock,14,false,,0,,,0
+2026-12-16,2026-12-15,firestorm_games,GB,Base,Base: Caliban Green,in_stock,20,false,,6,,,0
 2026-10-13,,firestorm_games,GB,Base,Base: Castellan Green,in_stock,7,false,,,,,
 2026-10-14,2026-10-13,firestorm_games,GB,Base,Base: Castellan Green,in_stock,7,false,,0,,,0
 2026-10-15,2026-10-14,firestorm_games,GB,Base,Base: Castellan Green,in_stock,13,false,,6,,,0
@@ -17586,7 +17590,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Base,Base: Corax White,in_stock,13,false,,-1,,,1
 2026-12-14,2026-12-13,firestorm_games,GB,Base,Base: Corax White,in_stock,13,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Base,Base: Corax White,in_stock,11,false,,-2,,,2
-2026-12-16,2026-12-15,firestorm_games,GB,Base,Base: Corax White,in_stock,11,false,,0,,,0
+2026-12-16,2026-12-15,firestorm_games,GB,Base,Base: Corax White,in_stock,17,false,,6,,,0
 2026-10-13,,firestorm_games,GB,Base,Base: Corvus Black,in_stock,20,false,,,,,
 2026-10-14,2026-10-13,firestorm_games,GB,Base,Base: Corvus Black,in_stock,20,false,,0,,,0
 2026-10-15,2026-10-14,firestorm_games,GB,Base,Base: Corvus Black,in_stock,20,false,,0,,,0
@@ -17625,7 +17629,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Base,Base: Corvus Black,in_stock,15,false,,-1,,,1
 2026-12-14,2026-12-13,firestorm_games,GB,Base,Base: Corvus Black,in_stock,15,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Base,Base: Corvus Black,in_stock,14,false,,-1,,,1
-2026-12-16,2026-12-15,firestorm_games,GB,Base,Base: Corvus Black,in_stock,14,false,,0,,,0
+2026-12-16,2026-12-15,firestorm_games,GB,Base,Base: Corvus Black,in_stock,20,false,,6,,,0
 2026-10-13,,firestorm_games,GB,Base,Base: Daemonette Hide,in_stock,6,false,,,,,
 2026-10-14,2026-10-13,firestorm_games,GB,Base,Base: Daemonette Hide,in_stock,6,false,,0,,,0
 2026-10-15,2026-10-14,firestorm_games,GB,Base,Base: Daemonette Hide,in_stock,6,false,,0,,,0
@@ -17820,7 +17824,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Base,Base: Dryad Bark,in_stock,12,false,,-1,,,1
 2026-12-14,2026-12-13,firestorm_games,GB,Base,Base: Dryad Bark,in_stock,12,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Base,Base: Dryad Bark,in_stock,12,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Base,Base: Dryad Bark,in_stock,12,false,,0,,,0
+2026-12-16,2026-12-15,firestorm_games,GB,Base,Base: Dryad Bark,in_stock,18,false,,6,,,0
 2026-10-13,,firestorm_games,GB,Base,Base: Gal Vorbak Red,oos,0,false,,,,,
 2026-10-14,2026-10-13,firestorm_games,GB,Base,Base: Gal Vorbak Red,oos,0,false,,0,,,0
 2026-10-15,2026-10-14,firestorm_games,GB,Base,Base: Gal Vorbak Red,oos,0,false,,0,,,0
@@ -18015,7 +18019,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Base,Base: Ionrach Skin,in_stock,2,false,,0,,,0
 2026-12-14,2026-12-13,firestorm_games,GB,Base,Base: Ionrach Skin,in_stock,2,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Base,Base: Ionrach Skin,in_stock,2,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Base,Base: Ionrach Skin,in_stock,2,false,,0,,,0
+2026-12-16,2026-12-15,firestorm_games,GB,Base,Base: Ionrach Skin,in_stock,8,false,,6,,,0
 2026-10-13,,firestorm_games,GB,Base,Base: Iron Hands Steel,in_stock,13,false,,,,,
 2026-10-14,2026-10-13,firestorm_games,GB,Base,Base: Iron Hands Steel,in_stock,13,false,,0,,,0
 2026-10-15,2026-10-14,firestorm_games,GB,Base,Base: Iron Hands Steel,in_stock,19,false,,6,,,0
@@ -18054,7 +18058,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Base,Base: Iron Hands Steel,in_stock,15,false,,0,,,0
 2026-12-14,2026-12-13,firestorm_games,GB,Base,Base: Iron Hands Steel,in_stock,15,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Base,Base: Iron Hands Steel,in_stock,15,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Base,Base: Iron Hands Steel,in_stock,15,false,,0,,,0
+2026-12-16,2026-12-15,firestorm_games,GB,Base,Base: Iron Hands Steel,in_stock,14,false,,-1,,,1
 2026-10-13,,firestorm_games,GB,Base,Base: Iron Warriors,in_stock,15,false,,,,,
 2026-10-14,2026-10-13,firestorm_games,GB,Base,Base: Iron Warriors,in_stock,15,false,,0,,,0
 2026-10-15,2026-10-14,firestorm_games,GB,Base,Base: Iron Warriors,in_stock,15,false,,0,,,0
@@ -18210,7 +18214,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Base,Base: Khorne Red,in_stock,20,false,,0,,,0
 2026-12-14,2026-12-13,firestorm_games,GB,Base,Base: Khorne Red,in_stock,20,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Base,Base: Khorne Red,in_stock,19,false,,-1,,,1
-2026-12-16,2026-12-15,firestorm_games,GB,Base,Base: Khorne Red,in_stock,19,false,,0,,,0
+2026-12-16,2026-12-15,firestorm_games,GB,Base,Base: Khorne Red,in_stock,18,false,,-1,,,1
 2026-10-13,,firestorm_games,GB,Base,Base: Leadbelcher,in_stock,12,false,,,,,
 2026-10-14,2026-10-13,firestorm_games,GB,Base,Base: Leadbelcher,in_stock,11,false,,-1,,,1
 2026-10-15,2026-10-14,firestorm_games,GB,Base,Base: Leadbelcher,in_stock,17,false,,6,,,0
@@ -18249,7 +18253,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Base,Base: Leadbelcher,in_stock,13,false,,-2,,,2
 2026-12-14,2026-12-13,firestorm_games,GB,Base,Base: Leadbelcher,in_stock,13,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Base,Base: Leadbelcher,in_stock,14,false,,1,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Base,Base: Leadbelcher,in_stock,11,false,,-3,,,3
+2026-12-16,2026-12-15,firestorm_games,GB,Base,Base: Leadbelcher,in_stock,9,false,,-5,,,5
 2026-10-13,,firestorm_games,GB,Base,Base: Lupercal Green,in_stock,12,false,,,,,
 2026-10-14,2026-10-13,firestorm_games,GB,Base,Base: Lupercal Green,in_stock,12,false,,0,,,0
 2026-10-15,2026-10-14,firestorm_games,GB,Base,Base: Lupercal Green,in_stock,12,false,,0,,,0
@@ -18355,7 +18359,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Base,Base: Mechanicus Standard Grey,in_stock,14,false,,-3,,,3
 2026-12-14,2026-12-13,firestorm_games,GB,Base,Base: Mechanicus Standard Grey,in_stock,14,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Base,Base: Mechanicus Standard Grey,in_stock,14,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Base,Base: Mechanicus Standard Grey,in_stock,12,false,,-2,,,2
+2026-12-16,2026-12-15,firestorm_games,GB,Base,Base: Mechanicus Standard Grey,in_stock,18,false,,4,,,0
 2026-10-13,,firestorm_games,GB,Base,Base: Mephiston Red,in_stock,22,false,,,,,
 2026-10-14,2026-10-13,firestorm_games,GB,Base,Base: Mephiston Red,in_stock,21,false,,-1,,,1
 2026-10-15,2026-10-14,firestorm_games,GB,Base,Base: Mephiston Red,in_stock,20,false,,-1,,,1
@@ -18394,7 +18398,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Base,Base: Mephiston Red,in_stock,13,false,,-1,,,1
 2026-12-14,2026-12-13,firestorm_games,GB,Base,Base: Mephiston Red,in_stock,13,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Base,Base: Mephiston Red,in_stock,11,false,,-2,,,2
-2026-12-16,2026-12-15,firestorm_games,GB,Base,Base: Mephiston Red,in_stock,9,false,,-2,,,2
+2026-12-16,2026-12-15,firestorm_games,GB,Base,Base: Mephiston Red,in_stock,21,false,,10,,,0
 2026-10-13,,firestorm_games,GB,Base,Base: Morghast Bone,in_stock,4,false,,,,,
 2026-10-14,2026-10-13,firestorm_games,GB,Base,Base: Morghast Bone,in_stock,4,false,,0,,,0
 2026-10-15,2026-10-14,firestorm_games,GB,Base,Base: Morghast Bone,in_stock,4,false,,0,,,0
@@ -18628,7 +18632,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Base,Base: Orruk Flesh,in_stock,4,false,,0,,,0
 2026-12-14,2026-12-13,firestorm_games,GB,Base,Base: Orruk Flesh,in_stock,4,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Base,Base: Orruk Flesh,in_stock,4,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Base,Base: Orruk Flesh,in_stock,4,false,,0,,,0
+2026-12-16,2026-12-15,firestorm_games,GB,Base,Base: Orruk Flesh,in_stock,10,false,,6,,,0
 2026-10-13,,firestorm_games,GB,Base,Base: Phoenician Purple,in_stock,6,false,,,,,
 2026-10-14,2026-10-13,firestorm_games,GB,Base,Base: Phoenician Purple,in_stock,6,false,,0,,,0
 2026-10-15,2026-10-14,firestorm_games,GB,Base,Base: Phoenician Purple,in_stock,5,false,,-1,,,1
@@ -18784,7 +18788,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Base,Base: Retributor Armour,in_stock,17,false,,-1,,,1
 2026-12-14,2026-12-13,firestorm_games,GB,Base,Base: Retributor Armour,in_stock,17,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Base,Base: Retributor Armour,in_stock,17,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Base,Base: Retributor Armour,in_stock,16,false,,-1,,,1
+2026-12-16,2026-12-15,firestorm_games,GB,Base,Base: Retributor Armour,in_stock,14,false,,-3,,,3
 2026-10-13,,firestorm_games,GB,Base,Base: Rhinox Hide,in_stock,20,false,,,,,
 2026-10-14,2026-10-13,firestorm_games,GB,Base,Base: Rhinox Hide,in_stock,20,false,,0,,,0
 2026-10-15,2026-10-14,firestorm_games,GB,Base,Base: Rhinox Hide,in_stock,19,false,,-1,,,1
@@ -18823,7 +18827,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Base,Base: Rhinox Hide,in_stock,13,false,,-1,,,1
 2026-12-14,2026-12-13,firestorm_games,GB,Base,Base: Rhinox Hide,in_stock,13,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Base,Base: Rhinox Hide,in_stock,9,false,,-4,,,4
-2026-12-16,2026-12-15,firestorm_games,GB,Base,Base: Rhinox Hide,in_stock,9,false,,0,,,0
+2026-12-16,2026-12-15,firestorm_games,GB,Base,Base: Rhinox Hide,in_stock,15,false,,6,,,0
 2026-10-13,,firestorm_games,GB,Base,Base: Runelord Brass,in_stock,16,false,,,,,
 2026-10-14,2026-10-13,firestorm_games,GB,Base,Base: Runelord Brass,in_stock,16,false,,0,,,0
 2026-10-15,2026-10-14,firestorm_games,GB,Base,Base: Runelord Brass,in_stock,15,false,,-1,,,1
@@ -18862,7 +18866,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Base,Base: Runelord Brass,in_stock,10,false,,-1,,,1
 2026-12-14,2026-12-13,firestorm_games,GB,Base,Base: Runelord Brass,in_stock,10,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Base,Base: Runelord Brass,in_stock,10,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Base,Base: Runelord Brass,in_stock,9,false,,-1,,,1
+2026-12-16,2026-12-15,firestorm_games,GB,Base,Base: Runelord Brass,in_stock,21,false,,11,,,0
 2026-10-13,,firestorm_games,GB,Base,Base: Screamer Pink,in_stock,13,false,,,,,
 2026-10-14,2026-10-13,firestorm_games,GB,Base,Base: Screamer Pink,in_stock,13,false,,0,,,0
 2026-10-15,2026-10-14,firestorm_games,GB,Base,Base: Screamer Pink,in_stock,18,false,,5,,,0
@@ -19252,7 +19256,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Base,Base: Wraithbone,in_stock,16,false,,0,,,0
 2026-12-14,2026-12-13,firestorm_games,GB,Base,Base: Wraithbone,in_stock,16,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Base,Base: Wraithbone,in_stock,15,false,,-1,,,1
-2026-12-16,2026-12-15,firestorm_games,GB,Base,Base: Wraithbone,in_stock,15,false,,0,,,0
+2026-12-16,2026-12-15,firestorm_games,GB,Base,Base: Wraithbone,in_stock,14,false,,-1,,,1
 2026-10-13,,firestorm_games,GB,Base,Base: XV-88,in_stock,13,false,,,,,
 2026-10-14,2026-10-13,firestorm_games,GB,Base,Base: XV-88,in_stock,13,false,,0,,,0
 2026-10-15,2026-10-14,firestorm_games,GB,Base,Base: XV-88,in_stock,13,false,,0,,,0
@@ -19408,7 +19412,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Layer,Layer: Ahriman Blue,in_stock,20,false,,0,,,0
 2026-12-14,2026-12-13,firestorm_games,GB,Layer,Layer: Ahriman Blue,in_stock,20,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Layer,Layer: Ahriman Blue,in_stock,20,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Ahriman Blue,in_stock,20,false,,0,,,0
+2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Ahriman Blue,in_stock,6,false,,-14,,,14
 2026-10-13,,firestorm_games,GB,Layer,Layer: Alaitoc Blue,in_stock,8,false,,,,,
 2026-10-14,2026-10-13,firestorm_games,GB,Layer,Layer: Alaitoc Blue,in_stock,8,false,,0,,,0
 2026-10-15,2026-10-14,firestorm_games,GB,Layer,Layer: Alaitoc Blue,in_stock,8,false,,0,,,0
@@ -19642,7 +19646,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Layer,Layer: Baneblade Brown,in_stock,34,false,,0,,,0
 2026-12-14,2026-12-13,firestorm_games,GB,Layer,Layer: Baneblade Brown,in_stock,34,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Layer,Layer: Baneblade Brown,in_stock,33,false,,-1,,,1
-2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Baneblade Brown,in_stock,32,false,,-1,,,1
+2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Baneblade Brown,in_stock,18,false,,-15,,,15
 2026-10-13,,firestorm_games,GB,Layer,Layer: Bestigor Flesh,in_stock,10,false,,,,,
 2026-10-14,2026-10-13,firestorm_games,GB,Layer,Layer: Bestigor Flesh,in_stock,10,false,,0,,,0
 2026-10-15,2026-10-14,firestorm_games,GB,Layer,Layer: Bestigor Flesh,in_stock,10,false,,0,,,0
@@ -19711,7 +19715,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Layer,Layer: Bloodreaver Flesh,in_stock,4,false,,0,,,0
 2026-12-14,2026-12-13,firestorm_games,GB,Layer,Layer: Bloodreaver Flesh,in_stock,4,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Layer,Layer: Bloodreaver Flesh,in_stock,4,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Bloodreaver Flesh,in_stock,4,false,,0,,,0
+2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Bloodreaver Flesh,in_stock,16,false,,12,,,0
 2026-10-13,,firestorm_games,GB,Layer,Layer: Blue Horror,in_stock,3,false,,,,,
 2026-10-14,2026-10-13,firestorm_games,GB,Layer,Layer: Blue Horror,in_stock,3,false,,0,,,0
 2026-10-15,2026-10-14,firestorm_games,GB,Layer,Layer: Blue Horror,in_stock,3,false,,0,,,0
@@ -19750,7 +19754,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Layer,Layer: Blue Horror,in_stock,3,false,,0,,,0
 2026-12-14,2026-12-13,firestorm_games,GB,Layer,Layer: Blue Horror,in_stock,3,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Layer,Layer: Blue Horror,in_stock,3,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Blue Horror,in_stock,3,false,,0,,,0
+2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Blue Horror,in_stock,15,false,,12,,,0
 2026-10-13,,firestorm_games,GB,Layer,Layer: Brass Scorpion,in_stock,4,false,,,,,
 2026-10-14,2026-10-13,firestorm_games,GB,Layer,Layer: Brass Scorpion,in_stock,4,false,,0,,,0
 2026-10-15,2026-10-14,firestorm_games,GB,Layer,Layer: Brass Scorpion,in_stock,4,false,,0,,,0
@@ -19906,7 +19910,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Layer,Layer: Canoptek Alloy,in_stock,7,false,,-1,,,1
 2026-12-14,2026-12-13,firestorm_games,GB,Layer,Layer: Canoptek Alloy,in_stock,7,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Layer,Layer: Canoptek Alloy,in_stock,7,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Canoptek Alloy,in_stock,7,false,,0,,,0
+2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Canoptek Alloy,in_stock,13,false,,6,,,0
 2026-10-13,,firestorm_games,GB,Layer,Layer: Castellax Bronze,in_stock,10,false,,,,,
 2026-10-14,2026-10-13,firestorm_games,GB,Layer,Layer: Castellax Bronze,in_stock,10,false,,0,,,0
 2026-10-15,2026-10-14,firestorm_games,GB,Layer,Layer: Castellax Bronze,in_stock,10,false,,0,,,0
@@ -20101,7 +20105,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Layer,Layer: Dechala Lilac,in_stock,11,false,,0,,,0
 2026-12-14,2026-12-13,firestorm_games,GB,Layer,Layer: Dechala Lilac,in_stock,11,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Layer,Layer: Dechala Lilac,in_stock,11,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Dechala Lilac,in_stock,11,false,,0,,,0
+2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Dechala Lilac,in_stock,12,false,,1,,,0
 2026-10-13,,firestorm_games,GB,Layer,Layer: Deepkin Flesh,in_stock,6,false,,,,,
 2026-10-14,2026-10-13,firestorm_games,GB,Layer,Layer: Deepkin Flesh,in_stock,6,false,,0,,,0
 2026-10-15,2026-10-14,firestorm_games,GB,Layer,Layer: Deepkin Flesh,in_stock,6,false,,0,,,0
@@ -20140,7 +20144,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Layer,Layer: Deepkin Flesh,in_stock,2,false,,0,,,0
 2026-12-14,2026-12-13,firestorm_games,GB,Layer,Layer: Deepkin Flesh,in_stock,2,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Layer,Layer: Deepkin Flesh,in_stock,2,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Deepkin Flesh,in_stock,2,false,,0,,,0
+2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Deepkin Flesh,in_stock,8,false,,6,,,0
 2026-10-13,,firestorm_games,GB,Layer,Layer: Doombull Brown,in_stock,12,false,,,,,
 2026-10-14,2026-10-13,firestorm_games,GB,Layer,Layer: Doombull Brown,in_stock,12,false,,0,,,0
 2026-10-15,2026-10-14,firestorm_games,GB,Layer,Layer: Doombull Brown,in_stock,10,false,,-2,,,2
@@ -20257,7 +20261,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Layer,Layer: Elysian Green,in_stock,14,false,,0,,,0
 2026-12-14,2026-12-13,firestorm_games,GB,Layer,Layer: Elysian Green,in_stock,14,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Layer,Layer: Elysian Green,in_stock,14,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Elysian Green,in_stock,14,false,,0,,,0
+2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Elysian Green,in_stock,12,false,,-2,,,2
 2026-10-13,,firestorm_games,GB,Layer,Layer: Emperor's Children,oos,0,false,,,,,
 2026-10-14,2026-10-13,firestorm_games,GB,Layer,Layer: Emperor's Children,oos,0,false,,0,,,0
 2026-10-15,2026-10-14,firestorm_games,GB,Layer,Layer: Emperor's Children,oos,0,false,,0,,,0
@@ -20374,7 +20378,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Layer,Layer: Evil Sunz Scarlet,in_stock,14,false,,0,,,0
 2026-12-14,2026-12-13,firestorm_games,GB,Layer,Layer: Evil Sunz Scarlet,in_stock,14,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Layer,Layer: Evil Sunz Scarlet,in_stock,14,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Evil Sunz Scarlet,in_stock,12,false,,-2,,,2
+2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Evil Sunz Scarlet,in_stock,18,false,,4,,,0
 2026-10-13,,firestorm_games,GB,Layer,Layer: Fenrisian Grey,in_stock,13,false,,,,,
 2026-10-14,2026-10-13,firestorm_games,GB,Layer,Layer: Fenrisian Grey,in_stock,13,false,,0,,,0
 2026-10-15,2026-10-14,firestorm_games,GB,Layer,Layer: Fenrisian Grey,in_stock,19,false,,6,,,0
@@ -20530,7 +20534,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Layer,Layer: Flayed One Flesh,in_stock,7,false,,0,,,0
 2026-12-14,2026-12-13,firestorm_games,GB,Layer,Layer: Flayed One Flesh,in_stock,7,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Layer,Layer: Flayed One Flesh,in_stock,7,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Flayed One Flesh,in_stock,7,false,,0,,,0
+2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Flayed One Flesh,in_stock,13,false,,6,,,0
 2026-10-13,,firestorm_games,GB,Layer,Layer: Fulgrim Pink,oos,0,false,,,,,
 2026-10-14,2026-10-13,firestorm_games,GB,Layer,Layer: Fulgrim Pink,oos,0,false,,0,,,0
 2026-10-15,2026-10-14,firestorm_games,GB,Layer,Layer: Fulgrim Pink,oos,0,false,,0,,,0
@@ -20569,7 +20573,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Layer,Layer: Fulgrim Pink,oos,0,false,,0,,,0
 2026-12-14,2026-12-13,firestorm_games,GB,Layer,Layer: Fulgrim Pink,oos,0,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Layer,Layer: Fulgrim Pink,oos,0,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Fulgrim Pink,oos,0,false,,0,,,0
+2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Fulgrim Pink,in_stock,6,false,,6,,,0
 2026-10-13,,firestorm_games,GB,Layer,Layer: Fulgurite Copper,in_stock,6,false,,,,,
 2026-10-14,2026-10-13,firestorm_games,GB,Layer,Layer: Fulgurite Copper,in_stock,6,false,,0,,,0
 2026-10-15,2026-10-14,firestorm_games,GB,Layer,Layer: Fulgurite Copper,in_stock,6,false,,0,,,0
@@ -20725,7 +20729,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Layer,Layer: Gorthor Brown,oos,0,false,,0,,,0
 2026-12-14,2026-12-13,firestorm_games,GB,Layer,Layer: Gorthor Brown,oos,0,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Layer,Layer: Gorthor Brown,oos,0,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Gorthor Brown,oos,0,false,,0,,,0
+2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Gorthor Brown,in_stock,12,false,,12,,,0
 2026-10-13,,firestorm_games,GB,Layer,Layer: Hashut Copper,in_stock,7,false,,,,,
 2026-10-14,2026-10-13,firestorm_games,GB,Layer,Layer: Hashut Copper,in_stock,7,false,,0,,,0
 2026-10-15,2026-10-14,firestorm_games,GB,Layer,Layer: Hashut Copper,in_stock,7,false,,0,,,0
@@ -20803,7 +20807,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Layer,Layer: Hoeth Blue,in_stock,5,false,,0,,,0
 2026-12-14,2026-12-13,firestorm_games,GB,Layer,Layer: Hoeth Blue,in_stock,5,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Layer,Layer: Hoeth Blue,in_stock,5,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Hoeth Blue,in_stock,5,false,,0,,,0
+2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Hoeth Blue,in_stock,12,false,,7,,,0
 2026-10-13,,firestorm_games,GB,Layer,Layer: Ironbreaker,in_stock,10,false,,,,,
 2026-10-14,2026-10-13,firestorm_games,GB,Layer,Layer: Ironbreaker,in_stock,10,false,,0,,,0
 2026-10-15,2026-10-14,firestorm_games,GB,Layer,Layer: Ironbreaker,in_stock,16,false,,6,,,0
@@ -20959,7 +20963,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Layer,Layer: Karak Stone,oos,0,false,,0,,,0
 2026-12-14,2026-12-13,firestorm_games,GB,Layer,Layer: Karak Stone,oos,0,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Layer,Layer: Karak Stone,oos,0,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Karak Stone,oos,0,false,,0,,,0
+2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Karak Stone,in_stock,18,false,,18,,,0
 2026-10-13,,firestorm_games,GB,Layer,Layer: Kislev Flesh,in_stock,16,false,,,,,
 2026-10-14,2026-10-13,firestorm_games,GB,Layer,Layer: Kislev Flesh,in_stock,16,false,,0,,,0
 2026-10-15,2026-10-14,firestorm_games,GB,Layer,Layer: Kislev Flesh,in_stock,16,false,,0,,,0
@@ -20998,7 +21002,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Layer,Layer: Kislev Flesh,in_stock,20,false,,0,,,0
 2026-12-14,2026-12-13,firestorm_games,GB,Layer,Layer: Kislev Flesh,in_stock,20,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Layer,Layer: Kislev Flesh,in_stock,20,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Kislev Flesh,in_stock,20,false,,0,,,0
+2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Kislev Flesh,in_stock,19,false,,-1,,,1
 2026-10-13,,firestorm_games,GB,Layer,Layer: Knight-Questor Flesh,in_stock,7,false,,,,,
 2026-10-14,2026-10-13,firestorm_games,GB,Layer,Layer: Knight-Questor Flesh,in_stock,7,false,,0,,,0
 2026-10-15,2026-10-14,firestorm_games,GB,Layer,Layer: Knight-Questor Flesh,in_stock,13,false,,6,,,0
@@ -21115,7 +21119,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Layer,Layer: Liberator Gold,in_stock,15,false,,-1,,,1
 2026-12-14,2026-12-13,firestorm_games,GB,Layer,Layer: Liberator Gold,in_stock,15,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Layer,Layer: Liberator Gold,in_stock,15,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Liberator Gold,in_stock,14,false,,-1,,,1
+2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Liberator Gold,in_stock,20,false,,5,,,0
 2026-10-13,,firestorm_games,GB,Layer,Layer: Loren Forest,in_stock,8,false,,,,,
 2026-10-14,2026-10-13,firestorm_games,GB,Layer,Layer: Loren Forest,in_stock,8,false,,0,,,0
 2026-10-15,2026-10-14,firestorm_games,GB,Layer,Layer: Loren Forest,in_stock,8,false,,0,,,0
@@ -21193,7 +21197,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Layer,Layer: Lothern Blue,in_stock,7,false,,0,,,0
 2026-12-14,2026-12-13,firestorm_games,GB,Layer,Layer: Lothern Blue,in_stock,7,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Layer,Layer: Lothern Blue,in_stock,7,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Lothern Blue,in_stock,7,false,,0,,,0
+2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Lothern Blue,in_stock,12,false,,5,,,0
 2026-10-13,,firestorm_games,GB,Layer,Layer: Lugganath Orange,in_stock,13,false,,,,,
 2026-10-14,2026-10-13,firestorm_games,GB,Layer,Layer: Lugganath Orange,in_stock,13,false,,0,,,0
 2026-10-15,2026-10-14,firestorm_games,GB,Layer,Layer: Lugganath Orange,in_stock,13,false,,0,,,0
@@ -21271,7 +21275,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Layer,Layer: Moot Green,in_stock,14,false,,0,,,0
 2026-12-14,2026-12-13,firestorm_games,GB,Layer,Layer: Moot Green,in_stock,14,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Layer,Layer: Moot Green,in_stock,14,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Moot Green,in_stock,13,false,,-1,,,1
+2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Moot Green,in_stock,19,false,,5,,,0
 2026-10-13,,firestorm_games,GB,Layer,Layer: Nurgling Green,in_stock,2,false,,,,,
 2026-10-14,2026-10-13,firestorm_games,GB,Layer,Layer: Nurgling Green,in_stock,2,false,,0,,,0
 2026-10-15,2026-10-14,firestorm_games,GB,Layer,Layer: Nurgling Green,in_stock,2,false,,0,,,0
@@ -21349,7 +21353,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Layer,Layer: Ogryn Camo,oos,0,false,,0,,,0
 2026-12-14,2026-12-13,firestorm_games,GB,Layer,Layer: Ogryn Camo,oos,0,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Layer,Layer: Ogryn Camo,oos,0,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Ogryn Camo,oos,0,false,,0,,,0
+2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Ogryn Camo,in_stock,12,false,,12,,,0
 2026-10-13,,firestorm_games,GB,Layer,Layer: Pallid Wych Flesh,in_stock,14,false,,,,,
 2026-10-14,2026-10-13,firestorm_games,GB,Layer,Layer: Pallid Wych Flesh,in_stock,14,false,,0,,,0
 2026-10-15,2026-10-14,firestorm_games,GB,Layer,Layer: Pallid Wych Flesh,in_stock,14,false,,0,,,0
@@ -21466,7 +21470,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Layer,Layer: Pink Horror,in_stock,30,false,,0,,,0
 2026-12-14,2026-12-13,firestorm_games,GB,Layer,Layer: Pink Horror,in_stock,30,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Layer,Layer: Pink Horror,in_stock,30,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Pink Horror,in_stock,30,false,,0,,,0
+2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Pink Horror,in_stock,18,false,,-12,,,12
 2026-10-13,,firestorm_games,GB,Layer,Layer: Runefang Steel,in_stock,17,false,,,,,
 2026-10-14,2026-10-13,firestorm_games,GB,Layer,Layer: Runefang Steel,in_stock,17,false,,0,,,0
 2026-10-15,2026-10-14,firestorm_games,GB,Layer,Layer: Runefang Steel,in_stock,16,false,,-1,,,1
@@ -21622,7 +21626,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Layer,Layer: Skarsnik Green,oos,0,false,,0,,,0
 2026-12-14,2026-12-13,firestorm_games,GB,Layer,Layer: Skarsnik Green,oos,0,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Layer,Layer: Skarsnik Green,oos,0,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Skarsnik Green,oos,0,false,,0,,,0
+2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Skarsnik Green,in_stock,12,false,,12,,,0
 2026-10-13,,firestorm_games,GB,Layer,Layer: Skavenblight Dinge,in_stock,9,false,,,,,
 2026-10-14,2026-10-13,firestorm_games,GB,Layer,Layer: Skavenblight Dinge,in_stock,9,false,,0,,,0
 2026-10-15,2026-10-14,firestorm_games,GB,Layer,Layer: Skavenblight Dinge,in_stock,9,false,,0,,,0
@@ -21661,7 +21665,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Layer,Layer: Skavenblight Dinge,in_stock,1,false,,0,,,0
 2026-12-14,2026-12-13,firestorm_games,GB,Layer,Layer: Skavenblight Dinge,in_stock,1,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Layer,Layer: Skavenblight Dinge,in_stock,1,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Skavenblight Dinge,in_stock,1,false,,0,,,0
+2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Skavenblight Dinge,in_stock,13,false,,12,,,0
 2026-10-13,,firestorm_games,GB,Layer,Layer: Skrag Brown,in_stock,6,false,,,,,
 2026-10-14,2026-10-13,firestorm_games,GB,Layer,Layer: Skrag Brown,in_stock,6,false,,0,,,0
 2026-10-15,2026-10-14,firestorm_games,GB,Layer,Layer: Skrag Brown,in_stock,4,false,,-2,,,2
@@ -21700,7 +21704,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Layer,Layer: Skrag Brown,oos,0,false,,0,,,0
 2026-12-14,2026-12-13,firestorm_games,GB,Layer,Layer: Skrag Brown,oos,0,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Layer,Layer: Skrag Brown,oos,0,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Skrag Brown,oos,0,false,,0,,,0
+2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Skrag Brown,in_stock,6,false,,6,,,0
 2026-10-13,,firestorm_games,GB,Layer,Layer: Skullcrusher Brass,in_stock,6,false,,,,,
 2026-10-14,2026-10-13,firestorm_games,GB,Layer,Layer: Skullcrusher Brass,in_stock,6,false,,0,,,0
 2026-10-15,2026-10-14,firestorm_games,GB,Layer,Layer: Skullcrusher Brass,in_stock,6,false,,0,,,0
@@ -22090,7 +22094,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Layer,Layer: Sycorax Bronze,in_stock,5,false,,0,,,0
 2026-12-14,2026-12-13,firestorm_games,GB,Layer,Layer: Sycorax Bronze,in_stock,5,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Layer,Layer: Sycorax Bronze,in_stock,5,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Sycorax Bronze,in_stock,5,false,,0,,,0
+2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Sycorax Bronze,in_stock,11,false,,6,,,0
 2026-10-13,,firestorm_games,GB,Layer,Layer: Tallarn Sand,in_stock,13,false,,,,,
 2026-10-14,2026-10-13,firestorm_games,GB,Layer,Layer: Tallarn Sand,in_stock,13,false,,0,,,0
 2026-10-15,2026-10-14,firestorm_games,GB,Layer,Layer: Tallarn Sand,in_stock,13,false,,0,,,0
@@ -22168,7 +22172,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Layer,Layer: Tau Light Ochre,in_stock,4,false,,0,,,0
 2026-12-14,2026-12-13,firestorm_games,GB,Layer,Layer: Tau Light Ochre,in_stock,4,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Layer,Layer: Tau Light Ochre,in_stock,4,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Tau Light Ochre,in_stock,4,false,,0,,,0
+2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Tau Light Ochre,in_stock,10,false,,6,,,0
 2026-10-13,,firestorm_games,GB,Layer,Layer: Teclis Blue,in_stock,15,false,,,,,
 2026-10-14,2026-10-13,firestorm_games,GB,Layer,Layer: Teclis Blue,in_stock,15,false,,0,,,0
 2026-10-15,2026-10-14,firestorm_games,GB,Layer,Layer: Teclis Blue,in_stock,1,false,,-14,,,14
@@ -22285,7 +22289,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Layer,Layer: Thunderhawk Blue,in_stock,19,false,,0,,,0
 2026-12-14,2026-12-13,firestorm_games,GB,Layer,Layer: Thunderhawk Blue,in_stock,19,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Layer,Layer: Thunderhawk Blue,in_stock,18,false,,-1,,,1
-2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Thunderhawk Blue,in_stock,18,false,,0,,,0
+2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Thunderhawk Blue,in_stock,17,false,,-1,,,1
 2026-10-13,,firestorm_games,GB,Layer,Layer: Troll Slayer Orange,in_stock,19,false,,,,,
 2026-10-14,2026-10-13,firestorm_games,GB,Layer,Layer: Troll Slayer Orange,in_stock,19,false,,0,,,0
 2026-10-15,2026-10-14,firestorm_games,GB,Layer,Layer: Troll Slayer Orange,in_stock,18,false,,-1,,,1
@@ -22558,7 +22562,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Layer,Layer: Warboss Green,in_stock,1,false,,0,,,0
 2026-12-14,2026-12-13,firestorm_games,GB,Layer,Layer: Warboss Green,in_stock,1,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Layer,Layer: Warboss Green,in_stock,1,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Warboss Green,in_stock,1,false,,0,,,0
+2026-12-16,2026-12-15,firestorm_games,GB,Layer,Layer: Warboss Green,in_stock,13,false,,12,,,0
 2026-10-13,,firestorm_games,GB,Layer,Layer: Warpfiend Grey,in_stock,5,false,,,,,
 2026-10-14,2026-10-13,firestorm_games,GB,Layer,Layer: Warpfiend Grey,in_stock,5,false,,0,,,0
 2026-10-15,2026-10-14,firestorm_games,GB,Layer,Layer: Warpfiend Grey,in_stock,5,false,,0,,,0
@@ -23049,7 +23053,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Tone Pro,Tone Pro: Blackstone Void 3,in_stock,13,false,,-1,,,1
 2026-12-14,2026-12-13,firestorm_games,GB,Tone Pro,Tone Pro: Blackstone Void 3,in_stock,13,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Tone Pro,Tone Pro: Blackstone Void 3,in_stock,13,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Tone Pro,Tone Pro: Blackstone Void 3,in_stock,12,false,,-1,,,1
+2026-12-16,2026-12-15,firestorm_games,GB,Tone Pro,Tone Pro: Blackstone Void 3,in_stock,23,false,,10,,,0
 2026-10-24,,firestorm_games,GB,Tone Pro,Tone Pro: Blackstone Void 4,in_stock,12,false,,,,,
 2026-10-25,2026-10-24,firestorm_games,GB,Tone Pro,Tone Pro: Blackstone Void 4,in_stock,11,false,,-1,,,1
 2026-10-26,2026-10-25,firestorm_games,GB,Tone Pro,Tone Pro: Blackstone Void 4,in_stock,11,false,,0,,,0
@@ -23111,7 +23115,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Tone Pro,Tone Pro: Blackstone Void 5,in_stock,17,false,,-2,,,2
 2026-12-14,2026-12-13,firestorm_games,GB,Tone Pro,Tone Pro: Blackstone Void 5,in_stock,17,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Tone Pro,Tone Pro: Blackstone Void 5,in_stock,16,false,,-1,,,1
-2026-12-16,2026-12-15,firestorm_games,GB,Tone Pro,Tone Pro: Blackstone Void 5,in_stock,12,false,,-4,,,4
+2026-12-16,2026-12-15,firestorm_games,GB,Tone Pro,Tone Pro: Blackstone Void 5,in_stock,11,false,,-5,,,5
 2026-10-24,,firestorm_games,GB,Tone Pro,Tone Pro: Bloodtoof Red 1,in_stock,10,false,,,,,
 2026-10-25,2026-10-24,firestorm_games,GB,Tone Pro,Tone Pro: Bloodtoof Red 1,in_stock,10,false,,0,,,0
 2026-10-26,2026-10-25,firestorm_games,GB,Tone Pro,Tone Pro: Bloodtoof Red 1,in_stock,9,false,,-1,,,1
@@ -23811,7 +23815,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Tone Pro,Tone Pro: Celestine Skin 5,in_stock,7,false,,0,,,0
 2026-12-14,2026-12-13,firestorm_games,GB,Tone Pro,Tone Pro: Celestine Skin 5,in_stock,7,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Tone Pro,Tone Pro: Celestine Skin 5,in_stock,7,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Tone Pro,Tone Pro: Celestine Skin 5,in_stock,7,false,,0,,,0
+2026-12-16,2026-12-15,firestorm_games,GB,Tone Pro,Tone Pro: Celestine Skin 5,in_stock,19,false,,12,,,0
 2026-10-24,,firestorm_games,GB,Tone Pro,Tone Pro: Chotec Orange 1,in_stock,14,false,,,,,
 2026-10-25,2026-10-24,firestorm_games,GB,Tone Pro,Tone Pro: Chotec Orange 1,in_stock,14,false,,0,,,0
 2026-10-26,2026-10-25,firestorm_games,GB,Tone Pro,Tone Pro: Chotec Orange 1,in_stock,14,false,,0,,,0
@@ -24763,7 +24767,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Tone Pro,Tone Pro: Green Morkshroom 4,in_stock,7,false,,0,,,0
 2026-12-14,2026-12-13,firestorm_games,GB,Tone Pro,Tone Pro: Green Morkshroom 4,in_stock,7,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Tone Pro,Tone Pro: Green Morkshroom 4,in_stock,7,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Tone Pro,Tone Pro: Green Morkshroom 4,in_stock,7,false,,0,,,0
+2026-12-16,2026-12-15,firestorm_games,GB,Tone Pro,Tone Pro: Green Morkshroom 4,in_stock,19,false,,12,,,0
 2026-10-24,,firestorm_games,GB,Tone Pro,Tone Pro: Green Morkshroom 5,in_stock,14,false,,,,,
 2026-10-25,2026-10-24,firestorm_games,GB,Tone Pro,Tone Pro: Green Morkshroom 5,in_stock,14,false,,0,,,0
 2026-10-26,2026-10-25,firestorm_games,GB,Tone Pro,Tone Pro: Green Morkshroom 5,in_stock,14,false,,0,,,0
@@ -24819,7 +24823,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Tone Pro,Tone Pro: Hawkshroud Yellow 1,in_stock,17,false,,0,,,0
 2026-12-14,2026-12-13,firestorm_games,GB,Tone Pro,Tone Pro: Hawkshroud Yellow 1,in_stock,17,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Tone Pro,Tone Pro: Hawkshroud Yellow 1,in_stock,17,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Tone Pro,Tone Pro: Hawkshroud Yellow 1,in_stock,16,false,,-1,,,1
+2026-12-16,2026-12-15,firestorm_games,GB,Tone Pro,Tone Pro: Hawkshroud Yellow 1,in_stock,15,false,,-2,,,2
 2026-10-24,,firestorm_games,GB,Tone Pro,Tone Pro: Hawkshroud Yellow 2,in_stock,11,false,,,,,
 2026-10-25,2026-10-24,firestorm_games,GB,Tone Pro,Tone Pro: Hawkshroud Yellow 2,in_stock,11,false,,0,,,0
 2026-10-26,2026-10-25,firestorm_games,GB,Tone Pro,Tone Pro: Hawkshroud Yellow 2,in_stock,9,false,,-2,,,2
@@ -24875,7 +24879,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Tone Pro,Tone Pro: Hawkshroud Yellow 3,in_stock,16,false,,0,,,0
 2026-12-14,2026-12-13,firestorm_games,GB,Tone Pro,Tone Pro: Hawkshroud Yellow 3,in_stock,16,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Tone Pro,Tone Pro: Hawkshroud Yellow 3,in_stock,16,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Tone Pro,Tone Pro: Hawkshroud Yellow 3,in_stock,16,false,,0,,,0
+2026-12-16,2026-12-15,firestorm_games,GB,Tone Pro,Tone Pro: Hawkshroud Yellow 3,in_stock,15,false,,-1,,,1
 2026-10-24,,firestorm_games,GB,Tone Pro,Tone Pro: Hawkshroud Yellow 4,in_stock,11,false,,,,,
 2026-10-25,2026-10-24,firestorm_games,GB,Tone Pro,Tone Pro: Hawkshroud Yellow 4,in_stock,11,false,,0,,,0
 2026-10-26,2026-10-25,firestorm_games,GB,Tone Pro,Tone Pro: Hawkshroud Yellow 4,in_stock,11,false,,0,,,0
@@ -25127,7 +25131,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Tone Pro,Tone Pro: Hive Fleet Purple 2,in_stock,7,false,,0,,,0
 2026-12-14,2026-12-13,firestorm_games,GB,Tone Pro,Tone Pro: Hive Fleet Purple 2,in_stock,7,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Tone Pro,Tone Pro: Hive Fleet Purple 2,in_stock,6,false,,-1,,,1
-2026-12-16,2026-12-15,firestorm_games,GB,Tone Pro,Tone Pro: Hive Fleet Purple 2,in_stock,6,false,,0,,,0
+2026-12-16,2026-12-15,firestorm_games,GB,Tone Pro,Tone Pro: Hive Fleet Purple 2,in_stock,18,false,,12,,,0
 2026-10-24,,firestorm_games,GB,Tone Pro,Tone Pro: Hive Fleet Purple 3,in_stock,12,false,,,,,
 2026-10-25,2026-10-24,firestorm_games,GB,Tone Pro,Tone Pro: Hive Fleet Purple 3,in_stock,12,false,,0,,,0
 2026-10-26,2026-10-25,firestorm_games,GB,Tone Pro,Tone Pro: Hive Fleet Purple 3,in_stock,11,false,,-1,,,1
@@ -25267,7 +25271,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Tone Pro,Tone Pro: Kasrkin Green 2,in_stock,6,false,,0,,,0
 2026-12-14,2026-12-13,firestorm_games,GB,Tone Pro,Tone Pro: Kasrkin Green 2,in_stock,6,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Tone Pro,Tone Pro: Kasrkin Green 2,in_stock,6,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Tone Pro,Tone Pro: Kasrkin Green 2,in_stock,6,false,,0,,,0
+2026-12-16,2026-12-15,firestorm_games,GB,Tone Pro,Tone Pro: Kasrkin Green 2,in_stock,18,false,,12,,,0
 2026-10-24,,firestorm_games,GB,Tone Pro,Tone Pro: Kasrkin Green 3,in_stock,12,false,,,,,
 2026-10-25,2026-10-24,firestorm_games,GB,Tone Pro,Tone Pro: Kasrkin Green 3,in_stock,12,false,,0,,,0
 2026-10-26,2026-10-25,firestorm_games,GB,Tone Pro,Tone Pro: Kasrkin Green 3,in_stock,11,false,,-1,,,1
@@ -25463,7 +25467,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Tone Pro,Tone Pro: Khemri Sands 4,in_stock,7,false,,0,,,0
 2026-12-14,2026-12-13,firestorm_games,GB,Tone Pro,Tone Pro: Khemri Sands 4,in_stock,7,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Tone Pro,Tone Pro: Khemri Sands 4,in_stock,7,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Tone Pro,Tone Pro: Khemri Sands 4,in_stock,6,false,,-1,,,1
+2026-12-16,2026-12-15,firestorm_games,GB,Tone Pro,Tone Pro: Khemri Sands 4,in_stock,18,false,,11,,,0
 2026-10-24,,firestorm_games,GB,Tone Pro,Tone Pro: Khemri Sands 5,in_stock,13,false,,,,,
 2026-10-25,2026-10-24,firestorm_games,GB,Tone Pro,Tone Pro: Khemri Sands 5,in_stock,13,false,,0,,,0
 2026-10-26,2026-10-25,firestorm_games,GB,Tone Pro,Tone Pro: Khemri Sands 5,in_stock,13,false,,0,,,0
@@ -26107,7 +26111,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Tone Pro,Tone Pro: Necrolith Bone 2,in_stock,7,false,,-1,,,1
 2026-12-14,2026-12-13,firestorm_games,GB,Tone Pro,Tone Pro: Necrolith Bone 2,in_stock,7,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Tone Pro,Tone Pro: Necrolith Bone 2,in_stock,7,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Tone Pro,Tone Pro: Necrolith Bone 2,in_stock,7,false,,0,,,0
+2026-12-16,2026-12-15,firestorm_games,GB,Tone Pro,Tone Pro: Necrolith Bone 2,in_stock,19,false,,12,,,0
 2026-10-24,,firestorm_games,GB,Tone Pro,Tone Pro: Necrolith Bone 3,in_stock,11,false,,,,,
 2026-10-25,2026-10-24,firestorm_games,GB,Tone Pro,Tone Pro: Necrolith Bone 3,in_stock,11,false,,0,,,0
 2026-10-26,2026-10-25,firestorm_games,GB,Tone Pro,Tone Pro: Necrolith Bone 3,in_stock,11,false,,0,,,0
@@ -26639,7 +26643,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Tone Pro,Tone Pro: Shalaxi Violet 1,in_stock,7,false,,0,,,0
 2026-12-14,2026-12-13,firestorm_games,GB,Tone Pro,Tone Pro: Shalaxi Violet 1,in_stock,7,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Tone Pro,Tone Pro: Shalaxi Violet 1,in_stock,7,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Tone Pro,Tone Pro: Shalaxi Violet 1,in_stock,6,false,,-1,,,1
+2026-12-16,2026-12-15,firestorm_games,GB,Tone Pro,Tone Pro: Shalaxi Violet 1,in_stock,18,false,,11,,,0
 2026-10-24,,firestorm_games,GB,Tone Pro,Tone Pro: Shalaxi Violet 2,in_stock,13,false,,,,,
 2026-10-25,2026-10-24,firestorm_games,GB,Tone Pro,Tone Pro: Shalaxi Violet 2,in_stock,13,false,,0,,,0
 2026-10-26,2026-10-25,firestorm_games,GB,Tone Pro,Tone Pro: Shalaxi Violet 2,in_stock,13,false,,0,,,0
@@ -27059,7 +27063,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Tone Pro,Tone Pro: Ultramar Blue 1,in_stock,14,false,,0,,,0
 2026-12-14,2026-12-13,firestorm_games,GB,Tone Pro,Tone Pro: Ultramar Blue 1,in_stock,14,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Tone Pro,Tone Pro: Ultramar Blue 1,in_stock,14,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Tone Pro,Tone Pro: Ultramar Blue 1,in_stock,14,false,,0,,,0
+2026-12-16,2026-12-15,firestorm_games,GB,Tone Pro,Tone Pro: Ultramar Blue 1,in_stock,13,false,,-1,,,1
 2026-10-24,,firestorm_games,GB,Tone Pro,Tone Pro: Ultramar Blue 2,in_stock,14,false,,,,,
 2026-10-25,2026-10-24,firestorm_games,GB,Tone Pro,Tone Pro: Ultramar Blue 2,in_stock,13,false,,-1,,,1
 2026-10-26,2026-10-25,firestorm_games,GB,Tone Pro,Tone Pro: Ultramar Blue 2,in_stock,13,false,,0,,,0
@@ -27087,7 +27091,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Tone Pro,Tone Pro: Ultramar Blue 2,in_stock,8,false,,0,,,0
 2026-12-14,2026-12-13,firestorm_games,GB,Tone Pro,Tone Pro: Ultramar Blue 2,in_stock,8,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Tone Pro,Tone Pro: Ultramar Blue 2,in_stock,8,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Tone Pro,Tone Pro: Ultramar Blue 2,in_stock,8,false,,0,,,0
+2026-12-16,2026-12-15,firestorm_games,GB,Tone Pro,Tone Pro: Ultramar Blue 2,in_stock,7,false,,-1,,,1
 2026-10-24,,firestorm_games,GB,Tone Pro,Tone Pro: Ultramar Blue 3,in_stock,14,false,,,,,
 2026-10-25,2026-10-24,firestorm_games,GB,Tone Pro,Tone Pro: Ultramar Blue 3,in_stock,14,false,,0,,,0
 2026-10-26,2026-10-25,firestorm_games,GB,Tone Pro,Tone Pro: Ultramar Blue 3,in_stock,14,false,,0,,,0
@@ -27115,7 +27119,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Tone Pro,Tone Pro: Ultramar Blue 3,in_stock,15,false,,0,,,0
 2026-12-14,2026-12-13,firestorm_games,GB,Tone Pro,Tone Pro: Ultramar Blue 3,in_stock,15,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Tone Pro,Tone Pro: Ultramar Blue 3,in_stock,15,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Tone Pro,Tone Pro: Ultramar Blue 3,in_stock,15,false,,0,,,0
+2026-12-16,2026-12-15,firestorm_games,GB,Tone Pro,Tone Pro: Ultramar Blue 3,in_stock,14,false,,-1,,,1
 2026-10-24,,firestorm_games,GB,Tone Pro,Tone Pro: Ultramar Blue 4,in_stock,14,false,,,,,
 2026-10-25,2026-10-24,firestorm_games,GB,Tone Pro,Tone Pro: Ultramar Blue 4,in_stock,13,false,,-1,,,1
 2026-10-26,2026-10-25,firestorm_games,GB,Tone Pro,Tone Pro: Ultramar Blue 4,in_stock,13,false,,0,,,0
@@ -27143,7 +27147,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Tone Pro,Tone Pro: Ultramar Blue 4,in_stock,16,false,,0,,,0
 2026-12-14,2026-12-13,firestorm_games,GB,Tone Pro,Tone Pro: Ultramar Blue 4,in_stock,16,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Tone Pro,Tone Pro: Ultramar Blue 4,in_stock,16,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Tone Pro,Tone Pro: Ultramar Blue 4,in_stock,16,false,,0,,,0
+2026-12-16,2026-12-15,firestorm_games,GB,Tone Pro,Tone Pro: Ultramar Blue 4,in_stock,15,false,,-1,,,1
 2026-10-24,,firestorm_games,GB,Tone Pro,Tone Pro: Ultramar Blue 5,in_stock,14,false,,,,,
 2026-10-25,2026-10-24,firestorm_games,GB,Tone Pro,Tone Pro: Ultramar Blue 5,in_stock,14,false,,0,,,0
 2026-10-26,2026-10-25,firestorm_games,GB,Tone Pro,Tone Pro: Ultramar Blue 5,in_stock,14,false,,0,,,0
@@ -27171,7 +27175,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,firestorm_games,GB,Tone Pro,Tone Pro: Ultramar Blue 5,in_stock,17,false,,0,,,0
 2026-12-14,2026-12-13,firestorm_games,GB,Tone Pro,Tone Pro: Ultramar Blue 5,in_stock,17,false,,0,,,0
 2026-12-15,2026-12-14,firestorm_games,GB,Tone Pro,Tone Pro: Ultramar Blue 5,in_stock,17,false,,0,,,0
-2026-12-16,2026-12-15,firestorm_games,GB,Tone Pro,Tone Pro: Ultramar Blue 5,in_stock,17,false,,0,,,0
+2026-12-16,2026-12-15,firestorm_games,GB,Tone Pro,Tone Pro: Ultramar Blue 5,in_stock,16,false,,-1,,,1
 2026-10-14,,games_a_plunder,US,Base,Base: Abaddon Black,in_stock,11,false,,,,,
 2026-10-15,2026-10-14,games_a_plunder,US,Base,Base: Abaddon Black,in_stock,11,false,,0,,,0
 2026-10-16,2026-10-15,games_a_plunder,US,Base,Base: Abaddon Black,in_stock,11,false,,0,,,0
@@ -47350,7 +47354,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,loaded_dice,GB,Base,Base: Grey Knights Steel,in_stock,14,false,,0,,,0
 2026-12-14,2026-12-13,loaded_dice,GB,Base,Base: Grey Knights Steel,in_stock,14,false,,0,,,0
 2026-12-15,2026-12-14,loaded_dice,GB,Base,Base: Grey Knights Steel,in_stock,13,false,,-1,,,1
-2026-12-16,2026-12-15,loaded_dice,GB,Base,Base: Grey Knights Steel,in_stock,13,false,,0,,,0
+2026-12-16,2026-12-15,loaded_dice,GB,Base,Base: Grey Knights Steel,in_stock,11,false,,-2,,,2
 2026-10-13,,loaded_dice,GB,Base,Base: Hobgrot Hide,in_stock,9,false,,,,,
 2026-10-14,2026-10-13,loaded_dice,GB,Base,Base: Hobgrot Hide,in_stock,9,false,,0,,,0
 2026-10-15,2026-10-14,loaded_dice,GB,Base,Base: Hobgrot Hide,in_stock,9,false,,0,,,0
@@ -47695,7 +47699,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,loaded_dice,GB,Base,Base: Leadbelcher,in_stock,25,false,,-2,,,2
 2026-12-14,2026-12-13,loaded_dice,GB,Base,Base: Leadbelcher,in_stock,25,false,,0,,,0
 2026-12-15,2026-12-14,loaded_dice,GB,Base,Base: Leadbelcher,in_stock,25,false,,0,,,0
-2026-12-16,2026-12-15,loaded_dice,GB,Base,Base: Leadbelcher,in_stock,23,false,,-2,,,2
+2026-12-16,2026-12-15,loaded_dice,GB,Base,Base: Leadbelcher,in_stock,22,false,,-3,,,3
 2026-10-13,,loaded_dice,GB,Base,Base: Lupercal Green,in_stock,16,false,,,,,
 2026-10-14,2026-10-13,loaded_dice,GB,Base,Base: Lupercal Green,in_stock,16,false,,0,,,0
 2026-10-15,2026-10-14,loaded_dice,GB,Base,Base: Lupercal Green,in_stock,16,false,,0,,,0
@@ -60192,7 +60196,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,nutmeg_games,US,Layer,Layer: Sycorax Bronze,in_stock,4,false,,0,,,0
 2026-12-14,2026-12-13,nutmeg_games,US,Layer,Layer: Sycorax Bronze,in_stock,4,false,,0,,,0
 2026-12-15,2026-12-14,nutmeg_games,US,Layer,Layer: Sycorax Bronze,in_stock,4,false,,0,,,0
-2026-12-16,2026-12-15,nutmeg_games,US,Layer,Layer: Sycorax Bronze,in_stock,4,false,,0,,,0
+2026-12-16,2026-12-15,nutmeg_games,US,Layer,Layer: Sycorax Bronze,in_stock,3,false,,-1,,,1
 2026-10-14,,nutmeg_games,US,Layer,Layer: Tallarn Sand,in_stock,4,false,,,,,
 2026-10-15,2026-10-14,nutmeg_games,US,Layer,Layer: Tallarn Sand,in_stock,4,false,,0,,,0
 2026-10-16,2026-10-15,nutmeg_games,US,Layer,Layer: Tallarn Sand,in_stock,4,false,,0,,,0
@@ -70880,7 +70884,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,the_outpost,GB,Base,Base: Retributor Armour,in_stock,5,false,0,0,0,0,0
 2026-12-14,2026-12-13,the_outpost,GB,Base,Base: Retributor Armour,in_stock,5,false,0,0,0,0,0
 2026-12-15,2026-12-14,the_outpost,GB,Base,Base: Retributor Armour,in_stock,4,false,0,-1,0,0,1
-2026-12-16,2026-12-15,the_outpost,GB,Base,Base: Retributor Armour,in_stock,4,false,0,0,0,0,0
+2026-12-16,2026-12-15,the_outpost,GB,Base,Base: Retributor Armour,in_stock,2,false,0,-2,0,0,2
 2026-10-13,,the_outpost,GB,Base,Base: Rhinox Hide,in_stock,2,false,0,,,,
 2026-10-14,2026-10-13,the_outpost,GB,Base,Base: Rhinox Hide,in_stock,2,false,0,0,0,0,0
 2026-10-15,2026-10-14,the_outpost,GB,Base,Base: Rhinox Hide,in_stock,2,false,0,0,0,0,0
@@ -72655,7 +72659,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,the_outpost,GB,Layer,Layer: Fulgurite Copper,in_stock,2,false,0,0,0,0,0
 2026-12-14,2026-12-13,the_outpost,GB,Layer,Layer: Fulgurite Copper,in_stock,2,false,0,0,0,0,0
 2026-12-15,2026-12-14,the_outpost,GB,Layer,Layer: Fulgurite Copper,in_stock,2,false,0,0,0,0,0
-2026-12-16,2026-12-15,the_outpost,GB,Layer,Layer: Fulgurite Copper,in_stock,2,false,0,0,0,0,0
+2026-12-16,2026-12-15,the_outpost,GB,Layer,Layer: Fulgurite Copper,in_stock,1,false,0,-1,0,0,1
 2026-10-13,,the_outpost,GB,Layer,Layer: Gauss Blaster Green,backorder,0,false,0,,,,
 2026-10-14,2026-10-13,the_outpost,GB,Layer,Layer: Gauss Blaster Green,backorder,0,false,0,0,0,0,0
 2026-10-15,2026-10-14,the_outpost,GB,Layer,Layer: Gauss Blaster Green,backorder,0,false,0,0,0,0,0
@@ -73642,7 +73646,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,the_outpost,GB,Layer,Layer: Screaming Skull,in_stock,1,false,0,0,0,0,0
 2026-12-14,2026-12-13,the_outpost,GB,Layer,Layer: Screaming Skull,in_stock,1,false,0,0,0,0,0
 2026-12-15,2026-12-14,the_outpost,GB,Layer,Layer: Screaming Skull,in_stock,1,false,0,0,0,0,0
-2026-12-16,2026-12-15,the_outpost,GB,Layer,Layer: Screaming Skull,in_stock,1,false,0,0,0,0,0
+2026-12-16,2026-12-15,the_outpost,GB,Layer,Layer: Screaming Skull,backorder,0,false,0,-1,0,0,1
 2026-10-13,,the_outpost,GB,Layer,Layer: Skarsnik Green,backorder,0,false,0,,,,
 2026-10-14,2026-10-13,the_outpost,GB,Layer,Layer: Skarsnik Green,backorder,0,false,0,0,0,0,0
 2026-10-15,2026-10-14,the_outpost,GB,Layer,Layer: Skarsnik Green,backorder,0,false,0,0,0,0,0
@@ -74945,7 +74949,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-11-07,2026-11-06,the_outpost,GB,Tone Pro,Tone Pro: Blackstone Void 5,in_stock,1,false,0,-4,0,0,4
 2026-10-13,,the_outpost,GB,Tone Pro,Tone Pro: Bloodtoof Red 1,preorder,0,false,1,,,,
 2026-10-14,2026-10-13,the_outpost,GB,Tone Pro,Tone Pro: Bloodtoof Red 1,preorder,0,false,1,0,0,0,0
-2026-12-16,2026-10-14,the_outpost,GB,Tone Pro,Tone Pro: Bloodtoof Red 1,in_stock,10,false,0,10,-1,10,0
+2026-12-16,2026-10-14,the_outpost,GB,Tone Pro,Tone Pro: Bloodtoof Red 1,in_stock,9,false,0,9,-1,9,0
 2026-10-27,,the_outpost,GB,Tone Pro,Tone Pro: Bloodtoof Red 2,backorder,0,false,6,,,,
 2026-10-28,2026-10-27,the_outpost,GB,Tone Pro,Tone Pro: Bloodtoof Red 2,backorder,0,false,6,0,0,0,0
 2026-10-29,2026-10-28,the_outpost,GB,Tone Pro,Tone Pro: Bloodtoof Red 2,backorder,0,false,6,0,0,0,0
@@ -74970,7 +74974,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,the_outpost,GB,Tone Pro,Tone Pro: Bloodtoof Red 2,in_stock,3,false,0,0,0,0,0
 2026-12-14,2026-12-13,the_outpost,GB,Tone Pro,Tone Pro: Bloodtoof Red 2,in_stock,3,false,0,0,0,0,0
 2026-12-15,2026-12-14,the_outpost,GB,Tone Pro,Tone Pro: Bloodtoof Red 2,in_stock,3,false,0,0,0,0,0
-2026-12-16,2026-12-15,the_outpost,GB,Tone Pro,Tone Pro: Bloodtoof Red 2,in_stock,2,false,0,-1,0,0,1
+2026-12-16,2026-12-15,the_outpost,GB,Tone Pro,Tone Pro: Bloodtoof Red 2,in_stock,1,false,0,-2,0,0,2
 2026-10-27,,the_outpost,GB,Tone Pro,Tone Pro: Bloodtoof Red 3,backorder,0,false,6,,,,
 2026-10-28,2026-10-27,the_outpost,GB,Tone Pro,Tone Pro: Bloodtoof Red 3,backorder,0,false,6,0,0,0,0
 2026-10-29,2026-10-28,the_outpost,GB,Tone Pro,Tone Pro: Bloodtoof Red 3,backorder,0,false,6,0,0,0,0
@@ -75013,7 +75017,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,the_outpost,GB,Tone Pro,Tone Pro: Bloodtoof Red 4,in_stock,2,false,0,0,0,0,0
 2026-12-14,2026-12-13,the_outpost,GB,Tone Pro,Tone Pro: Bloodtoof Red 4,in_stock,2,false,0,0,0,0,0
 2026-12-15,2026-12-14,the_outpost,GB,Tone Pro,Tone Pro: Bloodtoof Red 4,in_stock,2,false,0,0,0,0,0
-2026-12-16,2026-12-15,the_outpost,GB,Tone Pro,Tone Pro: Bloodtoof Red 4,in_stock,2,false,0,0,0,0,0
+2026-12-16,2026-12-15,the_outpost,GB,Tone Pro,Tone Pro: Bloodtoof Red 4,in_stock,1,false,0,-1,0,0,1
 2026-10-13,,the_outpost,GB,Tone Pro,Tone Pro: Bloodtoof Red 5,preorder,0,false,1,,,,
 2026-10-14,2026-10-13,the_outpost,GB,Tone Pro,Tone Pro: Bloodtoof Red 5,preorder,0,false,1,0,0,0,0
 2026-12-08,2026-10-14,the_outpost,GB,Tone Pro,Tone Pro: Bloodtoof Red 5,in_stock,9,false,0,9,-1,9,0
@@ -75024,7 +75028,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,the_outpost,GB,Tone Pro,Tone Pro: Bloodtoof Red 5,in_stock,9,false,0,0,0,0,0
 2026-12-14,2026-12-13,the_outpost,GB,Tone Pro,Tone Pro: Bloodtoof Red 5,in_stock,9,false,0,0,0,0,0
 2026-12-15,2026-12-14,the_outpost,GB,Tone Pro,Tone Pro: Bloodtoof Red 5,in_stock,9,false,0,0,0,0,0
-2026-12-16,2026-12-15,the_outpost,GB,Tone Pro,Tone Pro: Bloodtoof Red 5,in_stock,9,false,0,0,0,0,0
+2026-12-16,2026-12-15,the_outpost,GB,Tone Pro,Tone Pro: Bloodtoof Red 5,in_stock,8,false,0,-1,0,0,1
 2026-10-13,,the_outpost,GB,Tone Pro,Tone Pro: Blue Gorkshroom 1,preorder,0,false,5,,,,
 2026-10-14,2026-10-13,the_outpost,GB,Tone Pro,Tone Pro: Blue Gorkshroom 1,preorder,0,false,5,0,0,0,0
 2026-10-15,2026-10-14,the_outpost,GB,Tone Pro,Tone Pro: Blue Gorkshroom 1,preorder,0,false,4,0,-1,0,1
@@ -75328,7 +75332,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,the_outpost,GB,Tone Pro,Tone Pro: Carmine Blades 3,in_stock,5,false,0,0,0,0,0
 2026-12-14,2026-12-13,the_outpost,GB,Tone Pro,Tone Pro: Carmine Blades 3,in_stock,5,false,0,0,0,0,0
 2026-12-15,2026-12-14,the_outpost,GB,Tone Pro,Tone Pro: Carmine Blades 3,in_stock,5,false,0,0,0,0,0
-2026-12-16,2026-12-15,the_outpost,GB,Tone Pro,Tone Pro: Carmine Blades 3,in_stock,5,false,0,0,0,0,0
+2026-12-16,2026-12-15,the_outpost,GB,Tone Pro,Tone Pro: Carmine Blades 3,in_stock,4,false,0,-1,0,0,1
 2026-10-13,,the_outpost,GB,Tone Pro,Tone Pro: Carmine Blades 4,preorder,0,false,6,,,,
 2026-10-14,2026-10-13,the_outpost,GB,Tone Pro,Tone Pro: Carmine Blades 4,preorder,0,false,6,0,0,0,0
 2026-10-15,2026-10-14,the_outpost,GB,Tone Pro,Tone Pro: Carmine Blades 4,preorder,0,false,5,0,-1,0,1
@@ -75366,7 +75370,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,the_outpost,GB,Tone Pro,Tone Pro: Carmine Blades 4,in_stock,5,false,0,0,0,0,0
 2026-12-14,2026-12-13,the_outpost,GB,Tone Pro,Tone Pro: Carmine Blades 4,in_stock,5,false,0,0,0,0,0
 2026-12-15,2026-12-14,the_outpost,GB,Tone Pro,Tone Pro: Carmine Blades 4,in_stock,5,false,0,0,0,0,0
-2026-12-16,2026-12-15,the_outpost,GB,Tone Pro,Tone Pro: Carmine Blades 4,in_stock,5,false,0,0,0,0,0
+2026-12-16,2026-12-15,the_outpost,GB,Tone Pro,Tone Pro: Carmine Blades 4,in_stock,4,false,0,-1,0,0,1
 2026-10-13,,the_outpost,GB,Tone Pro,Tone Pro: Carmine Blades 5,preorder,0,false,6,,,,
 2026-10-14,2026-10-13,the_outpost,GB,Tone Pro,Tone Pro: Carmine Blades 5,preorder,0,false,6,0,0,0,0
 2026-10-15,2026-10-14,the_outpost,GB,Tone Pro,Tone Pro: Carmine Blades 5,preorder,0,false,5,0,-1,0,1
@@ -75888,7 +75892,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,the_outpost,GB,Tone Pro,Tone Pro: Craventhrone Cloak 1,in_stock,6,false,0,0,0,0,0
 2026-12-14,2026-12-13,the_outpost,GB,Tone Pro,Tone Pro: Craventhrone Cloak 1,in_stock,6,false,0,0,0,0,0
 2026-12-15,2026-12-14,the_outpost,GB,Tone Pro,Tone Pro: Craventhrone Cloak 1,in_stock,6,false,0,0,0,0,0
-2026-12-16,2026-12-15,the_outpost,GB,Tone Pro,Tone Pro: Craventhrone Cloak 1,in_stock,6,false,0,0,0,0,0
+2026-12-16,2026-12-15,the_outpost,GB,Tone Pro,Tone Pro: Craventhrone Cloak 1,in_stock,5,false,0,-1,0,0,1
 2026-10-13,,the_outpost,GB,Tone Pro,Tone Pro: Craventhrone Cloak 2,preorder,0,false,5,,,,
 2026-10-14,2026-10-13,the_outpost,GB,Tone Pro,Tone Pro: Craventhrone Cloak 2,preorder,0,false,4,0,-1,0,1
 2026-10-15,2026-10-14,the_outpost,GB,Tone Pro,Tone Pro: Craventhrone Cloak 2,preorder,0,false,3,0,-1,0,1
@@ -75926,7 +75930,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,the_outpost,GB,Tone Pro,Tone Pro: Craventhrone Cloak 2,in_stock,2,false,0,0,0,0,0
 2026-12-14,2026-12-13,the_outpost,GB,Tone Pro,Tone Pro: Craventhrone Cloak 2,in_stock,2,false,0,0,0,0,0
 2026-12-15,2026-12-14,the_outpost,GB,Tone Pro,Tone Pro: Craventhrone Cloak 2,in_stock,2,false,0,0,0,0,0
-2026-12-16,2026-12-15,the_outpost,GB,Tone Pro,Tone Pro: Craventhrone Cloak 2,in_stock,2,false,0,0,0,0,0
+2026-12-16,2026-12-15,the_outpost,GB,Tone Pro,Tone Pro: Craventhrone Cloak 2,in_stock,1,false,0,-1,0,0,1
 2026-10-13,,the_outpost,GB,Tone Pro,Tone Pro: Craventhrone Cloak 3,preorder,0,false,5,,,,
 2026-10-14,2026-10-13,the_outpost,GB,Tone Pro,Tone Pro: Craventhrone Cloak 3,preorder,0,false,4,0,-1,0,1
 2026-10-15,2026-10-14,the_outpost,GB,Tone Pro,Tone Pro: Craventhrone Cloak 3,preorder,0,false,3,0,-1,0,1
@@ -75964,7 +75968,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,the_outpost,GB,Tone Pro,Tone Pro: Craventhrone Cloak 3,in_stock,2,false,0,0,0,0,0
 2026-12-14,2026-12-13,the_outpost,GB,Tone Pro,Tone Pro: Craventhrone Cloak 3,in_stock,2,false,0,0,0,0,0
 2026-12-15,2026-12-14,the_outpost,GB,Tone Pro,Tone Pro: Craventhrone Cloak 3,in_stock,2,false,0,0,0,0,0
-2026-12-16,2026-12-15,the_outpost,GB,Tone Pro,Tone Pro: Craventhrone Cloak 3,in_stock,2,false,0,0,0,0,0
+2026-12-16,2026-12-15,the_outpost,GB,Tone Pro,Tone Pro: Craventhrone Cloak 3,in_stock,1,false,0,-1,0,0,1
 2026-10-13,,the_outpost,GB,Tone Pro,Tone Pro: Craventhrone Cloak 4,preorder,0,false,5,,,,
 2026-10-14,2026-10-13,the_outpost,GB,Tone Pro,Tone Pro: Craventhrone Cloak 4,preorder,0,false,4,0,-1,0,1
 2026-10-15,2026-10-14,the_outpost,GB,Tone Pro,Tone Pro: Craventhrone Cloak 4,preorder,0,false,3,0,-1,0,1
@@ -76040,7 +76044,6 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,the_outpost,GB,Tone Pro,Tone Pro: Craventhrone Cloak 5,in_stock,1,false,0,0,0,0,0
 2026-12-14,2026-12-13,the_outpost,GB,Tone Pro,Tone Pro: Craventhrone Cloak 5,in_stock,1,false,0,0,0,0,0
 2026-12-15,2026-12-14,the_outpost,GB,Tone Pro,Tone Pro: Craventhrone Cloak 5,in_stock,1,false,0,0,0,0,0
-2026-12-16,2026-12-15,the_outpost,GB,Tone Pro,Tone Pro: Craventhrone Cloak 5,in_stock,1,false,0,0,0,0,0
 2026-10-13,,the_outpost,GB,Tone Pro,Tone Pro: Dataslate Grey 1,preorder,0,false,4,,,,
 2026-10-14,2026-10-13,the_outpost,GB,Tone Pro,Tone Pro: Dataslate Grey 1,preorder,0,false,4,0,0,0,0
 2026-10-15,2026-10-14,the_outpost,GB,Tone Pro,Tone Pro: Dataslate Grey 1,preorder,0,false,3,0,-1,0,1
@@ -76052,6 +76055,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-10-21,2026-10-20,the_outpost,GB,Tone Pro,Tone Pro: Dataslate Grey 1,preorder,0,false,1,0,0,0,0
 2026-10-22,2026-10-21,the_outpost,GB,Tone Pro,Tone Pro: Dataslate Grey 1,preorder,1,false,0,1,-1,1,0
 2026-10-23,2026-10-22,the_outpost,GB,Tone Pro,Tone Pro: Dataslate Grey 1,preorder,1,false,0,0,0,0,0
+2026-12-16,2026-10-23,the_outpost,GB,Tone Pro,Tone Pro: Dataslate Grey 1,in_stock,10,false,0,9,0,9,0
 2026-10-13,,the_outpost,GB,Tone Pro,Tone Pro: Dataslate Grey 2,preorder,0,false,5,,,,
 2026-10-14,2026-10-13,the_outpost,GB,Tone Pro,Tone Pro: Dataslate Grey 2,preorder,0,false,5,0,0,0,0
 2026-10-15,2026-10-14,the_outpost,GB,Tone Pro,Tone Pro: Dataslate Grey 2,preorder,0,false,4,0,-1,0,1
@@ -76123,7 +76127,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,the_outpost,GB,Tone Pro,Tone Pro: Dataslate Grey 3,in_stock,6,false,0,0,0,0,0
 2026-12-14,2026-12-13,the_outpost,GB,Tone Pro,Tone Pro: Dataslate Grey 3,in_stock,6,false,0,0,0,0,0
 2026-12-15,2026-12-14,the_outpost,GB,Tone Pro,Tone Pro: Dataslate Grey 3,in_stock,6,false,0,0,0,0,0
-2026-12-16,2026-12-15,the_outpost,GB,Tone Pro,Tone Pro: Dataslate Grey 3,in_stock,6,false,0,0,0,0,0
+2026-12-16,2026-12-15,the_outpost,GB,Tone Pro,Tone Pro: Dataslate Grey 3,in_stock,5,false,0,-1,0,0,1
 2026-10-13,,the_outpost,GB,Tone Pro,Tone Pro: Dataslate Grey 4,preorder,0,false,5,,,,
 2026-10-14,2026-10-13,the_outpost,GB,Tone Pro,Tone Pro: Dataslate Grey 4,preorder,0,false,5,0,0,0,0
 2026-10-15,2026-10-14,the_outpost,GB,Tone Pro,Tone Pro: Dataslate Grey 4,preorder,0,false,4,0,-1,0,1
@@ -76605,7 +76609,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-12-13,2026-12-12,the_outpost,GB,Tone Pro,Tone Pro: Gnarlwood 2,in_stock,3,false,0,0,0,0,0
 2026-12-14,2026-12-13,the_outpost,GB,Tone Pro,Tone Pro: Gnarlwood 2,in_stock,3,false,0,0,0,0,0
 2026-12-15,2026-12-14,the_outpost,GB,Tone Pro,Tone Pro: Gnarlwood 2,in_stock,3,false,0,0,0,0,0
-2026-12-16,2026-12-15,the_outpost,GB,Tone Pro,Tone Pro: Gnarlwood 2,in_stock,3,false,0,0,0,0,0
+2026-12-16,2026-12-15,the_outpost,GB,Tone Pro,Tone Pro: Gnarlwood 2,in_stock,2,false,0,-1,0,0,1
 2026-10-13,,the_outpost,GB,Tone Pro,Tone Pro: Gnarlwood 3,preorder,0,false,5,,,,
 2026-10-14,2026-10-13,the_outpost,GB,Tone Pro,Tone Pro: Gnarlwood 3,preorder,0,false,5,0,0,0,0
 2026-10-15,2026-10-14,the_outpost,GB,Tone Pro,Tone Pro: Gnarlwood 3,preorder,0,false,4,0,-1,0,1
@@ -76938,7 +76942,7 @@ date,prev_date,store_id,country,line,paint,status,qty,qty_is_floor,on_order,d_qt
 2026-10-22,2026-10-21,the_outpost,GB,Tone Pro,Tone Pro: Hawkshroud Yellow 2,preorder,1,false,0,1,-1,1,0
 2026-10-23,2026-10-22,the_outpost,GB,Tone Pro,Tone Pro: Hawkshroud Yellow 2,preorder,1,false,0,0,0,0,0
 2026-10-24,2026-10-23,the_outpost,GB,Tone Pro,Tone Pro: Hawkshroud Yellow 2,preorder,1,false,0,0,0,0,0
-2026-12-16,2026-10-24,the_outpost,GB,Tone Pro,Tone Pro: Hawkshroud Yellow 2,in_stock,10,false,0,9,0,9,0
+2026-12-16,2026-10-24,the_outpost,GB,Tone Pro,Tone Pro: Hawkshroud Yellow 2,in_stock,9,false,0,8,0,8,0
 2026-10-13,,the_outpost,GB,Tone Pro,Tone Pro: Hawkshroud Yellow 3,preorder,0,false,3,,,,
 2026-10-14,2026-10-13,the_outpost,GB,Tone Pro,Tone Pro: Hawkshroud Yellow 3,preorder,0,false,3,0,0,0,0
 2026-10-15,2026-10-14,the_outpost,GB,Tone Pro,Tone Pro: Hawkshroud Yellow 3,preorder,0,false,2,0,-1,0,1

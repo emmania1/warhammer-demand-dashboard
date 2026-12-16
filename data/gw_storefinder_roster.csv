@@ -707,10 +707,10 @@ gw:3731198701873547379,gw,3731198701873547379,1488,"Warhammer: Mansfield, TX",Ma
 "in:bargonewsagency@-34.282,150.579",indie,AUS-C0001295,,Bargo Newsagency,Bargo,NSW,AU,-34.281752,150.578667,BSF,false,2026-10-13,2026-12-16,,true
 "in:battlehall@-27.462,152.58",indie,AUS-C0000745,,Battlehall,LOWOOD,QLD,AU,-27.462327,152.580104,P210_T150,false,2025-10-04,2026-12-16,2026-10-13,true
 "in:bazingacards@-34.672,138.682",indie,240203215271327981044C,,Bazinga Cards,MUNNO PARA,SA,AU,-34.67151,138.681805,,false,2025-06-14,2025-09-13,,false
-"in:berkztcg@-28.774,114.611",indie,251107335151327981044C,,Berkz TCG,Geraldton,WA,AU,-28.774222,114.611114,,false,2026-01-10,2026-12-16,,true
+"in:berkztcg@-28.774,114.611",indie,251107335151327981044C,,Berkz TCG,Geraldton,WA,AU,-28.774222,114.611114,,false,2026-01-10,2026-12-16,,false
 "in:beyondgamesandhobby@-33.334,115.647",indie,AUS-C0000068,,Beyond Games and Hobby,Bunbury,WA,AU,-33.334141,115.646537,P360_T150,false,2025-06-14,2026-12-16,2026-10-13,true
 "in:beyondodyssey@-31.862,115.81",indie,AUS-C0000069,,Beyond Odyssey,Balcatta,WA,AU,-31.861933,115.809742,P360_T150,false,2025-06-14,2026-12-16,2026-10-13,true
-"in:bilbycommunitycare@-32.278,115.738",indie,251014334931327981044C,,Bilby Community Care,COOLOONGUP,WA,AU,-32.27847,115.7376,,false,2025-11-02,2026-12-16,,true
+"in:bilbycommunitycare@-32.278,115.738",indie,251014334931327981044C,,Bilby Community Care,COOLOONGUP,WA,AU,-32.27847,115.7376,,false,2025-11-02,2026-12-16,,false
 "in:biowarriorshobbygaming@-27.656,153.093",indie,AUS-C0001246,,Bio Warriors Hobby & Gaming,Logan,QLD,AU,-27.656133,153.092725,BSF,false,2026-10-13,2026-12-16,,true
 "in:blackheartgamesandleisure@-30.513,151.665",indie,AUS-C0000070,,Black Heart Games and Leisure,Armidale,NSW,AU,-30.513456,151.664837,P210,false,2025-06-14,2026-12-16,,true
 "in:blakeviewnewsagency@-34.679,138.704",indie,AUS-C0001256,,Blakeview Newsagency,Blakeview,SA,AU,-34.679309,138.704256,P150,false,2026-10-13,2026-12-16,,true
@@ -749,7 +749,7 @@ gw:3731198701873547379,gw,3731198701873547379,1488,"Warhammer: Mansfield, TX",Ma
 "in:criticalminiatures@-21.151,149.181",indie,AUS-C0000125,,Critical Miniatures,Mackay,QLD,AU,-21.150597,149.181171,P210_T150,false,2025-06-14,2026-12-16,2026-10-13,true
 "in:crypticbattlefield@-35.249,149.45",indie,AUS-C0000126,,Cryptic Battlefield,Bungendore,NSW,AU,-35.249333,149.449688,P210_T150,false,2025-06-14,2026-12-16,2026-10-13,true
 "in:cyberstorm@-32.927,151.769",indie,241018331381327981044C,,Cyber Storm,Newcastle,NSW,AU,-32.927402,151.76913,,false,2025-06-14,2025-09-13,,false
-"in:dambracomputers@-34.729,138.677",indie,CUS00737,,D'Ambra Computers,ELIZABETH,SA,AU,-34.728916,138.677497,,false,2025-06-14,2026-12-16,,true
+"in:dambracomputers@-34.729,138.677",indie,CUS00737,,D'Ambra Computers,ELIZABETH,SA,AU,-34.728916,138.677497,,false,2025-06-14,2026-12-16,,false
 "in:darkmagicianpopculturesuperstore@-27.613,152.757",indie,AUS-C0000135,,Dark Magician Pop Culture Superstore,South Brisbane,QLD,AU,-27.612633,152.757183,P150_T150,false,2025-06-14,2026-12-16,2026-10-13,true
 "in:deckedoutgaming@-33.763,151.272",indie,CUS00694,,Decked Out Gaming,Brookvale,NSW,AU,-33.762767,151.271985,,false,2025-06-14,2026-04-05,,false
 "in:deckedoutgaming@-33.761,151.273",indie,AUS-C0000138,,Decked Out Gaming,Brookvale,NSW,AU,-33.761373,151.272791,P360,false,2026-10-13,2026-12-16,2026-10-13,true
@@ -1008,7 +1008,7 @@ gw:3731198701873547379,gw,3731198701873547379,1488,"Warhammer: Mansfield, TX",Ma
 "in:neonskies@-33.717,150.311",indie,AUS-C0001289,,Neon Skies,Katoomba,NSW,AU,-33.716828,150.311339,BSF,false,2026-10-13,2026-12-16,,true
 "in:nerdalertcollectables@-33.705,151.1",indie,AUS-C0000453,,Nerd Alert Collectables,HORNSBY,NSW,AU,-33.704761,151.099587,BSF,false,2025-06-14,2026-12-16,,true
 "in:newsextrastclair@-33.795,150.789",indie,AUS-C0000231,,News Extra St Clair,St Clair,NSW,AU,-33.795003,150.788899,BSF,false,2025-06-14,2026-11-11,,false
-"in:newsxpressohalloranhill@-35.068,138.555",indie,250804334271327981044C,,Newsxpress O'Halloran Hill,O'HALLORAN HILL,SA,AU,-35.068353,138.555404,,false,2025-09-13,2026-12-16,,true
+"in:newsxpressohalloranhill@-35.068,138.555",indie,250804334271327981044C,,Newsxpress O'Halloran Hill,O'HALLORAN HILL,SA,AU,-35.068353,138.555404,,false,2025-09-13,2026-12-16,,false
 "in:nextravalleynews@-23.848,151.259",indie,240830331191327981044C,,Nextra Valley News,Gladstone,QLD,AU,-23.84758,151.259145,,false,2025-06-14,2026-04-05,,false
 "in:nextravalleynews@-23.847,151.259",indie,AUS-C0000345,,Nextra Valley News,Gladstone,QLD,AU,-23.847372,151.258886,BSF,false,2026-10-13,2026-10-13,,false
 "in:northernboards@-31.791,115.818",indie,CUS00904,,Northern Boards,WANNEROO,WA,AU,-31.790966,115.818171,,false,2025-06-14,2025-07-07,,false
@@ -1160,7 +1160,7 @@ gw:3731198701873547379,gw,3731198701873547379,1488,"Warhammer: Mansfield, TX",Ma
 "in:toyworldhorsham@-36.716,142.199",indie,CUS00948,,Toyworld Horsham,HORSHAM,VIC,AU,-36.715685,142.198884,,false,2025-06-14,2026-12-16,,true
 "in:toyworldkalgoorlie@-30.749,121.468",indie,AUS-C0000635,,Toyworld Kalgoorlie,Kalgoorlie,WA,AU,-30.748906,121.4682,BSF,false,2025-06-14,2026-12-16,,true
 "in:toyworldmaclean@-29.456,153.197",indie,AUS-C0000545,,Toyworld Maclean,MACLEAN,NSW,AU,-29.456155,153.197284,BSF,false,2025-06-14,2026-12-16,,true
-"in:toyworldmandurah@-32.535,115.739",indie,250828334491327981044C,,Toyworld Mandurah,MANDURAH,WA,AU,-32.534544,115.738523,,false,2025-10-04,2026-12-16,,true
+"in:toyworldmandurah@-32.535,115.739",indie,250828334491327981044C,,Toyworld Mandurah,MANDURAH,WA,AU,-32.534544,115.738523,,false,2025-10-04,2026-12-16,,false
 "in:toyworldnoosa@-26.4,153.062",indie,AUS-C0000639,,Toyworld Noosa,Noosa,QLD,AU,-26.399556,153.062282,BSF,false,2025-06-14,2026-12-16,,true
 "in:toyworldpalmerston@-12.48,130.986",indie,250613333601327981044C,,Toyworld Palmerston,Palmerston,ACT,AU,-12.480272,130.985912,,false,2025-08-07,2026-04-05,,false
 "in:toyworldwarrnambool@-38.385,142.482",indie,AUS-C0000358,,Toyworld Warrnambool,Warrnambool,VIC,AU,-38.38484,142.481939,P210,false,2025-06-14,2026-12-16,,true
@@ -6932,7 +6932,7 @@ gw:3731198701873547379,gw,3731198701873547379,1488,"Warhammer: Mansfield, TX",Ma
 "in:@35.819,127.148",indie,SK.C0000069,,썬플러스,전주시,45,KR,35.818614,127.148084,P210_T150,false,2026-10-13,2026-12-16,2026-10-13,true
 "in:@37.561,127.04",indie,SK.C0000065,,씽스컬렉션,서울시,,KR,37.560922,127.040208,BSF,false,2026-10-13,2026-12-16,,true
 "in:@37.392,126.924",indie,SK.C0000087,,아노보희서점,안양시,41,KR,37.392235,126.924247,,false,2026-10-13,2026-12-16,,true
-"in:@37.694,126.723",indie,SK.C0000150,,아벤토 트레이딩,고양시,41,KR,37.693651,126.722607,,false,2026-10-13,2026-12-16,,true
+"in:@37.694,126.723",indie,SK.C0000150,,아벤토 트레이딩,고양시,41,KR,37.693651,126.722607,P150_T150,false,2026-10-13,2026-12-16,2026-12-16,true
 "in:@37.41,127.131",indie,SK.C0000153,,야탑배틀시티,성남시,경기도,KR,37.41003,127.130788,,false,2026-10-26,2026-12-16,,true
 "in:@37.522,126.892",indie,SK.C0000047,,에드몰,서울,11,KR,37.522349,126.892308,BSF,false,2026-10-13,2026-12-16,,true
 "in:@37.479,127.119",indie,SK.C000079,,에어샵(에어팩토리),서울시,,KR,37.478626,127.119275,,false,2026-10-13,2026-12-16,,true
@@ -6997,7 +6997,7 @@ gw:3731198701873547379,gw,3731198701873547379,1488,"Warhammer: Mansfield, TX",Ma
 "in:plability@37.325,127.097",indie,SK.C0000064,,프라빌리티 (PLABILITY),용인시,경기도,KR,37.324667,127.09723,BSF,false,2026-10-13,2026-12-16,,true
 "in:@37.543,126.724",indie,SK.C0000123,,플레이 베이스,인천시,28,KR,37.543159,126.724078,BSF,false,2026-10-13,2026-12-16,,true
 "in:@37.381,126.661",indie,SK.C0000103,,플레이엑스,인천광역시,28,KR,37.381057,126.66082,BSF,false,2026-10-13,2026-12-16,,true
-"in:@37.492,126.722",indie,SK.C0000026,,플레이이너프,인천광역시,28,KR,37.492104,126.721989,P150_T150,false,2026-10-13,2026-12-16,2026-10-13,true
+"in:@37.492,126.722",indie,SK.C0000026,,플레이이너프,인천광역시,28,KR,37.492104,126.721989,P210_T150,false,2026-10-13,2026-12-16,2026-10-13,true
 "in:@37.586,127.042",indie,SK.C0000130,,플레이테이블,서울시,11,KR,37.586455,127.04233,,false,2026-10-13,2026-12-16,,true
 "in:@37.431,127.131",indie,SK.C0000063,,피규어던전,성남시,경기도,KR,37.43106,127.130711,BSF,false,2026-10-13,2026-12-16,,true
 "in:@37.536,127.096",indie,SK.C0000054,,피씨닷컴,서울특별시,,KR,37.535801,127.095765,BSF,false,2026-10-13,2026-12-16,,true

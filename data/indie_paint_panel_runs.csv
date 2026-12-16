@@ -2921,12 +2921,12 @@ date,store_id,status,requests,items_seen,matched,n_base,n_layer,n_tone_pro,n_tec
 2026-12-16,tabletop_renaissance_games_h,ok,3,398,278,45,81,150,2
 2026-12-16,boutique_awesome,ok,4,254,118,44,74,0,0
 2026-12-16,toy_snowman,ok,4,618,297,53,92,150,2
-2026-12-16,brimstone_games,ok,4,1123,299,55,92,150,2
+2026-12-16,brimstone_games,ok,4,1125,299,55,92,150,2
 2026-12-16,event_horizon_hobbies_ca,ok,8,3015,146,54,92,0,0
 2026-12-16,athena_games_ltd,ok,16,3269,299,55,92,150,2
-2026-12-16,deals_n_dragons,ok,10,1625,296,53,92,149,2
-2026-12-16,yard_s_games_ltd,ok,4,587,288,52,84,150,2
-2026-12-16,gear_gaming_bham,ok,7,1270,141,52,88,0,1
+2026-12-16,deals_n_dragons,ok,10,1628,296,53,92,149,2
+2026-12-16,yard_s_games_ltd,ok,4,586,288,52,84,150,2
+2026-12-16,gear_gaming_bham,ok,7,1272,141,52,88,0,1
 2026-12-16,undiscovered_realm,ok,7,787,137,52,85,0,0
 2026-12-16,tyton_games,ok,7,1479,299,55,92,150,2
 2026-12-16,total_escape_games,ok,14,2189,138,45,91,0,2
@@ -2936,4 +2936,4 @@ date,store_id,status,requests,items_seen,matched,n_base,n_layer,n_tone_pro,n_tec
 2026-12-16,gnome_games,ok,6,514,298,54,92,150,2
 2026-12-16,manaforge_games,ok,5,1144,260,40,70,150,0
 2026-12-16,kingslayer_games,ok,4,185,88,31,57,0,0
-2026-12-16,titan_games,ok,7,458,141,52,89,0,0
+2026-12-16,titan_games,ok,7,463,141,52,89,0,0

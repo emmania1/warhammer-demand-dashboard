@@ -512,7 +512,7 @@ key,name,city,country,lat,lng,stock_range,as_of
 "in:@37.41,127.131",야탑배틀시티,성남시,KR,37.41003,127.130788,,2026-12-16
 "in:@37.414,126.677",비밀기지보드게임카페,인천광역시,KR,37.414352,126.676998,,2026-12-16
 "in:@37.452,126.754",프라모델 매니아,인천광역시,KR,37.451818,126.753707,,2026-12-16
-"in:@37.694,126.723",아벤토 트레이딩,고양시,KR,37.693651,126.722607,,2026-12-16
+"in:@37.694,126.723",아벤토 트레이딩,고양시,KR,37.693651,126.722607,P150_T150,2026-12-16
 "in:@37.867,127.752",옐로스톤 보드카페,춘천시,KR,37.867122,127.752096,,2026-12-16
 "in:winhunttcg@35.145,126.922",WIN & HUNT TCG,광주시,KR,35.144634,126.921632,,2026-12-16
 "in:@37.548,126.915",오크타운,서울특별시,KR,37.547789,126.915106,P360,2026-12-16
@@ -616,7 +616,7 @@ key,name,city,country,lat,lng,stock_range,as_of
 "in:@37.478,126.963",하비코어,서울,KR,37.477631,126.962952,P210_T150,2026-12-16
 "in:@36.648,127.476",가운데땅미니어처,청,KR,36.647615,127.476199,P150_T150,2026-12-16
 "in:@37.082,127.051",엠티지 오산,평택시,KR,37.082154,127.051321,P360_T150,2026-12-16
-"in:@37.492,126.722",플레이이너프,인천광역시,KR,37.492104,126.721989,P150_T150,2026-12-16
+"in:@37.492,126.722",플레이이너프,인천광역시,KR,37.492104,126.721989,P210_T150,2026-12-16
 "in:@37.568,126.825",컬러가이즈,서울특별시,KR,37.568091,126.825426,P360_T150,2026-12-16
 "in:@37.278,127.11",타이거팩토리,용인시,KR,37.277827,127.110113,P210_T150,2026-12-16
 "in:@37.547,126.873",기어타운,Seoul,KR,37.546675,126.873487,BSF,2026-12-16
@@ -834,7 +834,6 @@ key,name,city,country,lat,lng,stock_range,as_of
 "in:funatelier@22.31,114.222",Fun Atelier,Hong Kong,HK,22.309993,114.222364,P360_T150,2026-12-16
 "in:toyworldhorsham@-36.716,142.199",Toyworld Horsham,HORSHAM,AU,-36.715685,142.198884,,2026-12-16
 "in:leadingedgeelectronics@-41.05,145.904",Leading Edge Electronics,BURNIE,AU,-41.049549,145.903747,,2026-12-16
-"in:dambracomputers@-34.729,138.677",D'Ambra Computers,ELIZABETH,AU,-34.728916,138.677497,,2026-12-16
 "in:maitlandtoyworld@-32.735,151.559",Maitland Toyworld,MAITLAND,AU,-32.73486,151.558696,,2026-12-16
 "in:umbralfriki@39.228,-0.52",Umbral Friki,LALCUDIA,ES,39.228081,-0.52021,BSF,2026-12-16
 "in:centralparkeleclercespacecultureltours@47.429,0.671",Central Park E.Leclerc Espace Culturel Tours,SAINT CYR SUR LOIRE,FR,47.429079,0.671288,BSF,2026-12-16
@@ -4883,14 +4882,12 @@ key,name,city,country,lat,lng,stock_range,as_of
 "in:libreriapapeleriaibrahim@38.761,-3.385",Libreria Papeleria Ibrahim,Valdepenas,ES,38.76064,-3.38457,,2026-12-16
 "in:macmedic@55.047,9.418",MacMedic,Aabenraa,DK,55.046582,9.4183,,2026-12-16
 "in:tabletopguru@-26.258,28.269",Tabletop Guru,Boksburg,ZA,-26.257896,28.269464,P150_T150,2026-12-16
-"in:berkztcg@-28.774,114.611",Berkz TCG,Geraldton,AU,-28.774222,114.611114,,2026-12-16
 "in:laparvada@25.428,-100.913",La Parvada,Saltillo,MX,25.427775,-100.912963,P150_T150,2026-12-16
 "in:goblinslair@3.113,101.611",Goblin's Lair,"Petaling Jaya, Selangor",MY,3.113297,101.611468,P210,2026-12-16
 "in:sectormercatura@3.043,101.623",Sector Mercatura,Selangor,MY,3.043313,101.622923,BSF,2026-12-16
 "in:pyeongtaekworld@36.994,126.852",Pyeongtaek World,Pyeongtaek,KR,36.994024,126.852453,P360,2026-12-16
 "in:hatyaitabletoptavern@7.02,100.476",Hatyai Tabletop Tavern,Songkhla,TH,7.020038,100.475869,BSF,2026-12-16
 "in:dicecoffee@-6.371,106.958",Dice & Coffee,"Bogor Regency, West Java",ID,-6.370706,106.957896,P210_T150,2026-12-16
-"in:bilbycommunitycare@-32.278,115.738",Bilby Community Care,COOLOONGUP,AU,-32.27847,115.7376,,2026-12-16
 "in:ludusgamestore@-34.578,-58.448",Ludus Game Store,Buenos  Aires,AR,-34.57812,-58.448153,BSF,2026-12-16
 "in:futurewar@31.991,34.775",FUTURE WAR,RISHON LETZION,IL,31.991063,34.775024,BSF,2026-12-16
 "in:sgccardcafe@1.494,103.874",SGC Card Cafe,"Masai, Johor",MY,1.494389,103.874252,P210_T150,2026-12-16
@@ -4912,7 +4909,6 @@ key,name,city,country,lat,lng,stock_range,as_of
 "in:criticalhit@31.685,-106.397",Critical Hit!,Juárez,MX,31.684646,-106.39658,BSF,2026-12-16
 "in:terrakingdomtradingcompanylimited@21.024,105.83",Terra Kingdom Trading Company Limited,Hanoi,VN,21.023911,105.830373,BSF,2026-12-16
 "in:arkhamboardgamecaf@-6.243,106.615",Arkham Board Game Café,Tanggerang,ID,-6.243073,106.614914,BSF,2026-12-16
-"in:toyworldmandurah@-32.535,115.739",Toyworld Mandurah,MANDURAH,AU,-32.534544,115.738523,,2026-12-16
 "in:kazehideout@13.779,100.363",Kaze Hideout,Krung Thep Maha Nakhon,TH,13.779469,100.363338,BSF,2026-12-16
 "in:theoutpost@-7.276,112.756",The Outpost,"Airlangga, Kec. Gubeng, Surabaya",ID,-7.276132,112.755803,BSF,2026-12-16
 "in:gametownentertainmentstudio@2.239,102.233",Game Town Entertainment Studio,Taman Malim Jaya,MY,2.239106,102.232862,P210,2026-12-16
@@ -4926,7 +4922,6 @@ key,name,city,country,lat,lng,stock_range,as_of
 "in:arthobbiescdmx@19.334,-99.137",Art Hobbies CDMX,Coyoacán,MX,19.334022,-99.137366,P360,2026-12-16
 "in:hangar019providencia@-33.421,-70.61",Hangar 019 - Providencia,Santiago,CL,-33.421294,-70.609651,BSF,2026-12-16
 "in:geekdom@-33.713,150.331",Geekdom,Leura,AU,-33.71271,150.330731,,2026-12-16
-"in:newsxpressohalloranhill@-35.068,138.555",Newsxpress O'Halloran Hill,O'HALLORAN HILL,AU,-35.068353,138.555404,,2026-12-16
 "in:gerekliseyler@39.918,32.859",Gerekli Seyler,Cankaya,TR,39.917933,32.858737,BSF,2026-12-16
 "in:gerekliseylerbeylikdz@41.004,28.657",Gerekli Seyler Beylikdüzü,Beylikduzu,TR,41.004335,28.65659,BSF,2026-12-16
 "in:goblinoyunkulubu@40.989,29.026",Goblin Oyun Kulubu,Kadikoy,TR,40.988807,29.025682,BSF,2026-12-16

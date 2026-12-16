@@ -1392,7 +1392,9 @@ date,change,country,name,city,from_range,to_range
 2026-12-12,dropped_stockist,ZA,Wzrd TCG,Durban,BSF,
 2026-12-15,new_stockist,KR,펀포지 홍대점,서울특별시,,
 2026-12-15,new_stockist,KR,펀포지 가양점,서울,,
-2026-12-16,label_removed,AU,Berkz TCG,Geraldton,BSF,
+2026-12-16,gained_pro,KR,아벤토 트레이딩,고양시,,P150_T150
+2026-12-16,label_added,KR,아벤토 트레이딩,고양시,,P150_T150
+2026-12-16,tier_up,KR,플레이이너프,인천광역시,P150_T150,P210_T150
 2026-12-16,lost_pro,US,GEAR GAMING - BENTONVILLE,BENTONVILLE,P360_T150,P360
 2026-12-16,lost_pro,US,GEAR GAMING - FAYETTEVILLE,FAYETTEVILLE,P360_T150,P360
 2026-12-16,new_stockist,KR,디마켓,전주시,,
@@ -1402,10 +1404,15 @@ date,change,country,name,city,from_range,to_range
 2026-12-16,new_stockist,US,NUCLEUS NOVELTIES LLC,EDMOND,,BSF
 2026-12-16,new_stockist,US,PYP-MOONSIDE MACARON,EAGLE LAKE,,BSF
 2026-12-16,new_stockist,US,STICK ON U,Mt Vernon,,BSF
+2026-12-16,dropped_stockist,AU,Berkz TCG,Geraldton,BSF,
+2026-12-16,dropped_stockist,AU,Bilby Community Care,COOLOONGUP,,
+2026-12-16,dropped_stockist,AU,D'Ambra Computers,ELIZABETH,,
 2026-12-16,dropped_stockist,AU,Dragons Lair Hobbies and Gaming,Edwardstown,P210_T150,
 2026-12-16,dropped_stockist,AU,Gordon's Place,Smeaton Grange,P210,
 2026-12-16,dropped_stockist,AU,Inn Games,Moss Vale,P150_T150,
 2026-12-16,dropped_stockist,US,LVL 1 GAMING - LAFAYETTE,LAFAYETTE,BSF,
 2026-12-16,dropped_stockist,US,MOTOWN HOBBY CENTER,SouthField,P210,
+2026-12-16,dropped_stockist,AU,Newsxpress O'Halloran Hill,O'HALLORAN HILL,,
 2026-12-16,dropped_stockist,AU,The Training Room Bundaberg,Bundaberg,BSF,
+2026-12-16,dropped_stockist,AU,Toyworld Mandurah,MANDURAH,,
 2026-12-16,dropped_stockist,AU,Vault Collectables By The Filmsmen,SUMMER HILL,BSF,
