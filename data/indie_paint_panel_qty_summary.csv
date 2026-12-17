@@ -1054,3 +1054,32 @@ date,store_id,country,line,paints,shelf_units,shelf_is_floor,on_order_units,rece
 2026-12-16,the_outpost,GB,Base,55,157,false,0,0,3,39
 2026-12-16,the_outpost,GB,Layer,92,190,false,0,0,2,53
 2026-12-16,the_outpost,GB,Tone Pro,131,820,false,0,26,15,131
+2026-12-17,beanie_games,GB,Base,53,286,false,0,0,0,53
+2026-12-17,beanie_games,GB,Layer,79,399,true,0,0,0,79
+2026-12-17,element_games,GB,Base,50,484,true,0,0,1,50
+2026-12-17,element_games,GB,Layer,65,630,true,0,0,1,65
+2026-12-17,element_games,GB,Tech Pro,2,20,true,0,0,0,2
+2026-12-17,element_games,GB,Tone Pro,150,1500,true,0,0,0,150
+2026-12-17,firestorm_games,GB,Base,55,748,false,0,0,11,55
+2026-12-17,firestorm_games,GB,Layer,91,1196,false,0,0,2,90
+2026-12-17,firestorm_games,GB,Tech Pro,2,33,false,0,0,0,2
+2026-12-17,firestorm_games,GB,Tone Pro,150,2181,false,0,0,6,150
+2026-12-17,games_a_plunder,US,Base,56,197,false,0,0,0,53
+2026-12-17,games_a_plunder,US,Layer,92,241,false,0,0,0,91
+2026-12-17,games_a_plunder,US,Tech Pro,2,10,false,0,0,0,2
+2026-12-17,games_a_plunder,US,Tone Pro,150,889,false,0,0,0,150
+2026-12-17,jeux_az_games,CA,Base,56,110,false,0,0,0,55
+2026-12-17,jeux_az_games,CA,Layer,91,180,false,0,0,0,91
+2026-12-17,jeux_az_games,CA,Tone Pro,150,300,false,0,0,0,150
+2026-12-17,loaded_dice,GB,Base,47,398,false,0,0,29,47
+2026-12-17,loaded_dice,GB,Layer,63,446,false,0,0,15,63
+2026-12-17,loaded_dice,GB,Tech Pro,2,8,false,0,0,0,2
+2026-12-17,loaded_dice,GB,Tone Pro,147,1131,false,0,0,14,147
+2026-12-17,nutmeg_games,US,Base,54,183,false,0,0,0,32
+2026-12-17,nutmeg_games,US,Layer,92,368,false,0,0,2,68
+2026-12-17,nutmeg_games,US,Tone Pro,150,852,false,0,0,0,145
+2026-12-17,pastime_sports_games,CA,Base,56,962,false,0,0,3,55
+2026-12-17,pastime_sports_games,CA,Layer,92,1562,false,0,0,0,92
+2026-12-17,the_outpost,GB,Base,55,156,false,0,0,1,39
+2026-12-17,the_outpost,GB,Layer,92,189,false,0,0,1,53
+2026-12-17,the_outpost,GB,Tone Pro,129,813,false,0,0,5,129

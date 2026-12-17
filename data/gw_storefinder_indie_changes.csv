@@ -1416,3 +1416,5 @@ date,change,country,name,city,from_range,to_range
 2026-12-16,dropped_stockist,AU,The Training Room Bundaberg,Bundaberg,BSF,
 2026-12-16,dropped_stockist,AU,Toyworld Mandurah,MANDURAH,,
 2026-12-16,dropped_stockist,AU,Vault Collectables By The Filmsmen,SUMMER HILL,BSF,
+2026-12-17,new_stockist,JP,シカラ,高知市,,BSF
+2026-12-17,dropped_stockist,JP,シカラ,高知市,BSF,

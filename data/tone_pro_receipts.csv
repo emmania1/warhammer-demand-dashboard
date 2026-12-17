@@ -1991,3 +1991,7 @@ date,prev_date,gap_days,store_id,country,paint,line,prev_qty,qty,received,type,s
 2026-12-16,2026-10-14,63,the_outpost,GB,Tone Pro: Bloodtoof Red 1,Tone Pro,0.0,9,9.0,reorder,panel
 2026-12-16,2026-10-23,54,the_outpost,GB,Tone Pro: Dataslate Grey 1,Tone Pro,1.0,10,9.0,reorder,panel
 2026-12-16,2026-10-24,53,the_outpost,GB,Tone Pro: Hawkshroud Yellow 2,Tone Pro,1.0,9,8.0,reorder,panel
+2026-12-17,2026-12-16,1,firestorm_games,GB,Layer: Fulgrim Pink,Layer,6.0,24,18.0,reorder,panel
+2026-12-17,2026-12-16,1,firestorm_games,GB,Layer: Gehenna's Gold,Layer,10.0,11,1.0,reorder,panel
+2026-12-17,2026-12-16,1,firestorm_games,GB,Layer: Nurgling Green,Layer,10.0,16,6.0,reorder,panel
+2026-12-17,2026-12-16,1,firestorm_games,GB,Layer: Skrag Brown,Layer,6.0,24,18.0,reorder,panel
