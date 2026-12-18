@@ -1319,3 +1319,39 @@ date,warehouse,line,skus,in_stock,oos,preorder,selling_fast,last_chance,oos_pct
 2026-12-17,memphis,Technical Crackle,5,3,2,0,0,0,40.0
 2026-12-17,memphis,Technical Texture,4,4,0,0,0,0,0.0
 2026-12-17,memphis,Tone Pro,150,149,1,0,0,0,0.7
+2026-12-18,ingleburn,Air,44,37,7,0,0,0,15.9
+2026-12-18,ingleburn,Base,57,56,1,0,0,0,1.8
+2026-12-18,ingleburn,Contrast,60,49,11,0,0,0,18.3
+2026-12-18,ingleburn,Dry,24,22,2,0,0,0,8.3
+2026-12-18,ingleburn,Layer,93,91,2,0,0,0,2.2
+2026-12-18,ingleburn,Shade,19,15,4,0,0,0,21.1
+2026-12-18,ingleburn,Spray,11,11,0,0,0,0,0.0
+2026-12-18,ingleburn,Tech Pro,2,2,0,0,0,0,0.0
+2026-12-18,ingleburn,Technical,12,11,1,0,0,0,8.3
+2026-12-18,ingleburn,Technical Crackle,5,2,3,0,0,0,60.0
+2026-12-18,ingleburn,Technical Texture,4,3,1,0,0,0,25.0
+2026-12-18,ingleburn,Tone Pro,150,149,1,0,0,0,0.7
+2026-12-18,lenton,Air,44,2,42,0,0,0,95.5
+2026-12-18,lenton,Base,57,50,7,0,0,0,12.3
+2026-12-18,lenton,Contrast,58,50,8,0,0,0,13.8
+2026-12-18,lenton,Dry,25,8,17,0,0,0,68.0
+2026-12-18,lenton,Layer,92,85,7,0,0,0,7.6
+2026-12-18,lenton,Shade,19,18,1,0,0,0,5.3
+2026-12-18,lenton,Spray,10,10,0,0,0,0,0.0
+2026-12-18,lenton,Tech Pro,2,2,0,0,0,0,0.0
+2026-12-18,lenton,Technical,12,11,1,0,0,0,8.3
+2026-12-18,lenton,Technical Crackle,4,3,1,0,0,0,25.0
+2026-12-18,lenton,Technical Texture,4,4,0,0,0,0,0.0
+2026-12-18,lenton,Tone Pro,150,150,0,0,0,0,0.0
+2026-12-18,memphis,Air,43,1,42,0,0,0,97.7
+2026-12-18,memphis,Base,56,53,3,0,0,0,5.4
+2026-12-18,memphis,Contrast,56,53,3,0,0,0,5.4
+2026-12-18,memphis,Dry,24,4,20,0,0,0,83.3
+2026-12-18,memphis,Layer,92,89,3,0,0,0,3.3
+2026-12-18,memphis,Shade,16,13,3,0,0,0,18.8
+2026-12-18,memphis,Spray,11,11,0,0,0,0,0.0
+2026-12-18,memphis,Tech Pro,2,2,0,0,0,0,0.0
+2026-12-18,memphis,Technical,11,9,2,0,0,0,18.2
+2026-12-18,memphis,Technical Crackle,5,3,2,0,0,0,40.0
+2026-12-18,memphis,Technical Texture,4,4,0,0,0,0,0.0
+2026-12-18,memphis,Tone Pro,150,149,1,0,0,0,0.7

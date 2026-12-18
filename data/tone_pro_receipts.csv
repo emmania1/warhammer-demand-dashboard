@@ -1995,3 +1995,56 @@ date,prev_date,gap_days,store_id,country,paint,line,prev_qty,qty,received,type,s
 2026-12-17,2026-12-16,1,firestorm_games,GB,Layer: Gehenna's Gold,Layer,10.0,11,1.0,reorder,panel
 2026-12-17,2026-12-16,1,firestorm_games,GB,Layer: Nurgling Green,Layer,10.0,16,6.0,reorder,panel
 2026-12-17,2026-12-16,1,firestorm_games,GB,Layer: Skrag Brown,Layer,6.0,24,18.0,reorder,panel
+2026-12-18,2026-11-11,37,beanie_games,GB,Layer: Baneblade Brown,Layer,2.0,6,4.0,reorder,panel
+2026-12-18,2026-12-17,1,beanie_games,GB,Layer: Deathclaw Brown,Layer,2.0,8,6.0,reorder,panel
+2026-12-18,2026-12-17,1,beanie_games,GB,Layer: Deepkin Flesh,Layer,3.0,9,6.0,reorder,panel
+2026-12-18,2026-11-11,37,beanie_games,GB,Layer: Gorthor Brown,Layer,2.0,5,3.0,reorder,panel
+2026-12-18,2026-11-11,37,beanie_games,GB,Layer: Skrag Brown,Layer,1.0,6,5.0,reorder,panel
+2026-12-18,2026-12-17,1,firestorm_games,GB,Layer: Fulgrim Pink,Layer,24.0,30,6.0,reorder,panel
+2026-12-18,2026-12-17,1,firestorm_games,GB,Layer: Skrag Brown,Layer,24.0,30,6.0,reorder,panel
+2026-12-18,2026-12-11,7,grognard_games,US,Base: Abaddon Black,Base,14.0,19,5.0,reorder,page
+2026-12-18,2026-12-11,7,grognard_games,US,Base: Mephiston Red,Base,47.0,58,11.0,reorder,page
+2026-12-18,2026-12-17,1,pastime_sports_games,CA,Base: Abaddon Black,Base,9.0,15,6.0,reorder,panel
+2026-12-18,2026-12-17,1,pastime_sports_games,CA,Base: Castellan Green,Base,0.0,6,6.0,reorder,panel
+2026-12-18,2026-12-17,1,pastime_sports_games,CA,Base: Death Guard Green,Base,3.0,9,6.0,reorder,panel
+2026-12-18,2026-12-17,1,pastime_sports_games,CA,Base: Grey Knights Steel,Base,7.0,13,6.0,reorder,panel
+2026-12-18,2026-12-17,1,pastime_sports_games,CA,Base: Iron Warriors,Base,18.0,24,6.0,reorder,panel
+2026-12-18,2026-12-17,1,pastime_sports_games,CA,Base: Macragge Blue,Base,12.0,18,6.0,reorder,panel
+2026-12-18,2026-12-17,1,pastime_sports_games,CA,Base: Night Lords Blue,Base,13.0,19,6.0,reorder,panel
+2026-12-18,2026-12-17,1,pastime_sports_games,CA,Base: Retributor Armour,Base,14.0,18,4.0,reorder,panel
+2026-12-18,2026-12-17,1,pastime_sports_games,CA,Base: Rhinox Hide,Base,24.0,29,5.0,reorder,panel
+2026-12-18,2026-12-17,1,pastime_sports_games,CA,Base: Screamer Pink,Base,17.0,23,6.0,reorder,panel
+2026-12-18,2026-12-17,1,pastime_sports_games,CA,Base: Thondia Brown,Base,13.0,19,6.0,reorder,panel
+2026-12-18,2026-12-17,1,pastime_sports_games,CA,Base: XV-88,Base,11.0,17,6.0,reorder,panel
+2026-12-18,2026-12-17,1,pastime_sports_games,CA,Base: Zandri Dust,Base,27.0,33,6.0,reorder,panel
+2026-12-18,2026-12-17,1,pastime_sports_games,CA,Layer: Calgar Blue,Layer,11.0,17,6.0,reorder,panel
+2026-12-18,2026-12-17,1,pastime_sports_games,CA,Layer: Canoptek Alloy,Layer,10.0,16,6.0,reorder,panel
+2026-12-18,2026-12-17,1,pastime_sports_games,CA,Layer: Castellax Bronze,Layer,11.0,17,6.0,reorder,panel
+2026-12-18,2026-12-17,1,pastime_sports_games,CA,Layer: Dark Reaper,Layer,4.0,10,6.0,reorder,panel
+2026-12-18,2026-12-17,1,pastime_sports_games,CA,Layer: Dechala Lilac,Layer,19.0,25,6.0,reorder,panel
+2026-12-18,2026-12-17,1,pastime_sports_games,CA,Layer: Deepkin Flesh,Layer,12.0,18,6.0,reorder,panel
+2026-12-18,2026-12-17,1,pastime_sports_games,CA,Layer: Eshin Grey,Layer,12.0,18,6.0,reorder,panel
+2026-12-18,2026-12-17,1,pastime_sports_games,CA,Layer: Evil Sunz Scarlet,Layer,17.0,23,6.0,reorder,panel
+2026-12-18,2026-12-17,1,pastime_sports_games,CA,Layer: Fulgrim Pink,Layer,10.0,16,6.0,reorder,panel
+2026-12-18,2026-12-17,1,pastime_sports_games,CA,Layer: Gorthor Brown,Layer,16.0,22,6.0,reorder,panel
+2026-12-18,2026-12-17,1,pastime_sports_games,CA,Layer: Teclis Blue,Layer,11.0,17,6.0,reorder,panel
+2026-12-18,2026-12-17,1,pastime_sports_games,CA,Layer: Ulthuan Grey,Layer,26.0,32,6.0,reorder,panel
+2026-12-18,2026-12-17,1,pastime_sports_games,CA,Layer: White Scar,Layer,21.0,27,6.0,reorder,panel
+2026-12-18,2026-12-17,1,pastime_sports_games,CA,Layer: Word Bearers Red,Layer,12.0,18,6.0,reorder,panel
+2026-12-18,2026-12-17,1,pastime_sports_games,CA,Layer: Xereus Purple,Layer,10.0,16,6.0,reorder,panel
+2026-12-18,2026-12-17,1,pastime_sports_games,CA,Layer: Yriel Yellow,Layer,16.0,22,6.0,reorder,panel
+2026-12-18,2026-12-11,7,taps_games,CA,Base: Abaddon Black,Base,20.0,29,9.0,reorder,page
+2026-12-18,2026-12-11,7,taps_games,CA,Layer: Evil Sunz Scarlet,Layer,15.0,18,3.0,reorder,page
+2026-12-18,2026-12-11,7,taps_games,CA,Layer: Stormhost Silver,Layer,16.0,24,8.0,reorder,page
+2026-12-18,2026-12-11,7,taps_games,CA,Layer: Ushabti Bone,Layer,17.0,21,4.0,reorder,page
+2026-12-18,2026-12-11,7,taps_games,CA,Tone Pro: Blackstone Void 3,Tone Pro,7.0,13,6.0,reorder,page
+2026-12-18,2026-12-11,7,taps_games,CA,Tone Pro: Carthalos Skin 3,Tone Pro,8.0,13,5.0,reorder,page
+2026-12-18,2026-12-11,7,taps_games,CA,Tone Pro: Celestine Skin 3,Tone Pro,12.0,17,5.0,reorder,page
+2026-12-18,2026-12-11,7,taps_games,CA,Tone Pro: Dataslate Grey 3,Tone Pro,9.0,15,6.0,reorder,page
+2026-12-18,2026-12-11,7,taps_games,CA,Tone Pro: Gnarlwood 3,Tone Pro,8.0,12,4.0,reorder,page
+2026-12-18,2026-12-11,7,taps_games,CA,Tone Pro: Hawkshroud Yellow 3,Tone Pro,15.0,23,8.0,reorder,page
+2026-12-18,2026-12-11,7,taps_games,CA,Tone Pro: Hive Fleet Purple 3,Tone Pro,7.0,13,6.0,reorder,page
+2026-12-18,2026-12-11,7,taps_games,CA,Tone Pro: Lustria Green 3,Tone Pro,9.0,13,4.0,reorder,page
+2026-12-18,2026-12-11,7,taps_games,CA,Tone Pro: Necrolith Bone 3,Tone Pro,14.0,20,6.0,reorder,page
+2026-12-18,2026-10-25,54,the_outpost,GB,Tone Pro: Chotec Orange 5,Tone Pro,1.0,10,9.0,reorder,panel
+2026-12-18,2026-10-24,55,the_outpost,GB,Tone Pro: Necrolith Bone 5,Tone Pro,1.0,10,9.0,reorder,panel
