@@ -2048,3 +2048,41 @@ date,prev_date,gap_days,store_id,country,paint,line,prev_qty,qty,received,type,s
 2026-12-18,2026-12-11,7,taps_games,CA,Tone Pro: Necrolith Bone 3,Tone Pro,14.0,20,6.0,reorder,page
 2026-12-18,2026-10-25,54,the_outpost,GB,Tone Pro: Chotec Orange 5,Tone Pro,1.0,10,9.0,reorder,panel
 2026-12-18,2026-10-24,55,the_outpost,GB,Tone Pro: Necrolith Bone 5,Tone Pro,1.0,10,9.0,reorder,panel
+2026-12-19,2026-12-18,1,beanie_games,GB,Base: Mechanicus Standard Grey,Base,2.0,8,6.0,reorder,panel
+2026-12-19,2026-12-18,1,beanie_games,GB,Base: Wraithbone,Base,1.0,7,6.0,reorder,panel
+2026-12-19,2026-12-11,8,beanie_games,GB,Base: Zandri Dust,Base,4.0,6,2.0,reorder,panel
+2026-12-19,2026-12-18,1,beanie_games,GB,Layer: Dechala Lilac,Layer,2.0,8,6.0,reorder,panel
+2026-12-19,2026-11-11,38,beanie_games,GB,Layer: Elysian Green,Layer,1.0,5,4.0,reorder,panel
+2026-12-19,2026-12-18,1,beanie_games,GB,Layer: Pink Horror,Layer,1.0,7,6.0,reorder,panel
+2026-12-19,2026-12-18,1,beanie_games,GB,Layer: Skavenblight Dinge,Layer,2.0,8,6.0,reorder,panel
+2026-12-19,2026-12-18,1,beanie_games,GB,Layer: Warboss Green,Layer,2.0,8,6.0,reorder,panel
+2026-12-19,2026-12-18,1,beanie_games,GB,Layer: Yriel Yellow,Layer,1.0,7,6.0,reorder,panel
+2026-12-19,2026-12-18,1,cape_fear_collectibles,US,Tone Pro: Carmine Blades 3,Tone Pro,2.0,8,6.0,reorder,page
+2026-12-19,2026-12-12,7,deals_n_dragons,US,Base: Leadbelcher,Base,0.0,6,6.0,reorder,page
+2026-12-19,2026-12-16,3,element_games,GB,Base: Death Korps Drab,Base,4.0,9,5.0,reorder,panel
+2026-12-19,2026-12-18,1,element_games,GB,Base: Thondia Brown,Base,6.0,7,1.0,reorder,panel
+2026-12-19,2026-12-18,1,firestorm_games,GB,Base: Iron Hands Steel,Base,14.0,20,6.0,reorder,panel
+2026-12-19,2026-12-18,1,firestorm_games,GB,Base: Leadbelcher,Base,9.0,14,5.0,reorder,panel
+2026-12-19,2026-12-18,1,firestorm_games,GB,Layer: Alaitoc Blue,Layer,7.0,13,6.0,reorder,panel
+2026-12-19,2026-12-18,1,firestorm_games,GB,Layer: Doombull Brown,Layer,2.0,32,30.0,reorder,panel
+2026-12-19,2026-12-18,1,firestorm_games,GB,Layer: Ironbreaker,Layer,10.0,16,6.0,reorder,panel
+2026-12-19,2026-12-18,1,firestorm_games,GB,Layer: Sybarite Green,Layer,7.0,12,5.0,reorder,panel
+2026-12-19,2026-12-18,1,firestorm_games,GB,Tone Pro: Blackstone Void 2,Tone Pro,9.0,21,12.0,reorder,panel
+2026-12-19,2026-12-18,1,firestorm_games,GB,Tone Pro: Blackstone Void 4,Tone Pro,9.0,21,12.0,reorder,panel
+2026-12-19,2026-12-18,1,firestorm_games,GB,Tone Pro: Shalaxi Violet 3,Tone Pro,7.0,19,12.0,reorder,panel
+2026-12-19,2026-12-18,1,gamers_guild_az_n_phoenix,US,Tone Pro: Bloodtoof Red 3,Tone Pro,0.0,6,6.0,reorder,page
+2026-12-19,2026-12-18,1,jeux_az_games,CA,Layer: Pink Horror,Layer,1.0,2,1.0,reorder,panel
+2026-12-19,2026-12-18,1,jeux_az_games,CA,Layer: Ungor Flesh,Layer,1.0,2,1.0,reorder,panel
+2026-12-19,2026-12-18,1,loaded_dice,GB,Layer: Slaanesh Grey,Layer,2.0,9,7.0,reorder,panel
+2026-12-19,2026-12-18,1,pastime_sports_games,CA,Base: Balthasar Gold,Base,16.0,28,12.0,reorder,panel
+2026-12-19,2026-12-18,1,pastime_sports_games,CA,Base: Khorne Red,Base,22.0,34,12.0,reorder,panel
+2026-12-19,2026-12-18,1,pastime_sports_games,CA,Base: Retributor Armour,Base,18.0,30,12.0,reorder,panel
+2026-12-19,2026-12-18,1,pastime_sports_games,CA,Base: Runelord Brass,Base,12.0,24,12.0,reorder,panel
+2026-12-19,2026-12-18,1,pastime_sports_games,CA,Base: Steel Legion Drab,Base,16.0,28,12.0,reorder,panel
+2026-12-19,2026-12-18,1,pastime_sports_games,CA,Base: Waaagh! Flesh,Base,15.0,27,12.0,reorder,panel
+2026-12-19,2026-12-18,1,pastime_sports_games,CA,Layer: Bloodreaver Flesh,Layer,23.0,35,12.0,reorder,panel
+2026-12-19,2026-12-18,1,pastime_sports_games,CA,Layer: Cadian Fleshtone,Layer,15.0,27,12.0,reorder,panel
+2026-12-19,2026-12-18,1,pastime_sports_games,CA,Layer: Hashut Copper,Layer,7.0,13,6.0,reorder,panel
+2026-12-19,2026-12-18,1,pastime_sports_games,CA,Layer: Screaming Skull,Layer,13.0,25,12.0,reorder,panel
+2026-12-19,2026-12-18,1,pastime_sports_games,CA,Layer: Skarsnik Green,Layer,14.0,20,6.0,reorder,panel
+2026-12-19,2026-12-12,7,wandering_adventures,CA,Base: Abaddon Black,Base,1.0,6,5.0,reorder,page
