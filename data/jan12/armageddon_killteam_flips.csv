@@ -1,14 +1,18 @@
 store_id,country,source,last_read_before,flipped_on,prev_state,state
+a_z_toy_hobby,US,indie,2026-12-19,2026-12-20,sold out,available
 athena_games_ltd,GB,indie,2026-12-12,2026-12-13,sold out,available
 athena_games_ltd,GB,indie,2026-12-14,2026-12-15,available,sold out
 fantasy_forged,CA,indie,2026-12-09,2026-12-10,sold out,available
 fantasy_forged,CA,indie,2026-12-11,2026-12-12,available,sold out
+galactic_trading_post,CA,indie,2026-12-19,2026-12-20,sold out,available
 gw_en-AU,en-AU,gw_webstore,2026-12-18,2026-12-19,pre-order,available
 gw_en-GB,en-GB,gw_webstore,2026-12-18,2026-12-19,pre-order,available
 gw_en-US,en-US,gw_webstore,2026-12-18,2026-12-19,pre-order,
 merlins_miniatures,GB,indie,2026-12-17,2026-12-18,sold out,delisted (sold out)
+tabletop_heaven,US,indie,2026-12-19,2026-12-20,sold out,available
 taps_games,CA,indie,2026-12-11,2026-12-12,available,sold out
 taps_games,CA,indie,2026-12-14,2026-12-15,sold out,available
 war_games_usa,US,indie,2026-12-15,2026-12-16,sold out,available
 war_games_usa,US,indie,2026-12-16,2026-12-17,available,sold out
 war_games_usa,US,indie,2026-12-18,2026-12-19,sold out,available
+war_games_usa,US,indie,2026-12-19,2026-12-20,available,sold out
