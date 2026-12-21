@@ -2090,3 +2090,22 @@ date,prev_date,gap_days,store_id,country,paint,line,prev_qty,qty,received,type,s
 2026-12-20,2026-12-19,1,pastime_sports_games,CA,Base: Iron Hands Steel,Base,14.0,26,12.0,reorder,panel
 2026-12-20,2026-12-19,1,pastime_sports_games,CA,Layer: Loren Forest,Layer,9.0,21,12.0,reorder,panel
 2026-12-20,2026-12-19,1,pastime_sports_games,CA,Layer: Warboss Green,Layer,10.0,22,12.0,reorder,panel
+2026-12-21,2026-12-14,7,armada_games,US,Base: Abaddon Black,Base,0.0,11,11.0,reorder,page
+2026-12-21,2026-12-14,7,armada_games,US,Base: Leadbelcher,Base,0.0,11,11.0,reorder,page
+2026-12-21,2026-12-14,7,armada_games,US,Base: Macragge Blue,Base,4.0,10,6.0,reorder,page
+2026-12-21,2026-12-14,7,armada_games,US,Base: Mephiston Red,Base,3.0,12,9.0,reorder,page
+2026-12-21,2026-12-14,7,armada_games,US,Base: Retributor Armour,Base,-6.0,8,14.0,reorder,page
+2026-12-21,2026-12-14,7,armada_games,US,Tone Pro: Hawkshroud Yellow 3,Tone Pro,0.0,5,5.0,reorder,page
+2026-12-21,2026-12-20,1,firestorm_games,GB,Base: Caledor Sky,Base,7.0,8,1.0,reorder,panel
+2026-12-21,2026-12-20,1,firestorm_games,GB,Base: Rakarth Flesh,Base,13.0,14,1.0,reorder,panel
+2026-12-21,2026-12-20,1,firestorm_games,GB,Layer: Lothern Blue,Layer,11.0,12,1.0,reorder,panel
+2026-12-21,2026-12-20,1,firestorm_games,GB,Layer: Teclis Blue,Layer,5.0,6,1.0,reorder,panel
+2026-12-21,2026-12-20,1,pastime_sports_games,CA,Base: Leadbelcher,Base,18.0,30,12.0,reorder,panel
+2026-12-21,2026-12-20,1,pastime_sports_games,CA,Base: Macragge Blue,Base,18.0,30,12.0,reorder,panel
+2026-12-21,2026-12-20,1,pastime_sports_games,CA,Base: Warplock Bronze,Base,17.0,29,12.0,reorder,panel
+2026-12-21,2026-12-20,1,pastime_sports_games,CA,Layer: Fire Dragon Bright,Layer,14.0,26,12.0,reorder,panel
+2026-12-21,2026-12-20,1,pastime_sports_games,CA,Layer: Hashut Copper,Layer,13.0,19,6.0,reorder,panel
+2026-12-21,2026-12-20,1,pastime_sports_games,CA,Layer: Skarsnik Green,Layer,20.0,26,6.0,reorder,panel
+2026-12-21,2026-12-20,1,pastime_sports_games,CA,Layer: Ushabti Bone,Layer,31.0,43,12.0,reorder,panel
+2026-12-21,2026-12-20,1,pastime_sports_games,CA,Layer: Yriel Yellow,Layer,22.0,34,12.0,reorder,panel
+2026-12-21,2026-12-14,7,tabletop_commons,AU,Layer: Stormhost Silver,Layer,3.0,9,6.0,reorder,page
