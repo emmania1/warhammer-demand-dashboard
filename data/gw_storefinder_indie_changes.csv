@@ -1420,3 +1420,20 @@ date,change,country,name,city,from_range,to_range
 2026-12-17,dropped_stockist,JP,シカラ,高知市,BSF,
 2026-12-21,new_stockist,MM,YANKIN HOBBY TAVERN?,Yangon,,BSF
 2026-12-21,dropped_stockist,MM,YANKIN HOBBY TAVERN?,Yangon,BSF,
+2026-12-22,relisted,JP,メディオ! 倉敷沖新店,岡山県倉敷市東富井,BSF,BSF
+2026-12-22,relisted,AU,Man Child Collectables,Margaret River,P150,P150
+2026-12-22,new_stockist,JP,ボードゲームハウスともだちんち,坂戸市,,BSF
+2026-12-22,new_stockist,JP,セルバン白雲館,高山村,,BSF
+2026-12-22,new_stockist,JP,miyoshi-ya,御殿場市,,BSF
+2026-12-22,new_stockist,NZ,Overkill Games,Rosedale,,BSF
+2026-12-22,new_stockist,AU,Paper or Plastic,Kadina,,BSF
+2026-12-22,new_stockist,AU,Quokka Gaming,Gisbourne,,P150
+2026-12-22,dropped_stockist,AU,Akikambara,Macarthur,P150_T150,
+2026-12-22,dropped_stockist,AU,Crit & Conquer Games,Montville,P360_T150,
+2026-12-22,dropped_stockist,AU,Dark Magician Pop Culture Superstore,South Brisbane,P150_T150,
+2026-12-22,dropped_stockist,AU,Hawkesbury Electronics,Richmond,P210,
+2026-12-22,dropped_stockist,AU,JJ Collectables,Geraldton,P210,
+2026-12-22,dropped_stockist,AU,Montrose Collectables & Games,Kallangur,BSF,
+2026-12-22,dropped_stockist,AU,Spencer Park News,Albany,BSF,
+2026-12-22,dropped_stockist,AU,The Hall Of Heroes,Campbeltown,P210_T150,
+2026-12-22,dropped_stockist,AU,Toyworld Kalgoorlie,Kalgoorlie,BSF,

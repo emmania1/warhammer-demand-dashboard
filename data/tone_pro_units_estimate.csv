@@ -2,8 +2,8 @@ country,pro_label_stores,pack_basis,pots_per_paint_low,pots_per_paint_mid,pots_p
 US,1352,3 US stores,6.0,6.0,6.0,1216800,1216800,1216800
 GB,391,3 GB stores,6.0,6.0,6.0,351900,351900,351900
 CA,207,4 CA stores,1.75,3.0,4.5,54337,93150,139725
-AU,125,all 10 tested stores,4.5,6.0,6.0,84375,112500,112500
 DE,124,all 10 tested stores,4.5,6.0,6.0,83700,111600,111600
+AU,121,all 10 tested stores,4.5,6.0,6.0,81675,108900,108900
 FR,113,all 10 tested stores,4.5,6.0,6.0,76275,101700,101700
 ES,100,all 10 tested stores,4.5,6.0,6.0,67500,90000,90000
 JP,72,all 10 tested stores,4.5,6.0,6.0,48600,64800,64800
@@ -56,4 +56,4 @@ RE,1,all 10 tested stores,4.5,6.0,6.0,675,900,900
 PH,1,all 10 tested stores,4.5,6.0,6.0,675,900,900
 TW,1,all 10 tested stores,4.5,6.0,6.0,675,900,900
 SI,1,all 10 tested stores,4.5,6.0,6.0,675,900,900
-ALL,3064,sum of countries,,,,2374987,2664450,2711025
+ALL,3060,sum of countries,,,,2372287,2660850,2707425
