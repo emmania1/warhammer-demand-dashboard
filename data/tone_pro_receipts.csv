@@ -2129,3 +2129,43 @@ date,prev_date,gap_days,store_id,country,paint,line,prev_qty,qty,received,type,s
 2026-12-23,2026-12-22,1,element_games,GB,Layer: Sycorax Bronze,Layer,3.0,9,6.0,reorder,panel
 2026-12-23,2026-12-16,7,galactic_toys_kentwood,US,Layer: Administratum Grey,Layer,7.0,8,1.0,reorder,page
 2026-12-23,2026-10-25,59,the_outpost,GB,Tone Pro: Seraphon Blue 3,Tone Pro,1.0,10,9.0,reorder,panel
+2026-12-24,2026-12-17,7,accidentally_cool_games,US,Layer: Ushabti Bone,Layer,1.0,7,6.0,reorder,page
+2026-12-24,2026-12-23,1,beanie_games,GB,Base: Caliban Green,Base,2.0,7,5.0,reorder,panel
+2026-12-24,2026-12-23,1,beanie_games,GB,Layer: Auric Armour Gold,Layer,3.0,9,6.0,reorder,panel
+2026-12-24,2026-12-15,9,beanie_games,GB,Layer: Doombull Brown,Layer,1.0,6,5.0,reorder,panel
+2026-12-24,2026-12-23,1,beanie_games,GB,Layer: Stormvermin Fur,Layer,2.0,8,6.0,reorder,panel
+2026-12-24,2026-12-23,1,beanie_games,GB,Layer: Ushabti Bone,Layer,4.0,9,5.0,reorder,panel
+2026-12-24,2026-12-23,1,border_city_games,CA,Base: Abaddon Black,Base,7.0,13,6.0,reorder,page
+2026-12-24,2026-12-17,7,border_city_games,CA,Base: Leadbelcher,Base,-3.0,9,12.0,reorder,page
+2026-12-24,2026-12-17,7,border_city_games,CA,Base: Retributor Armour,Base,-2.0,10,12.0,reorder,page
+2026-12-24,2026-12-23,1,firestorm_games,GB,Base: Caledor Sky,Base,8.0,14,6.0,reorder,panel
+2026-12-24,2026-12-23,1,firestorm_games,GB,Base: Iron Warriors,Base,13.0,19,6.0,reorder,panel
+2026-12-24,2026-12-23,1,firestorm_games,GB,Base: Khorne Red,Base,10.0,21,11.0,reorder,panel
+2026-12-24,2026-12-23,1,firestorm_games,GB,Base: Leadbelcher,Base,11.0,17,6.0,reorder,panel
+2026-12-24,2026-12-23,1,firestorm_games,GB,Base: Rakarth Flesh,Base,12.0,18,6.0,reorder,panel
+2026-12-24,2026-12-23,1,firestorm_games,GB,Base: Retributor Armour,Base,8.0,20,12.0,reorder,panel
+2026-12-24,2026-12-23,1,firestorm_games,GB,Base: Rhinox Hide,Base,14.0,20,6.0,reorder,panel
+2026-12-24,2026-12-23,1,firestorm_games,GB,Base: Wraithbone,Base,13.0,18,5.0,reorder,panel
+2026-12-24,2026-12-23,1,firestorm_games,GB,Layer: Cadian Fleshtone,Layer,15.0,21,6.0,reorder,panel
+2026-12-24,2026-12-23,1,firestorm_games,GB,Layer: Dawnstone,Layer,15.0,21,6.0,reorder,panel
+2026-12-24,2026-12-23,1,firestorm_games,GB,Layer: Dorn Yellow,Layer,1.0,13,12.0,reorder,panel
+2026-12-24,2026-12-23,1,firestorm_games,GB,Layer: Eshin Grey,Layer,15.0,21,6.0,reorder,panel
+2026-12-24,2026-12-23,1,firestorm_games,GB,Layer: Fire Dragon Bright,Layer,1.0,25,24.0,reorder,panel
+2026-12-24,2026-12-23,1,firestorm_games,GB,Layer: Genestealer Purple,Layer,7.0,13,6.0,reorder,panel
+2026-12-24,2026-12-23,1,firestorm_games,GB,Layer: Stormhost Silver,Layer,12.0,18,6.0,reorder,panel
+2026-12-24,2026-12-23,1,firestorm_games,GB,Layer: Stormvermin Fur,Layer,1.0,13,12.0,reorder,panel
+2026-12-24,2026-12-23,1,firestorm_games,GB,Layer: Ushabti Bone,Layer,15.0,21,6.0,reorder,panel
+2026-12-24,2026-12-23,1,firestorm_games,GB,Layer: Vulkan Green,Layer,7.0,13,6.0,reorder,panel
+2026-12-24,2026-12-23,1,firestorm_games,GB,Layer: Wild Rider Red,Layer,12.0,18,6.0,reorder,panel
+2026-12-24,2026-12-23,1,firestorm_games,GB,Tone Pro: Blackstone Void 5,Tone Pro,4.0,20,16.0,reorder,panel
+2026-12-24,2026-12-23,1,firestorm_games,GB,Tone Pro: Carmine Blades 5,Tone Pro,7.0,19,12.0,reorder,panel
+2026-12-24,2026-12-23,1,firestorm_games,GB,Tone Pro: Chotec Orange 1,Tone Pro,7.0,19,12.0,reorder,panel
+2026-12-24,2026-12-23,1,firestorm_games,GB,Tone Pro: Hawkshroud Yellow 2,Tone Pro,6.0,18,12.0,reorder,panel
+2026-12-24,2026-12-23,1,firestorm_games,GB,Tone Pro: Kasrkin Green 3,Tone Pro,7.0,19,12.0,reorder,panel
+2026-12-24,2026-12-23,1,firestorm_games,GB,Tone Pro: Plague Toad Venom 3,Tone Pro,6.0,18,12.0,reorder,panel
+2026-12-24,2026-12-23,1,firestorm_games,GB,Tone Pro: Ultramar Blue 2,Tone Pro,7.0,19,12.0,reorder,panel
+2026-12-24,2026-12-17,7,gamers_guild_az_n_phoenix,US,Base: Leadbelcher,Base,0.0,23,23.0,reorder,page
+2026-12-24,2026-12-17,7,gamers_guild_az_n_phoenix,US,Tone Pro: Hawkshroud Yellow 3,Tone Pro,0.0,6,6.0,reorder,page
+2026-12-24,2026-12-23,1,justplay_games_ltd,GB,Base: Abaddon Black,Base,0.0,6,6.0,reorder,page
+2026-12-24,2026-12-23,1,the_outpost,GB,Base: Iron Hands Steel,Base,3.0,4,1.0,reorder,panel
+2026-12-24,2026-12-23,1,the_outpost,GB,Tone Pro: Khemri Sands 2,Tone Pro,8.0,9,1.0,reorder,panel

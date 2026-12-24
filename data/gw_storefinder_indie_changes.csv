@@ -1592,3 +1592,17 @@ date,change,country,name,city,from_range,to_range
 2026-12-23,dropped_stockist,PL,Twierdza Gier,Gorz�w Wielkopolski,BSF,
 2026-12-23,dropped_stockist,DE,W�rfelheld Games & More,Homburg,P150,
 2026-12-23,dropped_stockist,FR,ZONE 51,ANNONAY,P150,
+2026-12-24,relisted,FR,Ar�s E.Leclerc Espace Culturel,ARES,BSF,BSF
+2026-12-24,relisted,NL,Nerd Valley,BERGEN OP ZOOM,BSF,BSF
+2026-12-24,new_stockist,FR,Espace Culturel E.Leclerc Dizy,DIZY,,BSF
+2026-12-24,new_stockist,GB,FORGED STUDIOS,UPPINGHAM,,BSF
+2026-12-24,new_stockist,ES,Hobby Expert,HUERCAL DE ALMERIA,,BSF
+2026-12-24,new_stockist,PL,PLAN-SZA,POZNAN,,P150
+2026-12-24,new_stockist,DE,Zwergenfuerst,GEESTHACHT,,BSF
+2026-12-24,dropped_stockist,JP,模型製作スペース・プラスタ,埼玉県鴻巣市上会下,,
+2026-12-24,dropped_stockist,FR,Espace Culturel E.Leclerc Dizy,DIZY,BSF,
+2026-12-24,dropped_stockist,GB,FORGED STUDIOS,UPPINGHAM,BSF,
+2026-12-24,dropped_stockist,ES,Hobby Expert,HUERCAL DE ALMERIA,BSF,
+2026-12-24,dropped_stockist,JP,カードショップLight,草津市,BSF,
+2026-12-24,dropped_stockist,PL,PLAN-SZA,POZNAN,P150,
+2026-12-24,dropped_stockist,DE,Zwergenfuerst,GEESTHACHT,BSF,
