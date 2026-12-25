@@ -2169,3 +2169,14 @@ date,prev_date,gap_days,store_id,country,paint,line,prev_qty,qty,received,type,s
 2026-12-24,2026-12-23,1,justplay_games_ltd,GB,Base: Abaddon Black,Base,0.0,6,6.0,reorder,page
 2026-12-24,2026-12-23,1,the_outpost,GB,Base: Iron Hands Steel,Base,3.0,4,1.0,reorder,panel
 2026-12-24,2026-12-23,1,the_outpost,GB,Tone Pro: Khemri Sands 2,Tone Pro,8.0,9,1.0,reorder,panel
+2026-12-25,2026-12-24,1,pastime_sports_games,CA,Base: Castellan Green,Base,6.0,18,12.0,reorder,panel
+2026-12-25,2026-12-24,1,pastime_sports_games,CA,Base: Death Guard Green,Base,9.0,21,12.0,reorder,panel
+2026-12-25,2026-12-24,1,pastime_sports_games,CA,Base: Kantor Blue,Base,16.0,28,12.0,reorder,panel
+2026-12-25,2026-12-24,1,pastime_sports_games,CA,Base: Rhinox Hide,Base,29.0,40,11.0,reorder,panel
+2026-12-25,2026-12-24,1,pastime_sports_games,CA,Layer: Fenrisian Grey,Layer,18.0,30,12.0,reorder,panel
+2026-12-25,2026-12-24,1,pastime_sports_games,CA,Layer: White Scar,Layer,24.0,36,12.0,reorder,panel
+2026-12-25,2026-12-18,7,taps_games,CA,Base: Mephiston Red,Base,5.0,15,10.0,reorder,page
+2026-12-25,2026-12-18,7,taps_games,CA,Tone Pro: Gnarlwood 3,Tone Pro,12.0,18,6.0,reorder,page
+2026-12-25,2026-12-18,7,taps_games,CA,Tone Pro: Hive Fleet Purple 3,Tone Pro,13.0,19,6.0,reorder,page
+2026-12-25,2026-12-18,7,taps_games,CA,Tone Pro: Lustria Green 3,Tone Pro,13.0,19,6.0,reorder,page
+2026-12-25,2026-12-18,7,taps_games,CA,Tone Pro: Magnus the Red 3,Tone Pro,9.0,15,6.0,reorder,page
