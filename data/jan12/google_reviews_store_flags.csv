@@ -203,7 +203,7 @@ FRAS3|FR,FRAS3,Warhammer - Saint Etienne,Saint Etienne,FR,7,2025-01-22,True,1,7
 S4|FR,S4,Warhammer - Strasbourg,Strasbourg,FR,16,2025-01-15,True,9,14
 FT3|FR,FT3,Warhammer - Toulon,Toulon,FR,9,2025-04-02,True,6,7
 T2|FR,T2,Warhammer - Toulouse,Toulouse,FR,24,2025-01-16,True,15,25
-T1|FR,T1,Warhammer - Tours,Tours,FR,0,,False,0,0
+T1|FR,T1,Warhammer - Tours,Tours,FR,0,2026-12-18,False,0,0
 V1|FR,V1,Warhammer - Versailles,Versailles,FR,28,2025-01-18,True,16,12
 B3|FR,B3,Warhammer Boulogne-Billancourt,Boulogne Billancourt,FR,12,2025-01-28,True,5,9
 M3|FR,M3,Warhammer Montpellier,Montpellier,FR,59,2025-01-04,True,26,32
@@ -394,7 +394,7 @@ ZE|NL,ZE,Warhammer - Den Haag,Den Haag,NL,15,2025-01-28,True,9,15
 ZF|NL,ZF,Warhammer - Eindhoven,Eindhoven,NL,9,2025-09-02,True,8,8
 Z1|NL,Z1,Warhammer - Enschede,Enschede,NL,9,2025-01-31,True,7,2
 ZQ|NL,ZQ,Warhammer - Groningen,Groningen,NL,17,2025-01-26,True,7,4
-Z6|NL,Z6,Warhammer - Maastricht,Maastricht,NL,0,,False,0,0
+Z6|NL,Z6,Warhammer - Maastricht,Maastricht,NL,0,2026-12-28,False,0,0
 ZB|NL,ZB,Warhammer - Rotterdam,Rotterdam,NL,16,2025-03-17,True,9,8
 Z3|NL,Z3,Warhammer - Utrecht,Utrecht,NL,20,2025-01-08,True,9,9
 ZY|NL,ZY,Warhammer - Zwolle,Zwolle,NL,8,2025-01-11,True,2,4
@@ -491,7 +491,7 @@ GW473|US,GW473,Warhammer - El Paso,El Paso,US,9,2025-02-06,True,5,4
 295|US,295,Warhammer - Goodyear,Goodyear,US,26,2025-01-14,True,14,11
 445|US,445,Warhammer - Grand Rapids,Grand Rapids,US,14,2025-03-03,True,8,7
 450|US,450,Warhammer - Green Bay 01,De Pere,US,10,2025-03-02,True,3,4
-GW481|US,GW481,Warhammer - Green River Road,Evansville,US,0,,False,0,0
+GW481|US,GW481,Warhammer - Green River Road,Evansville,US,0,2026-12-26,False,0,0
 173|US,173,Warhammer - Hampton Village,Rochester Hills,US,27,2025-01-04,True,9,9
 GW467|US,GW467,Warhammer - Harrisburg,Harrisburg,US,23,2025-01-12,True,10,8
 266|US,266,Warhammer - High Point,Victor,US,11,2025-03-12,True,5,6
@@ -526,7 +526,7 @@ GW467|US,GW467,Warhammer - Harrisburg,Harrisburg,US,23,2025-01-12,True,10,8
 402|US,402,Warhammer - Naperville,Naperville,US,10,2025-01-22,True,3,9
 418|US,418,Warhammer - Naples,Naples,US,8,2025-01-02,True,3,4
 251|US,251,Warhammer - North Heights Plaza,Huber Heights,US,10,2025-01-20,True,6,10
-273|US,273,Warhammer - Northwoods Center,Wesley Chapel,US,0,,False,0,0
+273|US,273,Warhammer - Northwoods Center,Wesley Chapel,US,0,2026-12-27,False,0,0
 209|US,209,Warhammer - Oakbrook Plaza,Thousand Oaks,US,0,,False,0,0
 426|US,426,Warhammer - Oceanside,Oceanside,US,3,2025-08-11,True,3,5
 1478|US,1478,Warhammer - Olde Town at Berwick,Savannah,US,11,2025-01-15,True,5,5
