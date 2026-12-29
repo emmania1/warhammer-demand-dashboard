@@ -2476,3 +2476,20 @@ date,prev_date,gap_days,store_id,country,paint,line,prev_qty,qty,received,type,s
 2026-12-27,2026-12-20,7,lionheart_hobby,US,Layer: Stormhost Silver,Layer,-2.0,3,5.0,reorder,page
 2026-12-28,2026-12-22,6,beanie_games,GB,Base: Abaddon Black,Base,5.0,9,4.0,reorder,panel
 2026-12-28,2026-12-27,1,games_portal,AU,Base: Abaddon Black,Base,2.0,8,6.0,reorder,page
+2026-12-29,2026-12-28,1,firestorm_games,GB,Base: Deathworld Forest,Base,1.0,14,13.0,reorder,panel
+2026-12-29,2026-12-28,1,firestorm_games,GB,Tech Pro: Shading Medium,Tech Pro,13.0,15,2.0,reorder,panel
+2026-12-29,2026-12-28,1,firestorm_games,GB,Tone Pro: Bloodtoof Red 2,Tone Pro,14.0,15,1.0,reorder,panel
+2026-12-29,2026-12-28,1,firestorm_games,GB,Tone Pro: Bloodtoof Red 4,Tone Pro,8.0,9,1.0,reorder,panel
+2026-12-29,2026-12-28,1,firestorm_games,GB,Tone Pro: Bloodtoof Red 5,Tone Pro,13.0,14,1.0,reorder,panel
+2026-12-29,2026-12-28,1,firestorm_games,GB,Tone Pro: Blue Gorkshroom 1,Tone Pro,9.0,10,1.0,reorder,panel
+2026-12-29,2026-12-28,1,firestorm_games,GB,Tone Pro: Chotec Orange 4,Tone Pro,15.0,16,1.0,reorder,panel
+2026-12-29,2026-12-28,1,firestorm_games,GB,Tone Pro: Chotec Orange 5,Tone Pro,13.0,14,1.0,reorder,panel
+2026-12-29,2026-12-28,1,firestorm_games,GB,Tone Pro: Eye of Terror 2,Tone Pro,15.0,16,1.0,reorder,panel
+2026-12-29,2026-12-28,1,firestorm_games,GB,Tone Pro: Eye of Terror 3,Tone Pro,7.0,8,1.0,reorder,panel
+2026-12-29,2026-12-28,1,firestorm_games,GB,Tone Pro: Eye of Terror 4,Tone Pro,13.0,14,1.0,reorder,panel
+2026-12-29,2026-12-28,1,firestorm_games,GB,Tone Pro: Eye of Terror 5,Tone Pro,9.0,10,1.0,reorder,panel
+2026-12-29,2026-12-28,1,firestorm_games,GB,Tone Pro: Kasrkin Green 1,Tone Pro,9.0,10,1.0,reorder,panel
+2026-12-29,2026-12-28,1,firestorm_games,GB,Tone Pro: Megaboss Yellow 2,Tone Pro,17.0,18,1.0,reorder,panel
+2026-12-29,2026-12-28,1,firestorm_games,GB,Tone Pro: Megaboss Yellow 4,Tone Pro,9.0,10,1.0,reorder,panel
+2026-12-29,2026-12-28,1,firestorm_games,GB,Tone Pro: Plague Toad Venom 2,Tone Pro,9.0,10,1.0,reorder,panel
+2026-12-29,2026-12-28,1,firestorm_games,GB,Tone Pro: Seraphon Blue 1,Tone Pro,13.0,14,1.0,reorder,panel
