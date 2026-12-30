@@ -1606,3 +1606,6 @@ date,change,country,name,city,from_range,to_range
 2026-12-24,dropped_stockist,JP,カードショップLight,草津市,BSF,
 2026-12-24,dropped_stockist,PL,PLAN-SZA,POZNAN,P150,
 2026-12-24,dropped_stockist,DE,Zwergenfuerst,GEESTHACHT,BSF,
+2026-12-30,new_stockist,US,HOT PAX,WATERTOWN,,BSF
+2026-12-30,new_stockist,US,INK WORM BOOKSTORE,HORSESHOE BEND,,BSF
+2026-12-30,dropped_stockist,US,HOT PAX,WATERTOWN,BSF,

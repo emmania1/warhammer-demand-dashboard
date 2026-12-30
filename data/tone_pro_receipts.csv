@@ -2493,3 +2493,50 @@ date,prev_date,gap_days,store_id,country,paint,line,prev_qty,qty,received,type,s
 2026-12-29,2026-12-28,1,firestorm_games,GB,Tone Pro: Megaboss Yellow 4,Tone Pro,9.0,10,1.0,reorder,panel
 2026-12-29,2026-12-28,1,firestorm_games,GB,Tone Pro: Plague Toad Venom 2,Tone Pro,9.0,10,1.0,reorder,panel
 2026-12-29,2026-12-28,1,firestorm_games,GB,Tone Pro: Seraphon Blue 1,Tone Pro,13.0,14,1.0,reorder,panel
+2026-12-30,2026-12-29,1,firestorm_games,GB,Tone Pro: Hierotek Green 2,Tone Pro,15.0,16,1.0,reorder,panel
+2026-12-30,2026-12-29,1,firestorm_games,GB,Tone Pro: Hierotek Green 3,Tone Pro,16.0,17,1.0,reorder,panel
+2026-12-30,2026-12-29,1,firestorm_games,GB,Tone Pro: Hierotek Green 4,Tone Pro,18.0,20,2.0,reorder,panel
+2026-12-30,2026-12-16,14,galactic_toys_kentwood,US,Base: Leadbelcher,Base,2.0,7,5.0,reorder,page
+2026-12-30,2026-12-23,7,galactic_toys_kentwood,US,Base: Macragge Blue,Base,6.0,8,2.0,reorder,page
+2026-12-30,2026-12-29,1,games_portal,AU,Base: Abaddon Black,Base,8.0,40,32.0,reorder,page
+2026-12-30,2026-12-23,7,games_portal,AU,Base: Leadbelcher,Base,7.0,40,33.0,reorder,page
+2026-12-30,2026-12-23,7,games_portal,AU,Base: Macragge Blue,Base,5.0,40,35.0,reorder,page
+2026-12-30,2026-12-23,7,games_portal,AU,Base: Mephiston Red,Base,14.0,40,26.0,reorder,page
+2026-12-30,2026-12-23,7,games_portal,AU,Base: Retributor Armour,Base,3.0,50,47.0,reorder,page
+2026-12-30,2026-12-23,7,games_portal,AU,Layer: Administratum Grey,Layer,4.0,40,36.0,reorder,page
+2026-12-30,2026-12-29,1,games_portal,AU,Layer: Evil Sunz Scarlet,Layer,6.0,40,34.0,reorder,page
+2026-12-30,2026-12-23,7,games_portal,AU,Layer: Stormhost Silver,Layer,9.0,50,41.0,reorder,page
+2026-12-30,2026-12-23,7,games_portal,AU,Layer: Ushabti Bone,Layer,4.0,40,36.0,reorder,page
+2026-12-30,2026-12-23,7,games_portal,AU,Layer: Wild Rider Red,Layer,5.0,40,35.0,reorder,page
+2026-12-30,2026-12-29,1,games_portal,AU,Tone Pro: Blackstone Void 3,Tone Pro,3.0,95,92.0,reorder,page
+2026-12-30,2026-12-29,1,games_portal,AU,Tone Pro: Bloodtoof Red 3,Tone Pro,6.0,95,89.0,reorder,page
+2026-12-30,2026-12-23,7,games_portal,AU,Tone Pro: Blue Gorkshroom 3,Tone Pro,6.0,95,89.0,reorder,page
+2026-12-30,2026-12-29,1,games_portal,AU,Tone Pro: Carmine Blades 3,Tone Pro,5.0,95,90.0,reorder,page
+2026-12-30,2026-12-23,7,games_portal,AU,Tone Pro: Carthalos Skin 3,Tone Pro,5.0,95,90.0,reorder,page
+2026-12-30,2026-12-23,7,games_portal,AU,Tone Pro: Celestine Skin 3,Tone Pro,6.0,95,89.0,reorder,page
+2026-12-30,2026-12-23,7,games_portal,AU,Tone Pro: Chotec Orange 3,Tone Pro,6.0,95,89.0,reorder,page
+2026-12-30,2026-12-23,7,games_portal,AU,Tone Pro: Craventhrone Cloak 3,Tone Pro,6.0,95,89.0,reorder,page
+2026-12-30,2026-12-23,7,games_portal,AU,Tone Pro: Dataslate Grey 3,Tone Pro,6.0,95,89.0,reorder,page
+2026-12-30,2026-12-23,7,games_portal,AU,Tone Pro: Enrapturess Dusk 3,Tone Pro,6.0,95,89.0,reorder,page
+2026-12-30,2026-12-29,1,games_portal,AU,Tone Pro: Eye of Terror 3,Tone Pro,5.0,95,90.0,reorder,page
+2026-12-30,2026-12-23,7,games_portal,AU,Tone Pro: Gnarlwood 3,Tone Pro,6.0,95,89.0,reorder,page
+2026-12-30,2026-12-23,7,games_portal,AU,Tone Pro: Green Morkshroom 3,Tone Pro,6.0,95,89.0,reorder,page
+2026-12-30,2026-12-23,7,games_portal,AU,Tone Pro: Hawkshroud Yellow 3,Tone Pro,5.0,95,90.0,reorder,page
+2026-12-30,2026-12-23,7,games_portal,AU,Tone Pro: Hierotek Green 3,Tone Pro,6.0,95,89.0,reorder,page
+2026-12-30,2026-12-23,7,games_portal,AU,Tone Pro: Hive Fleet Purple 3,Tone Pro,6.0,95,89.0,reorder,page
+2026-12-30,2026-12-23,7,games_portal,AU,Tone Pro: Kasrkin Green 3,Tone Pro,6.0,95,89.0,reorder,page
+2026-12-30,2026-12-29,1,games_portal,AU,Tone Pro: Khemri Sands 3,Tone Pro,6.0,95,89.0,reorder,page
+2026-12-30,2026-12-23,7,games_portal,AU,Tone Pro: Kruleboyz Green 3,Tone Pro,6.0,95,89.0,reorder,page
+2026-12-30,2026-12-29,1,games_portal,AU,Tone Pro: Lustria Green 3,Tone Pro,5.0,95,90.0,reorder,page
+2026-12-30,2026-12-23,7,games_portal,AU,Tone Pro: Magnus the Red 3,Tone Pro,6.0,95,89.0,reorder,page
+2026-12-30,2026-12-29,1,games_portal,AU,Tone Pro: Megaboss Yellow 3,Tone Pro,6.0,95,89.0,reorder,page
+2026-12-30,2026-12-29,1,games_portal,AU,Tone Pro: Necrolith Bone 3,Tone Pro,5.0,95,90.0,reorder,page
+2026-12-30,2026-12-23,7,games_portal,AU,Tone Pro: Plague Toad Venom 3,Tone Pro,6.0,95,89.0,reorder,page
+2026-12-30,2026-12-23,7,games_portal,AU,Tone Pro: Scinari Blue 3,Tone Pro,6.0,95,89.0,reorder,page
+2026-12-30,2026-12-23,7,games_portal,AU,Tone Pro: Seraphon Blue 3,Tone Pro,6.0,95,89.0,reorder,page
+2026-12-30,2026-12-29,1,games_portal,AU,Tone Pro: Shalaxi Violet 3,Tone Pro,6.0,95,89.0,reorder,page
+2026-12-30,2026-12-23,7,games_portal,AU,Tone Pro: Stormwolf Blue 3,Tone Pro,6.0,95,89.0,reorder,page
+2026-12-30,2026-12-23,7,games_portal,AU,Tone Pro: Ta'unar Ochre 3,Tone Pro,6.0,95,89.0,reorder,page
+2026-12-30,2026-12-29,1,games_portal,AU,Tone Pro: Ultramar Blue 3,Tone Pro,6.0,95,89.0,reorder,page
+2026-12-30,2026-11-11,49,jeux_az_games,CA,Layer: Bestigor Flesh,Layer,3.0,4,1.0,reorder,panel
+2026-12-30,2026-12-23,7,obsidian_games,CA,Layer: Stormhost Silver,Layer,-2.0,11,13.0,reorder,page
