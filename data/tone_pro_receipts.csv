@@ -2540,3 +2540,5 @@ date,prev_date,gap_days,store_id,country,paint,line,prev_qty,qty,received,type,s
 2026-12-30,2026-12-29,1,games_portal,AU,Tone Pro: Ultramar Blue 3,Tone Pro,6.0,95,89.0,reorder,page
 2026-12-30,2026-11-11,49,jeux_az_games,CA,Layer: Bestigor Flesh,Layer,3.0,4,1.0,reorder,panel
 2026-12-30,2026-12-23,7,obsidian_games,CA,Layer: Stormhost Silver,Layer,-2.0,11,13.0,reorder,page
+2026-12-31,2026-12-29,2,element_games,GB,Base: Grey Knights Steel,Base,1.0,5,4.0,reorder,panel
+2026-12-31,2026-10-23,69,the_outpost,GB,Tech Pro: Shading Medium,Tech Pro,1.0,10,9.0,reorder,panel
