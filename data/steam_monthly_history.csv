@@ -48,6 +48,8 @@ month,game_slug,game_name,avg_players,peak_players,source,as_of_date
 2026-09,darktide,Darktide,5889.31,16832.0,steamcharts,2026-12-09
 2026-10,darktide,Darktide,6816.81,13093.0,steamcharts,2026-12-09
 2026-11,darktide,Darktide,5063.47,9677.0,steamcharts,2026-12-09
+2026-12,darktide,Darktide,11564.62,38051.0,steamcharts,2027-01-01
+2026-12,dawn_of_war_4,Dawn of War IV,17055.8,42741.0,steamcharts,2027-01-01
 2024-09,space_marine_2,Space Marine 2,77349.7,186199.0,steamcharts,2026-09-04
 2024-10,space_marine_2,Space Marine 2,25447.3,56205.0,steamcharts,2026-09-04
 2024-11,space_marine_2,Space Marine 2,10724.0,24297.0,steamcharts,2026-09-04
@@ -75,6 +77,7 @@ month,game_slug,game_name,avg_players,peak_players,source,as_of_date
 2026-09,space_marine_2,Space Marine 2,12734.23,25122.0,steamcharts,2026-12-09
 2026-10,space_marine_2,Space Marine 2,17422.87,36252.0,steamcharts,2026-12-09
 2026-11,space_marine_2,Space Marine 2,10520.9,23446.0,steamcharts,2026-12-09
+2026-12,space_marine_2,Space Marine 2,11781.09,20646.0,steamcharts,2027-01-01
 2022-02,tw_wh3,Total War: Warhammer III,77527.7,166519.0,steamcharts,2026-09-04
 2022-03,tw_wh3,Total War: Warhammer III,18355.4,45299.0,steamcharts,2026-09-04
 2022-04,tw_wh3,Total War: Warhammer III,9967.9,21346.0,steamcharts,2026-09-04
@@ -133,6 +136,7 @@ month,game_slug,game_name,avg_players,peak_players,source,as_of_date
 2026-09,tw_wh3,Total War: Warhammer III,33473.69,102170.0,steamcharts,2026-12-09
 2026-10,tw_wh3,Total War: Warhammer III,41674.36,84700.0,steamcharts,2026-12-09
 2026-11,tw_wh3,Total War: Warhammer III,25113.91,49582.0,steamcharts,2026-12-09
+2026-12,tw_wh3,Total War: Warhammer III,20748.65,33344.0,steamcharts,2027-01-01
 2017-09,vermintide_2,Vermintide 2,1.1,21.0,steamcharts,2026-09-04
 2017-10,vermintide_2,Vermintide 2,1.1,18.0,steamcharts,2026-09-04
 2017-11,vermintide_2,Vermintide 2,1.0,13.0,steamcharts,2026-09-04
@@ -244,3 +248,4 @@ month,game_slug,game_name,avg_players,peak_players,source,as_of_date
 2026-09,vermintide_2,Vermintide 2,1812.36,4146.0,steamcharts,2026-12-09
 2026-10,vermintide_2,Vermintide 2,1749.59,3774.0,steamcharts,2026-12-09
 2026-11,vermintide_2,Vermintide 2,1410.53,3045.0,steamcharts,2026-12-09
+2026-12,vermintide_2,Vermintide 2,1792.55,3656.0,steamcharts,2027-01-01
